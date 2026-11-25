@@ -15,10 +15,10 @@ around the existing workspace.
 | 1 | Data profiling of ALL raw files (columns, dates, coverage, markets, spellings, grades, duplicates, prices, units, April 2024 gap) | done |
 | 2 | Data pipeline: ingestion, parsing, market-alias mapping (reviewable, uncertain merges flagged), commodity standardisation, dedup, outliers, unit handling, panel construction, coverage report | done |
 | 3 | Intervention research + selection scoring (8 criteria) → `docs/RESEARCH_DESIGN.md` pre-registration; commit "Pre-register research design" BEFORE any outcome regression | done |
-| 4 | EDA figures (trends, treated vs control, pre/post, distributions, missingness, market variation, seasonality) | pending |
-| 5 | Estimation: baseline 2x2 DiD, TWFE, clustered SE, event study, permutation/placebo inference, wild cluster bootstrap | pending |
-| 6 | Robustness: alternative controls, windows, placebo dates, transformations, exclusions, clustering sensitivity, pre-trend tests | pending |
-| 7 | Tests (pytest): panel, treatment, time indicators, validation, missing values, simulated known-effect recovery | pending |
+| 4 | EDA figures (trends, treated vs control, pre/post, distributions, missingness, market variation, seasonality) | done |
+| 5 | Estimation: baseline 2x2 DiD, TWFE, clustered SE, event study, permutation/placebo inference, wild cluster bootstrap | done |
+| 6 | Robustness: alternative controls, windows, placebo dates, transformations, exclusions, clustering sensitivity, pre-trend tests | done |
+| 7 | Tests (pytest): panel, treatment, time indicators, validation, missing values, simulated known-effect recovery | done |
 | 8 | Notebooks, docs (7 files), README with exact reproduction commands | pending |
 | 9 | Final checks, `git ls-files` safety grep, create PRIVATE GitHub repo `agmarknet-policy-impact-did`, push | pending |
 
@@ -40,3 +40,11 @@ around the existing workspace.
 - `docs/RESEARCH_DESIGN.md` committed as "Pre-register research design" before any outcome regression.
 - Primary: 1 Apr 2025 duty withdrawal; onion vs 22 comparison vegetables in the same markets; commodity×market×week log price; unit FE + market×week FE; primary inference = placebo-commodity randomisation inference. Secondary: 13 Sep 2024 duty cut. Placebo year 2026.
 - Next: estimators + simulation tests (Phase 5/7), then EDA, results, robustness.
+
+### 2026-11-25 — Phases 4–7 (session resumed after usage-limit stop)
+- Resume check: git log shows "Pre-register research design" (8871767) BEFORE any outcome regression; the only regressions run before it were none (estimator code was written and tested on SIMULATED data after it). No deviation from the pre-registration order.
+- Monte Carlo (`scripts/run_simulation.py`, 200 reps × τ∈{0, 0.10}) had completed before the stop; outputs verified complete (400 draws) and committed.
+- EDA (`scripts/run_eda.py`): 9 figures + descriptive tables.
+- Analysis (`scripts/run_analysis.py`, ~7 s): main estimate −0.852 log points (−57%), RI p = 0.043 (= min attainable, J = 22); pre-trend RI p = 0.78 (clustered Wald rejects; known over-rejection); placebo year 2026 +0.358 (RI p 0.29); exposure (Nashik) −0.23, RI p 0.12; secondary Sep-2024 +0.43, RI p 0.12, pre-trend RI p 0.08. Only 13/30 onion units identify β under market×week FE.
+- Tests: 39 passing.
+- Next: notebooks, 6 remaining docs, README, final push.

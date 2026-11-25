@@ -227,9 +227,9 @@ def seasonality(weekly: pd.DataFrame, path: Path, codes: dict[int, str]) -> Path
 def event_study_plot(tab: pd.DataFrame, path: Path, title: str, note: str | None = None,
                      ri_band: pd.DataFrame | None = None) -> Path:
     fig, ax = plt.subplots(figsize=(9.5, 4.2))
-    if ri_band is not None:
-        ax.fill_between(ri_band["mid"], ri_band["lo"], ri_band["hi"], color=SEQ[0], step=None, zorder=0,
-                        label="Placebo-commodity range (5th–95th pct)")
+    if ri_band is not None:  # one bar per bin: the bins are discrete, so no area between them
+        ax.bar(ri_band["mid"], ri_band["hi"] - ri_band["lo"], bottom=ri_band["lo"], width=2.6, color=SEQ[0],
+               zorder=0, label="Placebo commodities: 5th–95th percentile per bin")
     colors = {"pre": SERIES[0], "reference": TEXT2, "anticipation": SERIES[3], "post": SERIES[0]}
     for _, r in tab.iterrows():
         ax.plot([r["mid"], r["mid"]], [r["lower"], r["upper"]], color=colors[r["kind"]], lw=2, solid_capstyle="round")
@@ -240,7 +240,7 @@ def event_study_plot(tab: pd.DataFrame, path: Path, title: str, note: str | None
     ax.set_ylabel("Onion − comparison, log points")
     ax.set_title(title)
     if ri_band is not None:
-        ax.legend(loc="upper left")
+        ax.legend(loc="lower left")
     return finish(fig, path, note=note)
 
 
@@ -280,7 +280,7 @@ def forest(df: pd.DataFrame, path: Path, title: str, xlabel: str, note: str | No
 
 
 def mc_size_plot(summ: pd.DataFrame, path: Path) -> Path:
-    s = summ[summ.method.str.match(r"^(iid|cluster|ri|wcr)")].copy()
+    s = summ[summ.method.str.match(r"^(iid|cluster|ri_|wcr)") & ~summ.method.str.contains("coverage")].copy()
     piv = s.pivot(index="method", columns="tau", values="reject_rate_5pct")
     piv = piv.sort_values(0.0)
     fig, ax = plt.subplots(figsize=(9, 4.2))
@@ -288,9 +288,27 @@ def mc_size_plot(summ: pd.DataFrame, path: Path) -> Path:
     ax.barh(y + 0.18, piv[0.0], height=0.34, color=SERIES[0], label="Size: τ = 0 (should be ≈ 0.05)")
     ax.barh(y - 0.18, piv[0.1], height=0.34, color=SERIES[1], label="Power: τ = 0.10")
     ax.axvline(0.05, color=TEXT, lw=1, ls="--")
+    for yi, (a, b) in enumerate(zip(piv[0.0], piv[0.1])):  # label values so zero-length bars stay visible
+        ax.text(a + 0.01, yi + 0.18, f"{a:.2f}", va="center", fontsize=7.5, color=TEXT2)
+        ax.text(b + 0.01, yi - 0.18, f"{b:.2f}", va="center", fontsize=7.5, color=TEXT2)
     ax.set_yticks(y, piv.index)
     ax.set_xlabel("Rejection rate at the 5% level (SIMULATED data)")
-    ax.set_xlim(0, 1)
+    ax.set_xlim(0, 1.08)
     ax.set_title("Monte Carlo: which inference methods keep their size with one treated commodity?")
     ax.legend(loc="lower right")
     return finish(fig, path, source="SIMULATED panels (one treated commodity, 22 controls, 30 markets, AR(1) commodity-week shocks); not real data.")
+
+
+def event_study_compare(t2025: pd.DataFrame, t2026: pd.DataFrame, path: Path) -> Path:
+    """Overlay the policy-year and placebo-year event studies (same calendar alignment)."""
+    fig, ax = plt.subplots(figsize=(9.5, 4.2))
+    for t, c, lab, off in [(t2025, SERIES[0], "2025: duty withdrawn 1 Apr", -0.35), (t2026, SERIES[1], "2026: placebo year (no duty change)", 0.35)]:
+        ax.vlines(t["mid"] + off, t["lower"], t["upper"], color=c, lw=2)
+        ax.plot(t["mid"] + off, t["coef"], "o", color=c, ms=6.5, mec=SURFACE, mew=1.2, label=lab)
+    ax.axhline(0, color=TEXT2, lw=0.8)
+    ax.axvline(-0.5, color=TEXT2, lw=0.9, ls="--")
+    ax.set_xlabel("Weeks relative to the first week of April (4-week bins)")
+    ax.set_ylabel("Onion − comparison, log points")
+    ax.set_title("Is the April pattern seasonal? Policy year 2025 vs placebo year 2026")
+    ax.legend(loc="lower left")
+    return finish(fig, path, note="Same specification, bins and reference bin [-6,-3] in both years; 95% CIs from unit-clustered SEs.")
