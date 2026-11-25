@@ -20,7 +20,7 @@ around the existing workspace.
 | 6 | Robustness: alternative controls, windows, placebo dates, transformations, exclusions, clustering sensitivity, pre-trend tests | done |
 | 7 | Tests (pytest): panel, treatment, time indicators, validation, missing values, simulated known-effect recovery | done |
 | 8 | Notebooks, docs (7 files), README with exact reproduction commands | done |
-| 9 | Final checks, `git ls-files` safety grep, create PRIVATE GitHub repo `agmarknet-policy-impact-did`, push | pending |
+| 9 | Final checks, `git ls-files` safety grep, create PRIVATE GitHub repo `agmarknet-policy-impact-did`, push | done |
 
 ## Log
 
@@ -54,4 +54,8 @@ around the existing workspace.
 - Docs: ARCHITECTURE, PROJECT_EXPLANATION, STATISTICAL_ASSUMPTIONS, RESULTS_INTERPRETATION, INTERVIEW_PREPARATION (30 Qs), IMPLEMENTATION_REPORT (incl. pre-registration audit); dated deviations (all additions) appended to RESEARCH_DESIGN §12; README with reproduction commands.
 - Full rerun (pipeline → EDA → analysis) is deterministic: panels byte-identical after decompression; summary.json differs only in runtime.
 - Side effect outside repo: `ipykernel install --user` registered kernelspec `python3` → this `.venv` (~/Library/Jupyter/kernels/python3).
-- Next: Phase 9 — safety grep, create PRIVATE repo `agmarknet-policy-impact-did`, push.
+
+### 2026-11-25 — Phase 9
+- Safety grep `git ls-files | grep -Ei 'data/raw|(^|/)\.env$|\.venv'` printed nothing.
+- Repo name was free; created PRIVATE repo https://github.com/divyansh2204-bit/agmarknet-policy-impact-did and pushed `main` (normal push, no force).
+- All phases complete.
