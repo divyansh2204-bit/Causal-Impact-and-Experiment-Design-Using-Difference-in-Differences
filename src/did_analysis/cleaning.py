@@ -66,7 +66,7 @@ def parse_fields(df: pd.DataFrame, date_format: str = "%d/%m/%Y") -> pd.DataFram
         }
     )
     for raw, new in [("Min_Price", "min_price"), ("Max_Price", "max_price"), ("Modal_Price", "modal_price")]:
-        out[new] = pd.to_numeric(df[raw].str.replace(",", "", regex=False).str.strip(), errors="coerce")
+        out[new] = pd.to_numeric(df[raw].str.replace(",", "", regex=False).str.strip(), errors="coerce").astype(float)
     return out
 
 
