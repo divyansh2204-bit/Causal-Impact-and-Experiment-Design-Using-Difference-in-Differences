@@ -1,0 +1,29 @@
+tau=0.0: done 200 reps
+tau=0.1: done 200 reps
+    tau              method  reject_rate_5pct  reject_rate_10pct     value
+0   0.0                 iid             0.730              0.780       NaN
+1   0.0        cluster_unit             0.590              0.625       NaN
+2   0.0      cluster_market             0.565              0.620       NaN
+3   0.0   cluster_commodity             0.635              0.720       NaN
+4   0.0   cluster_unit_week             0.370              0.435       NaN
+5   0.0             ri_coef             0.040              0.085       NaN
+6   0.0                ri_t             0.030              0.080       NaN
+7   0.0              ri_std             0.025              0.075       NaN
+8   0.0  wcr_commodity_code             0.000              0.000       NaN
+9   0.0       wcr_market_id             0.575              0.625       NaN
+10  0.0       estimate_bias               NaN                NaN  0.000971
+11  0.0       estimate_rmse               NaN                NaN  0.035881
+12  0.0    ri_ci95_coverage               NaN                NaN  0.960000
+13  0.1                 iid             1.000              1.000       NaN
+14  0.1        cluster_unit             1.000              1.000       NaN
+15  0.1      cluster_market             1.000              1.000       NaN
+16  0.1   cluster_commodity             1.000              1.000       NaN
+17  0.1   cluster_unit_week             0.965              0.985       NaN
+18  0.1             ri_coef             0.710              0.820       NaN
+19  0.1                ri_t             0.665              0.820       NaN
+20  0.1              ri_std             0.620              0.745       NaN
+21  0.1  wcr_commodity_code             0.000              0.000       NaN
+22  0.1       wcr_market_id             1.000              1.000       NaN
+23  0.1       estimate_bias               NaN                NaN  0.000971
+24  0.1       estimate_rmse               NaN                NaN  0.035881
+25  0.1    ri_ci95_coverage               NaN                NaN  0.960000
