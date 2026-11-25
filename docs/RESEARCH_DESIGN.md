@@ -357,3 +357,20 @@ fetched for S8, so a third-party copy is cited.
 ## 12. Deviations from the pre-registered design
 
 *(none at registration; later deviations are appended here with date and reason)*
+
+No change was made to the treatment, comparison pool, windows, outcome, main specification,
+primary inference method or interpretation rule. The items below are **additions or
+implementation details** recorded after registration. None was chosen after seeing its effect
+on the headline estimate.
+
+| Date | Item | Type | Reason |
+|------|------|------|--------|
+| 2026-11-25 | Added a third RI statistic: the coefficient standardised by each commodity's pre-period weekly-residual SD | Addition (reported alongside, not replacing, the pre-registered coefficient-based RI p) | Addresses the Ferman–Pinto heteroskedasticity concern more directly than the t-version. Implemented before the real-data run. It gives the same p (0.043). |
+| 2026-11-25 | Added two-way clustering by market and week to the clustering-sensitivity table | Addition | Completes the menu (market-level shocks plus common weekly shocks). |
+| 2026-11-25 | Added an "identifying units" diagnostic (onion units in markets that also report comparison vegetables) | Addition (descriptive) | With market×week FE, onion-only markets are absorbed. Readers need to know that 13 of 30 onion units identify β. |
+| 2026-11-25 | Event-study tables also report a per-bin placebo-commodity RI p and a 5th–95th percentile placebo band | Addition | Gives each bin an inference statement that does not rely on clustered SEs. |
+| 2026-11-25 | Placebo-date set implemented as fake event weeks k ∈ [−20, −10] (11 dates) | Implementation of §7.2 | This is exactly the set leaving at least 8 pre-period weeks on either side. |
+| 2026-11-25 | R1a (potato only) has no RI p; R1b (potato + tomato) has J = 2 (min. p = 0.33); R2c (post-window split) is reported with unit-clustered CIs only | Implementation limits | RI needs at least one placebo commodity; the split has two treatment coefficients. |
+| 2026-11-25 | The R3b triple difference (2025 − 2026) uses RI over the 20 comparison commodities present in both years | Implementation | Only commodities eligible in both windows can form a placebo difference. |
+| 2026-11-25 | Differential-exposure RI uses the 16 vegetables observed both in Nashik and in another district; its wild bootstrap is clustered by market (34 clusters) | Implementation | A placebo needs both exposed and unexposed units. The number of market clusters was not fixed at registration. |
+| 2026-11-25 | Interpretation note: the rule in §7 is met, but the estimate is negative, opposite to the expected sign of duty removal. Results are reported as an association with the policy period that does not identify the duty's own effect | Interpretation (no design change) | Required by §2.3 ("If identification is weak, say so plainly"). See `RESULTS_INTERPRETATION.md` §9. |
