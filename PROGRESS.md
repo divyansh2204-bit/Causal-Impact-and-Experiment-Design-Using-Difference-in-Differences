@@ -14,7 +14,7 @@ around the existing workspace.
 | 0 | Scaffold: git init, `.gitignore`, `.venv` (Python 3.12), dependencies, repo structure | done |
 | 1 | Data profiling of ALL raw files (columns, dates, coverage, markets, spellings, grades, duplicates, prices, units, April 2024 gap) | done |
 | 2 | Data pipeline: ingestion, parsing, market-alias mapping (reviewable, uncertain merges flagged), commodity standardisation, dedup, outliers, unit handling, panel construction, coverage report | done |
-| 3 | Intervention research + selection scoring (8 criteria) → `docs/RESEARCH_DESIGN.md` pre-registration; commit "Pre-register research design" BEFORE any outcome regression | pending |
+| 3 | Intervention research + selection scoring (8 criteria) → `docs/RESEARCH_DESIGN.md` pre-registration; commit "Pre-register research design" BEFORE any outcome regression | done |
 | 4 | EDA figures (trends, treated vs control, pre/post, distributions, missingness, market variation, seasonality) | pending |
 | 5 | Estimation: baseline 2x2 DiD, TWFE, clustered SE, event study, permutation/placebo inference, wild cluster bootstrap | pending |
 | 6 | Robustness: alternative controls, windows, placebo dates, transformations, exclusions, clustering sensitivity, pre-trend tests | pending |
@@ -35,3 +35,8 @@ around the existing workspace.
 - Pipeline: `scripts/run_pipeline.py` → `data/processed/weekly_panel.csv.gz`, event panels for primary/secondary/placebo-year windows.
 - External research: verified the three candidate onion export policy dates; found concurrent shocks (Bangladesh stopped importing Indian onion after 2 Mar 2025 until ~17 Aug 2025; PSF buffer procurement 2025; buffer retail sale from 5 Sep 2024).
 - Next: write and commit `docs/RESEARCH_DESIGN.md` (pre-registration) BEFORE any outcome regression.
+
+### 2026-11-25 — Phase 3 (pre-registration)
+- `docs/RESEARCH_DESIGN.md` committed as "Pre-register research design" before any outcome regression.
+- Primary: 1 Apr 2025 duty withdrawal; onion vs 22 comparison vegetables in the same markets; commodity×market×week log price; unit FE + market×week FE; primary inference = placebo-commodity randomisation inference. Secondary: 13 Sep 2024 duty cut. Placebo year 2026.
+- Next: estimators + simulation tests (Phase 5/7), then EDA, results, robustness.
