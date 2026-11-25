@@ -823,6 +823,6 @@
     "placebo_year_not_within_half_of_main": true,
     "all_three_hold": true
   },
-  "runtime_seconds": 6.992694139480591,
+  "runtime_seconds": 6.978464126586914,
   "bootstrap_B": 999
 }

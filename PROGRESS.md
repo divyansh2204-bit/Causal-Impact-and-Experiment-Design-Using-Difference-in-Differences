@@ -19,7 +19,7 @@ around the existing workspace.
 | 5 | Estimation: baseline 2x2 DiD, TWFE, clustered SE, event study, permutation/placebo inference, wild cluster bootstrap | done |
 | 6 | Robustness: alternative controls, windows, placebo dates, transformations, exclusions, clustering sensitivity, pre-trend tests | done |
 | 7 | Tests (pytest): panel, treatment, time indicators, validation, missing values, simulated known-effect recovery | done |
-| 8 | Notebooks, docs (7 files), README with exact reproduction commands | pending |
+| 8 | Notebooks, docs (7 files), README with exact reproduction commands | done |
 | 9 | Final checks, `git ls-files` safety grep, create PRIVATE GitHub repo `agmarknet-policy-impact-did`, push | pending |
 
 ## Log
@@ -42,9 +42,16 @@ around the existing workspace.
 - Next: estimators + simulation tests (Phase 5/7), then EDA, results, robustness.
 
 ### 2026-11-25 — Phases 4–7 (session resumed after usage-limit stop)
-- Resume check: git log shows "Pre-register research design" (8871767) BEFORE any outcome regression; the only regressions run before it were none (estimator code was written and tested on SIMULATED data after it). No deviation from the pre-registration order.
+- Resume check: git log shows "Pre-register research design" (8871767) BEFORE any outcome regression. No real-data regression was run before it (estimator code was written after it and tested on SIMULATED data only). No deviation from the pre-registration order.
 - Monte Carlo (`scripts/run_simulation.py`, 200 reps × τ∈{0, 0.10}) had completed before the stop; outputs verified complete (400 draws) and committed.
 - EDA (`scripts/run_eda.py`): 9 figures + descriptive tables.
 - Analysis (`scripts/run_analysis.py`, ~7 s): main estimate −0.852 log points (−57%), RI p = 0.043 (= min attainable, J = 22); pre-trend RI p = 0.78 (clustered Wald rejects; known over-rejection); placebo year 2026 +0.358 (RI p 0.29); exposure (Nashik) −0.23, RI p 0.12; secondary Sep-2024 +0.43, RI p 0.12, pre-trend RI p 0.08. Only 13/30 onion units identify β under market×week FE.
 - Tests: 39 passing.
 - Next: notebooks, 6 remaining docs, README, final push.
+
+### 2026-11-25 — Phase 8
+- 4 executed notebooks (`scripts/build_notebooks.py`); notebook 03 re-estimates live and matches `results/`.
+- Docs: ARCHITECTURE, PROJECT_EXPLANATION, STATISTICAL_ASSUMPTIONS, RESULTS_INTERPRETATION, INTERVIEW_PREPARATION (30 Qs), IMPLEMENTATION_REPORT (incl. pre-registration audit); dated deviations (all additions) appended to RESEARCH_DESIGN §12; README with reproduction commands.
+- Full rerun (pipeline → EDA → analysis) is deterministic: panels byte-identical after decompression; summary.json differs only in runtime.
+- Side effect outside repo: `ipykernel install --user` registered kernelspec `python3` → this `.venv` (~/Library/Jupyter/kernels/python3).
+- Next: Phase 9 — safety grep, create PRIVATE repo `agmarknet-policy-impact-did`, push.
