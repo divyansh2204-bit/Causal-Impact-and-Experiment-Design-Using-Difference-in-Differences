@@ -41,7 +41,7 @@ def setup() -> None:
         "xtick.color": TEXT2, "ytick.color": TEXT2, "text.color": TEXT,
         "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6,
         "axes.spines.top": False, "axes.spines.right": False,
-        "font.size": 9.5, "axes.titlesize": 11.5, "axes.titleweight": "semibold",
+        "font.size": 9.5, "axes.titlesize": 11.5, "axes.titleweight": "bold",
         "axes.titlelocation": "left", "legend.frameon": False, "lines.linewidth": 2.0,
         "figure.dpi": 110, "savefig.dpi": 160, "savefig.bbox": "tight",
     })
@@ -57,11 +57,14 @@ def finish(fig, path: Path, source: str = SOURCE, note: str | None = None) -> Pa
 
 
 def event_lines(ax, events: dict[str, str] | None = None, ymax_frac: float = 0.98, label: bool = True) -> None:
+    lo, hi = ax.get_ylim()
     for i, (lab, d) in enumerate((events or EVENTS).items()):
         x = pd.Timestamp(d)
         ax.axvline(x, color=TEXT2, lw=0.9, ls="--", zorder=1)
-        if label:
-            ax.text(x, ax.get_ylim()[1], " " + lab, va="top", ha="left", fontsize=7.3, color=TEXT2)
+        if label:  # stagger labels vertically so neighbouring events never collide
+            y = hi - (hi - lo) * (0.02 + 0.13 * (i % 3))
+            ax.text(x, y, " " + lab, va="top", ha="left", fontsize=7.3, color=TEXT2,
+                    bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 1.0})
 
 
 def date_axis(ax, interval: int = 2) -> None:
@@ -88,7 +91,7 @@ def coverage_monthly(monthly: pd.DataFrame, path: Path) -> Path:
     axes[0].text(pd.Timestamp("2024-04-15"), axes[0].get_ylim()[1] * 0.97, "Apr 2024\ngap", ha="center", va="top", fontsize=7.5, color=TEXT2)
     axes[0].text(pd.Timestamp("2025-11-05"), axes[0].get_ylim()[1] * 0.97, " market\n renaming", ha="left", va="top", fontsize=7.5, color=TEXT2)
     axes[1].legend(loc="upper left", ncols=4, fontsize=8)
-    fig.suptitle("Data coverage: monthly price records by district, Jan 2024 – Oct 2026", x=0.0, ha="left", fontweight="semibold")
+    fig.suptitle("Data coverage: monthly price records by district, Jan 2024 – Oct 2026", x=0.0, y=1.04, ha="left", fontweight="bold")
     return finish(fig, path, note="Shaded: April 2024 (thin reporting). Dotted: Nov 2025 market renaming (duplicate reports under old and new names). Bengaluru data start Apr 2026.")
 
 
@@ -216,7 +219,7 @@ def seasonality(weekly: pd.DataFrame, path: Path, codes: dict[int, str]) -> Path
         ax.set_xlabel("Calendar month")
     np.atleast_1d(axes)[0].set_ylabel("Log price, deviation from unit mean")
     np.atleast_1d(axes)[-1].legend(loc="best", fontsize=8)
-    fig.suptitle("Seasonality: monthly price profile by year (dashed line: April)", x=0.0, ha="left", fontweight="semibold")
+    fig.suptitle("Seasonality: monthly price profile by year (dashed line: April)", x=0.0, y=1.06, ha="left", fontweight="bold")
     return finish(fig, path, note="Each commodity × market unit is centred on its own 2024–2026 mean; lines average across units. 2026 runs to October.")
 
 

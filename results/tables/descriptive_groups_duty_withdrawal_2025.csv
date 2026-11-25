@@ -1,0 +1,5 @@
+group,period,units,markets,unit_weeks,mean_log_price,sd_log_price,median_price_rs_qtl,mean_days_per_week
+Comparison vegetables,post,218,17,5340,7.7186,0.6522,2250.0,3.07
+Comparison vegetables,pre,218,17,5390,7.7303,0.6609,2500.0,4.34
+Onion (treated),post,30,30,729,7.1267,0.2017,1230.0,2.89
+Onion (treated),pre,30,30,731,8.0002,0.379,3100.0,3.91
