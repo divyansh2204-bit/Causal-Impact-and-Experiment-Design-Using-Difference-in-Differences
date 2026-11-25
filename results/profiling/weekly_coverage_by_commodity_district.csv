@@ -1,0 +1,332 @@
+commodity,district,units,unit_weeks,mean_unit_coverage
+Ginger(Green),Bengaluru,2,62,0.209
+Alsandikai,Bengaluru,1,31,0.209
+Banana,Bengaluru,1,31,0.209
+Beans,Bengaluru,1,31,0.209
+Beetroot,Bengaluru,1,31,0.209
+Bitter gourd,Bengaluru,1,31,0.209
+Bottle gourd,Bengaluru,1,31,0.209
+Brinjal,Bengaluru,1,31,0.209
+Bunch Beans,Bengaluru,1,31,0.209
+Carrot,Bengaluru,1,31,0.209
+Chikoos(Sapota),Bengaluru,1,31,0.209
+Drumstick,Bengaluru,1,31,0.209
+Grapes,Bengaluru,1,31,0.209
+Green Chilli,Bengaluru,1,31,0.209
+Green Gram (Moong)(Whole),Bengaluru,1,31,0.209
+Jowar(Sorghum),Bengaluru,1,31,0.209
+Karbuja(Musk Melon),Bengaluru,1,31,0.209
+Ladies Finger,Bengaluru,1,31,0.209
+Lime,Bengaluru,1,31,0.209
+Maize,Bengaluru,1,31,0.209
+Mousambi(Sweet Lime),Bengaluru,1,31,0.209
+Onion,Bengaluru,1,31,0.209
+Papaya,Bengaluru,1,31,0.209
+Peas Wet,Bengaluru,1,31,0.209
+Pineapple,Bengaluru,1,31,0.209
+Potato,Bengaluru,1,31,0.209
+Ragi (Finger Millet),Bengaluru,1,31,0.209
+Ridgeguard(Tori),Bengaluru,1,31,0.209
+Sweet Potato,Bengaluru,1,31,0.209
+Thondekai,Bengaluru,1,31,0.209
+Tomato,Bengaluru,1,31,0.209
+Wheat,Bengaluru,1,31,0.209
+White Pumpkin,Bengaluru,1,31,0.209
+Banana - Green,Bengaluru,1,30,0.203
+Bengal Gram(Gram)(Whole),Bengaluru,1,30,0.203
+Cabbage,Bengaluru,1,30,0.203
+Chapparad Avare,Bengaluru,1,30,0.203
+Cucumbar(Kheera),Bengaluru,1,30,0.203
+Groundnut,Bengaluru,1,30,0.203
+Knool Khol,Bengaluru,1,30,0.203
+Mustard,Bengaluru,1,30,0.203
+Seemebadnekai,Bengaluru,1,30,0.203
+Snakeguard,Bengaluru,1,30,0.203
+Sweet Pumpkin,Bengaluru,1,30,0.203
+Water Melon,Bengaluru,1,30,0.203
+Alasande Gram,Bengaluru,1,29,0.196
+Apple,Bengaluru,1,29,0.196
+Bajra(Pearl Millet/Cumbu),Bengaluru,1,29,0.196
+Bengal Gram Dal(Chana Dal),Bengaluru,1,29,0.196
+Capsicum,Bengaluru,1,29,0.196
+Cauliflower,Bengaluru,1,29,0.196
+Chennangi Dal,Bengaluru,1,29,0.196
+Dry Chillies,Bengaluru,1,29,0.196
+Green Gram Dal(Moong Dal),Bengaluru,1,29,0.196
+Green Peas,Bengaluru,1,29,0.196
+Pomegranate,Bengaluru,1,29,0.196
+Red gram split/Arhar dal/Tur dal,Bengaluru,1,29,0.196
+Rice,Bengaluru,1,29,0.196
+Black Gram (Urd Beans)(Whole),Bengaluru,1,28,0.189
+Black Gram Dal(Urd Dal),Bengaluru,1,28,0.189
+Corriander seed,Bengaluru,1,28,0.189
+Garlic,Bengaluru,1,28,0.189
+Kulthi(Horse Gram),Bengaluru,1,28,0.189
+"Sesamum(Sesame,Gingelly,Til)",Bengaluru,1,28,0.189
+Coconut,Bengaluru,1,27,0.182
+Ground Nut Seed,Bengaluru,1,27,0.182
+Tamarind Fruit,Bengaluru,1,27,0.182
+Foxtail Millet(Navane),Bengaluru,1,24,0.162
+Gur(Jaggery),Bengaluru,1,24,0.162
+Turmeric,Bengaluru,1,24,0.162
+Dry Grapes,Bengaluru,1,23,0.155
+Green Avare(W),Bengaluru,1,23,0.155
+Mango,Bengaluru,1,22,0.149
+Methi Seeds,Bengaluru,1,22,0.149
+Avare Dal,Bengaluru,1,20,0.135
+Soyabean,Bengaluru,1,19,0.128
+Suvarna Gadde,Bengaluru,1,17,0.115
+Elephant Yam (Suran),Bengaluru,1,15,0.101
+Copra,Bengaluru,1,11,0.074
+Orange,Bengaluru,1,11,0.074
+Black pepper,Bengaluru,1,7,0.047
+Paddy(Dhan)(Common),Bengaluru,1,1,0.007
+Tomato,Kolar,9,818,0.614
+Beans,Kolar,8,762,0.644
+Carrot,Kolar,8,726,0.613
+Brinjal,Kolar,7,636,0.614
+Green Chilli,Kolar,7,604,0.583
+Beetroot,Kolar,7,589,0.569
+Ridgeguard(Tori),Kolar,6,585,0.659
+Cucumbar(Kheera),Kolar,7,577,0.557
+Knool Khol,Kolar,8,560,0.473
+Capsicum,Kolar,6,547,0.616
+Cabbage,Kolar,7,526,0.508
+Potato,Kolar,8,514,0.434
+Cauliflower,Kolar,7,502,0.485
+Bitter gourd,Kolar,6,488,0.55
+Onion,Kolar,7,445,0.43
+Chilly Capsicum,Kolar,5,440,0.595
+Thondekai,Kolar,6,382,0.43
+Bottle gourd,Kolar,5,338,0.457
+Chapparad Avare,Kolar,6,338,0.381
+Bhindi(Ladies Finger),Kolar,6,277,0.312
+Rice,Kolar,7,272,0.263
+Ginger(Green),Kolar,5,258,0.349
+Garlic,Kolar,3,206,0.464
+Drumstick,Kolar,4,183,0.309
+Seemebadnekai,Kolar,3,149,0.336
+Coconut,Kolar,5,136,0.184
+Ladies Finger,Kolar,6,133,0.15
+Snakeguard,Kolar,6,129,0.145
+Paddy(Dhan)(Common),Kolar,6,120,0.135
+Maize,Kolar,7,115,0.111
+Gur(Jaggery),Kolar,3,111,0.25
+Bunch Beans,Kolar,3,105,0.236
+Ragi (Finger Millet),Kolar,5,100,0.135
+Red gram split/Arhar dal/Tur dal,Kolar,4,96,0.162
+Lime,Kolar,3,72,0.162
+Bengal Gram Dal(Chana Dal),Kolar,4,67,0.113
+Kulthi(Horse Gram),Kolar,4,60,0.101
+Green Avare(W),Kolar,5,56,0.076
+Thogrikai,Kolar,6,55,0.062
+Ground Nut Seed,Kolar,5,54,0.073
+Ginger(Dry),Kolar,1,53,0.358
+Alsandikai,Kolar,2,51,0.172
+Groundnut,Kolar,6,51,0.057
+Green Gram Dal(Moong Dal),Kolar,4,45,0.076
+Banana - Green,Kolar,4,44,0.074
+Mango,Kolar,5,40,0.054
+Black Gram Dal(Urd Dal),Kolar,4,39,0.066
+Bengal Gram(Gram)(Whole),Kolar,4,37,0.062
+Green Peas,Kolar,3,36,0.081
+Tamarind Fruit,Kolar,2,33,0.111
+Sweet Pumpkin,Kolar,3,30,0.068
+Corriander seed,Kolar,2,27,0.091
+Dry Chillies,Kolar,2,23,0.078
+Peas Wet,Kolar,3,22,0.05
+Avare Dal,Kolar,4,21,0.035
+Papaya,Kolar,1,21,0.142
+White Pumpkin,Kolar,4,21,0.035
+Green Gram (Moong)(Whole),Kolar,2,18,0.061
+Foxtail Millet(Navane),Kolar,2,15,0.051
+Jaggery,Kolar,2,15,0.051
+Wheat,Kolar,3,14,0.032
+Arhar (Tur/Red Gram)(Whole),Kolar,4,13,0.022
+Sweet Potato,Kolar,2,13,0.044
+Tamarind Seed,Kolar,3,13,0.029
+Arecanut(Betelnut/Supari),Kolar,2,12,0.041
+Chili Red,Kolar,1,12,0.081
+Grapes,Kolar,1,12,0.081
+Same/Savi,Kolar,3,12,0.027
+Bullar,Kolar,1,11,0.074
+Cashewnuts,Kolar,1,10,0.068
+Banana,Kolar,1,6,0.041
+Mango (Raw-Ripe),Kolar,1,6,0.041
+Copra,Kolar,1,5,0.034
+Alasande Gram,Kolar,3,4,0.009
+Ashgourd,Kolar,3,4,0.009
+Methi Seeds,Kolar,2,4,0.014
+Suvarna Gadde,Kolar,3,4,0.009
+Honge seed,Kolar,2,3,0.01
+Jowar(Sorghum),Kolar,2,3,0.01
+Black Gram (Urd Beans)(Whole),Kolar,1,2,0.014
+Castor Seed,Kolar,1,2,0.014
+Duster Beans,Kolar,1,2,0.014
+Millets,Kolar,2,2,0.007
+Tender Coconut,Kolar,2,2,0.007
+Antawala,Kolar,1,1,0.007
+Bajra(Pearl Millet/Cumbu),Kolar,1,1,0.007
+Barley(Jau),Kolar,1,1,0.007
+Black pepper,Kolar,1,1,0.007
+Chennangi Dal,Kolar,1,1,0.007
+Cowpea (Lobia/Karamani),Kolar,1,1,0.007
+Cowpea(Veg),Kolar,1,1,0.007
+Cummin Seed(Jeera),Kolar,1,1,0.007
+Neem Seed,Kolar,1,1,0.007
+"Sesamum(Sesame,Gingelly,Til)",Kolar,1,1,0.007
+Soapnut(Antawala/Retha),Kolar,1,1,0.007
+Turmeric,Kolar,1,1,0.007
+Water Melon,Kolar,1,1,0.007
+Onion,Nashik,28,2708,0.653
+Maize,Nashik,17,1438,0.572
+Wheat,Nashik,12,1238,0.697
+Bajra(Pearl Millet/Cumbu),Nashik,12,1106,0.623
+Bengal Gram(Gram)(Whole),Nashik,11,940,0.577
+Soyabean,Nashik,15,930,0.419
+Arhar (Tur/Red Gram)(Whole),Nashik,11,612,0.376
+Jowar(Sorghum),Nashik,8,551,0.465
+Green Gram (Moong)(Whole),Nashik,10,496,0.335
+Tomato,Nashik,8,448,0.378
+Brinjal,Nashik,6,318,0.358
+Cucumbar(Kheera),Nashik,5,291,0.393
+Black Gram (Urd Beans)(Whole),Nashik,8,250,0.211
+Groundnut,Nashik,6,249,0.28
+Bitter gourd,Nashik,6,245,0.276
+Pomegranate,Nashik,8,243,0.205
+Bhindi(Ladies Finger),Nashik,5,230,0.311
+Cabbage,Nashik,4,218,0.368
+Cauliflower,Nashik,3,210,0.473
+Chilly Capsicum,Nashik,2,202,0.682
+Guar,Nashik,3,198,0.446
+Beans,Nashik,5,184,0.249
+Bottle gourd,Nashik,3,178,0.401
+Ridgeguard(Tori),Nashik,1,148,1.0
+Carrot,Nashik,2,146,0.493
+Garlic,Nashik,1,146,0.986
+Potato,Nashik,1,146,0.986
+Green Chilli,Nashik,4,144,0.243
+Sweet Pumpkin,Nashik,1,139,0.939
+Ginger(Green),Nashik,1,135,0.912
+Banana,Nashik,1,117,0.791
+Tender Coconut,Nashik,1,117,0.791
+Lime,Nashik,1,115,0.777
+Guava,Nashik,1,114,0.77
+Papaya,Nashik,1,114,0.77
+Apple,Nashik,1,111,0.75
+Peas Wet,Nashik,1,102,0.689
+Orange,Nashik,1,90,0.608
+Chikoos(Sapota),Nashik,1,83,0.561
+Mataki,Nashik,6,83,0.093
+Karbuja(Musk Melon),Nashik,1,66,0.446
+Corriander seed,Nashik,3,63,0.142
+Tamarind Fruit,Nashik,6,60,0.068
+"Sesamum(Sesame,Gingelly,Til)",Nashik,3,53,0.119
+Cowpea (Lobia/Karamani),Nashik,3,49,0.11
+Kulthi(Horse Gram),Nashik,4,40,0.068
+Green Peas,Nashik,1,39,0.264
+Mango,Nashik,1,38,0.257
+Sunflower,Nashik,6,36,0.041
+Seetapal,Nashik,1,35,0.236
+Mousambi(Sweet Lime),Nashik,1,33,0.223
+Castor Seed,Nashik,3,32,0.072
+Amla(Nelli Kai),Nashik,1,26,0.176
+Long Melon(Kakri),Nashik,2,26,0.088
+Drumstick,Nashik,1,23,0.155
+Mango (Raw-Ripe),Nashik,2,19,0.064
+Mustard,Nashik,1,19,0.128
+Rice,Nashik,1,18,0.122
+Beetroot,Nashik,1,16,0.108
+Methi Seeds,Nashik,2,15,0.051
+Grapes,Nashik,1,14,0.095
+French Beans (Frasbean),Nashik,2,9,0.03
+Sweet Potato,Nashik,1,6,0.041
+Jute,Nashik,2,5,0.017
+Paddy(Dhan)(Common),Nashik,2,5,0.017
+Safflower,Nashik,1,2,0.014
+Water Melon,Nashik,1,2,0.014
+Ground Nut Seed,Nashik,1,1,0.007
+Tamarind Seed,Nashik,1,1,0.007
+Onion,Pune,16,1660,0.701
+Cabbage,Pune,11,1457,0.895
+Cucumbar(Kheera),Pune,11,1447,0.889
+Cauliflower,Pune,11,1441,0.885
+Brinjal,Pune,10,1345,0.909
+Bhindi(Ladies Finger),Pune,10,1330,0.899
+Bottle gourd,Pune,10,1326,0.896
+Green Chilli,Pune,10,1310,0.885
+Bitter gourd,Pune,10,1284,0.868
+Guar,Pune,10,1243,0.84
+Potato,Pune,11,1199,0.736
+Tomato,Pune,10,1176,0.795
+Chilly Capsicum,Pune,10,1174,0.793
+Ridgeguard(Tori),Pune,9,1113,0.836
+Carrot,Pune,9,1028,0.772
+Beans,Pune,8,1010,0.853
+Drumstick,Pune,9,950,0.713
+Beetroot,Pune,7,850,0.82
+Ginger(Green),Pune,8,726,0.613
+Little gourd (Kundru),Pune,7,702,0.678
+Peas Wet,Pune,7,691,0.667
+Mango (Raw-Ripe),Pune,8,469,0.396
+Garlic,Pune,7,440,0.425
+Maize,Pune,7,434,0.419
+Bajra(Pearl Millet/Cumbu),Pune,8,417,0.352
+Wheat,Pune,8,400,0.338
+Lime,Pune,5,391,0.528
+Papaya,Pune,6,384,0.432
+Bengal Gram(Gram)(Whole),Pune,8,367,0.31
+Pomegranate,Pune,5,354,0.478
+Water Melon,Pune,6,348,0.392
+Jowar(Sorghum),Pune,8,342,0.289
+Green Peas,Pune,3,339,0.764
+Sweet Potato,Pune,7,333,0.321
+Chikoos(Sapota),Pune,5,315,0.426
+Sweet Pumpkin,Pune,5,310,0.419
+Black Gram (Urd Beans)(Whole),Pune,7,296,0.286
+Pointed gourd (Parval),Pune,2,265,0.895
+Guava,Pune,4,263,0.444
+Green Gram (Moong)(Whole),Pune,5,260,0.351
+Elephant Yam (Suran),Pune,2,249,0.841
+Apple,Pune,2,232,0.784
+Banana,Pune,2,230,0.777
+Seetapal,Pune,6,230,0.259
+Orange,Pune,2,229,0.774
+Pineapple,Pune,2,217,0.733
+Amla(Nelli Kai),Pune,2,196,0.662
+Pumpkin,Pune,2,183,0.618
+Grapes,Pune,3,180,0.405
+Pear(Marasebu),Pune,2,180,0.608
+Gur(Jaggery),Pune,4,172,0.291
+Snakeguard,Pune,3,166,0.374
+Soyabean,Pune,6,155,0.175
+Corriander seed,Pune,2,148,0.5
+Lentil (Masur)(Whole),Pune,1,146,0.986
+Ragi (Finger Millet),Pune,1,146,0.986
+Arhar (Tur/Red Gram)(Whole),Pune,6,131,0.148
+French Beans (Frasbean),Pune,2,119,0.402
+Tender Coconut,Pune,3,118,0.266
+Plum,Pune,2,113,0.382
+Groundnut,Pune,7,105,0.101
+Rice,Pune,3,99,0.223
+Sunflower,Pune,2,94,0.318
+Jack Fruit,Pune,2,88,0.297
+Mousambi(Sweet Lime),Pune,3,69,0.155
+Mango,Pune,3,67,0.151
+Chow Chow,Pune,1,59,0.399
+Jamun(Narale Hannu),Pune,3,52,0.117
+Karbuja(Musk Melon),Pune,3,49,0.11
+Ground Nut Seed,Pune,1,34,0.23
+Cotton,Pune,1,27,0.182
+Peach,Pune,1,23,0.155
+Ginger(Dry),Pune,1,18,0.122
+Safflower,Pune,1,18,0.122
+Tamarind Fruit,Pune,2,16,0.054
+Cowpea (Lobia/Karamani),Pune,2,9,0.03
+Litchi,Pune,1,8,0.054
+Banana - Green,Pune,1,4,0.027
+Chili Red,Pune,2,3,0.01
+"Sesamum(Sesame,Gingelly,Til)",Pune,1,2,0.014
+Castor Seed,Pune,1,1,0.007
+Tamarind Seed,Pune,1,1,0.007
+Turmeric,Pune,1,1,0.007

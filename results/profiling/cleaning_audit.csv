@@ -1,0 +1,20 @@
+step,rows,detail
+raw rows loaded,264303,
+unparseable dates,0,rows with Arrival_Date not in DD/MM/YYYY
+raw market names -> canonical markets,171,171 raw names mapped to 69 canonical markets
+commodity spellings -> codes,172,172 spellings for 152 codes
+flag_missing_price,0,
+flag_nonpositive_price,8,
+flag_min_gt_max,1,
+flag_modal_outside_range,16,
+flag_implausible_low,19,
+flag_bad_date,0,
+flag_outlier,4840,
+"non Rs/quintal unit (excluded, never mixed)",30377,
+valid rows before de-duplication,233662,
+dedup: rows_in,233662,
+dedup: exact_duplicates_removed,4453,
+dedup: conflicting_duplicate_rows,1358,
+dedup: conflicting_duplicate_keys,679,
+dedup: rows_out,228530,
+clean valid records,228530,

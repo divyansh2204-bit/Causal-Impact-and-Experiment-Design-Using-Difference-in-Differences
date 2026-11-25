@@ -1,0 +1,8 @@
+source_file,district,rows,first_date,last_date,distinct_dates,raw_market_names,commodity_codes,commodity_spellings,grades,exact_duplicate_rows
+bengaluru_2025_2026.csv,Bengaluru,9220,2026-04-01,2026-10-31,175,3,83,83,5,0
+kolar_2024.csv,Kolar,25540,2024-01-01,2024-12-31,356,8,89,89,1,0
+kolar_2025_2026.csv,Kolar,20699,2025-01-01,2026-10-31,638,18,102,113,7,0
+nashik_2024.csv,Nashik,24712,2024-01-01,2024-12-31,355,26,70,70,2,0
+nashik_2025_2026.csv,Nashik,33685,2025-01-01,2026-10-31,659,83,75,82,3,0
+pune_2024.csv,Pune,65558,2024-01-01,2024-12-31,361,22,97,97,2,0
+pune_2025_2026.csv,Pune,84889,2025-01-01,2026-10-31,665,67,97,111,3,0

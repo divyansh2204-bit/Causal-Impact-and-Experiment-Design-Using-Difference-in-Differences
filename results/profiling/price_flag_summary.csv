@@ -1,0 +1,9 @@
+flag,rows,onion_rows,example_commodities
+flag_missing_price,0,0,
+flag_nonpositive_price,8,0,"Paddy(Dhan)(Common), Ragi (Finger Millet), Apple, Black Gram (Urd Beans)(Whole), Arhar (Tur/Red Gram)(Whole)"
+flag_min_gt_max,1,0,Ridgeguard(Tori)
+flag_modal_outside_range,16,0,"Paddy(Dhan)(Common), Ragi (Finger Millet), Black Gram (Urd Beans)(Whole), Beans, She Buffalo"
+flag_implausible_low,19,0,"Cauliflower, Water Melon, Hippe Seed, Guar, Papaya"
+flag_bad_date,0,0,
+flag_outlier,4840,6,"Methi(Leaves), Coriander(Leaves), Spinach, Onion Green, Coconut"
+non_quintal_unit,30377,0,"Coriander(Leaves), Methi(Leaves), Raddish, Spinach, Onion Green"

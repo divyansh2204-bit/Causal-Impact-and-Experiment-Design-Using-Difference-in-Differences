@@ -1,0 +1,803 @@
+unit_id,commodity_code,district,market,commodity,post_weeks_observed,pre_weeks_observed,pre_coverage,post_coverage,commodity_ok,district_ok,coverage_ok,unit_ok,commodity_units_ok,eligible
+103|Kolar|Bangarpet,103,Kolar,Bangarpet,Ginger(Green),17,15,0.8823529411764706,1.0,True,True,True,True,True,True
+103|Kolar|Chickkaballapura,103,Kolar,Chickkaballapura,Ginger(Green),0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+103|Kolar|Chintamani,103,Kolar,Chintamani,Ginger(Green),3,0,0.0,0.17647058823529413,True,True,False,False,False,False
+103|Kolar|Kolar,103,Kolar,Kolar,Ginger(Green),15,17,1.0,0.8823529411764706,True,True,True,True,True,True
+103|Nashik|Nasik,103,Nashik,Nasik,Ginger(Green),11,17,1.0,0.6470588235294118,True,True,True,True,True,True
+103|Pune|Junnar(Narayangaon),103,Pune,Junnar(Narayangaon),Ginger(Green),17,17,1.0,1.0,True,True,True,True,True,True
+103|Pune|Khed(Chakan),103,Pune,Khed(Chakan),Ginger(Green),17,6,0.35294117647058826,1.0,True,True,False,False,False,False
+103|Pune|Manchar,103,Pune,Manchar,Ginger(Green),17,17,1.0,1.0,True,True,True,True,True,True
+103|Pune|Pune,103,Pune,Pune,Ginger(Green),17,17,1.0,1.0,True,True,True,True,True,True
+103|Pune|Pune(Moshi),103,Pune,Pune(Moshi),Ginger(Green),17,17,1.0,1.0,True,True,True,True,True,True
+103|Pune|Pune(Pimpri),103,Pune,Pune(Pimpri),Ginger(Green),0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+108|Kolar|Bangarpet,108,Kolar,Bangarpet,Corriander seed,13,2,0.11764705882352941,0.7647058823529411,False,True,False,False,False,False
+108|Nashik|Lasalgaon,108,Nashik,Lasalgaon,Corriander seed,3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+108|Nashik|Lasalgaon(Niphad),108,Nashik,Lasalgaon(Niphad),Corriander seed,7,7,0.4117647058823529,0.4117647058823529,False,True,False,False,False,False
+108|Pune|Indapur(Bhigwan),108,Pune,Indapur(Bhigwan),Corriander seed,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+108|Pune|Pune,108,Pune,Pune,Corriander seed,17,17,1.0,1.0,False,True,True,False,False,False
+10|Kolar|Chickkaballapura,10,Kolar,Chickkaballapura,Groundnut,6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+10|Kolar|Chintamani,10,Kolar,Chintamani,Groundnut,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+10|Kolar|Kolar,10,Kolar,Kolar,Groundnut,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+10|Kolar|Mulbagal,10,Kolar,Mulbagal,Groundnut,8,3,0.17647058823529413,0.47058823529411764,False,True,False,False,False,False
+10|Nashik|Lasalgaon,10,Nashik,Lasalgaon,Groundnut,15,14,0.8235294117647058,0.8823529411764706,False,True,True,False,False,False
+10|Nashik|Lasalgaon(Niphad),10,Nashik,Lasalgaon(Niphad),Groundnut,2,4,0.23529411764705882,0.11764705882352941,False,True,False,False,False,False
+10|Nashik|Malegaon,10,Nashik,Malegaon,Groundnut,1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+10|Nashik|Nandgaon,10,Nashik,Nandgaon,Groundnut,3,11,0.6470588235294118,0.17647058823529413,False,True,False,False,False,False
+10|Nashik|Nasik,10,Nashik,Nasik,Groundnut,17,17,1.0,1.0,False,True,True,False,False,False
+10|Nashik|Sinner,10,Nashik,Sinner,Groundnut,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+10|Pune|Baramati,10,Pune,Baramati,Groundnut,14,7,0.4117647058823529,0.8235294117647058,False,True,False,False,False,False
+10|Pune|Indapur(Nimgaon Ketki),10,Pune,Indapur(Nimgaon Ketki),Groundnut,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+10|Pune|Shirur,10,Pune,Shirur,Groundnut,2,1,0.058823529411764705,0.11764705882352941,False,True,False,False,False,False
+114|Kolar|Bangarpet,114,Kolar,Bangarpet,Kulthi(Horse Gram),6,1,0.058823529411764705,0.35294117647058826,False,True,False,False,False,False
+114|Kolar|Chintamani,114,Kolar,Chintamani,Kulthi(Horse Gram),1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+114|Kolar|Kolar,114,Kolar,Kolar,Kulthi(Horse Gram),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+114|Kolar|Malur,114,Kolar,Malur,Kulthi(Horse Gram),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+114|Nashik|Devala,114,Nashik,Devala,Kulthi(Horse Gram),1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+114|Nashik|Malegaon,114,Nashik,Malegaon,Kulthi(Horse Gram),2,5,0.29411764705882354,0.11764705882352941,False,True,False,False,False,False
+11|Nashik|Lasalgaon,11,Nashik,Lasalgaon,"Sesamum(Sesame,Gingelly,Til)",2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+11|Nashik|Lasalgaon(Niphad),11,Nashik,Lasalgaon(Niphad),"Sesamum(Sesame,Gingelly,Til)",4,3,0.17647058823529413,0.23529411764705882,False,True,False,False,False,False
+11|Nashik|Malegaon,11,Nashik,Malegaon,"Sesamum(Sesame,Gingelly,Til)",2,10,0.5882352941176471,0.11764705882352941,False,True,False,False,False,False
+11|Pune|Indapur(Bhigwan),11,Pune,Indapur(Bhigwan),"Sesamum(Sesame,Gingelly,Til)",1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+121|Kolar|Malur,121,Kolar,Malur,Foxtail Millet(Navane),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+122|Kolar|Malur,122,Kolar,Malur,Same/Savi,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+123|Kolar|Gowribidanoor,123,Kolar,Gowribidanoor,Castor Seed,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+123|Nashik|Lasalgaon(Niphad),123,Nashik,Lasalgaon(Niphad),Castor Seed,0,7,0.4117647058823529,0.0,False,True,False,False,False,False
+123|Nashik|Malegaon,123,Nashik,Malegaon,Castor Seed,0,5,0.29411764705882354,0.0,False,True,False,False,False,False
+123|Nashik|Sinner,123,Nashik,Sinner,Castor Seed,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+123|Pune|Shirur,123,Pune,Shirur,Castor Seed,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+124|Kolar|Gowribidanoor,124,Kolar,Gowribidanoor,Honge seed,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+129|Kolar|Malur,129,Kolar,Malur,Copra,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+12|Nashik|Lasalgaon(Niphad),12,Nashik,Lasalgaon(Niphad),Mustard,1,4,0.23529411764705882,0.058823529411764705,False,True,False,False,False,False
+132|Kolar|Bangarpet,132,Kolar,Bangarpet,Dry Chillies,3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+132|Kolar|Chintamani,132,Kolar,Chintamani,Dry Chillies,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+138|Kolar|Bangarpet,138,Kolar,Bangarpet,Coconut,16,15,0.8823529411764706,0.9411764705882353,False,True,True,False,False,False
+138|Kolar|Chickkaballapura,138,Kolar,Chickkaballapura,Coconut,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+138|Kolar|Chintamani,138,Kolar,Chintamani,Coconut,0,2,0.11764705882352941,0.0,False,True,False,False,False,False
+13|Nashik|Chandvad,13,Nashik,Chandvad,Soyabean,11,0,0.0,0.6470588235294118,False,True,False,False,False,False
+13|Nashik|Kalvan,13,Nashik,Kalvan,Soyabean,3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+13|Nashik|Lasalgaon,13,Nashik,Lasalgaon,Soyabean,17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+13|Nashik|Lasalgaon(Niphad),13,Nashik,Lasalgaon(Niphad),Soyabean,16,17,1.0,0.9411764705882353,False,True,True,False,False,False
+13|Nashik|Lasalgaon(Vinchur),13,Nashik,Lasalgaon(Vinchur),Soyabean,17,17,1.0,1.0,False,True,True,False,False,False
+13|Nashik|Malegaon,13,Nashik,Malegaon,Soyabean,11,16,0.9411764705882353,0.6470588235294118,False,True,True,False,False,False
+13|Nashik|Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,13,Nashik,Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,Soyabean,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+13|Nashik|Manmad,13,Nashik,Manmad,Soyabean,12,8,0.47058823529411764,0.7058823529411765,False,True,False,False,False,False
+13|Nashik|Nandgaon,13,Nashik,Nandgaon,Soyabean,17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+13|Nashik|Shivsiddha Govind Producer Company Limited Sanchal,13,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,Soyabean,7,0,0.0,0.4117647058823529,False,True,False,False,False,False
+13|Nashik|Sinner,13,Nashik,Sinner,Soyabean,12,3,0.17647058823529413,0.7058823529411765,False,True,False,False,False,False
+13|Nashik|Yeola,13,Nashik,Yeola,Soyabean,17,15,0.8823529411764706,1.0,False,True,True,False,False,False
+13|Pune|Baramati,13,Pune,Baramati,Soyabean,15,8,0.47058823529411764,0.8823529411764706,False,True,False,False,False,False
+13|Pune|Indapur,13,Pune,Indapur,Soyabean,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+13|Pune|Indapur(Nimgaon Ketki),13,Pune,Indapur(Nimgaon Ketki),Soyabean,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+13|Pune|Nira(Saswad),13,Pune,Nira(Saswad),Soyabean,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+13|Pune|Shirur,13,Pune,Shirur,Soyabean,11,3,0.17647058823529413,0.6470588235294118,False,True,False,False,False,False
+140|Kolar|Gowribidanoor,140,Kolar,Gowribidanoor,Arecanut(Betelnut/Supari),2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+140|Kolar|Malur,140,Kolar,Malur,Arecanut(Betelnut/Supari),2,1,0.058823529411764705,0.11764705882352941,False,True,False,False,False,False
+14|Nashik|Lasalgaon,14,Nashik,Lasalgaon,Sunflower,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+14|Nashik|Lasalgaon(Niphad),14,Nashik,Lasalgaon(Niphad),Sunflower,5,6,0.35294117647058826,0.29411764705882354,False,True,False,False,False,False
+14|Nashik|Malegaon,14,Nashik,Malegaon,Sunflower,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+14|Pune|Baramati,14,Pune,Baramati,Sunflower,14,8,0.47058823529411764,0.8235294117647058,False,True,False,False,False,False
+152|Kolar|Chickkaballapura,152,Kolar,Chickkaballapura,Sweet Potato,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+152|Nashik|Nasik,152,Nashik,Nasik,Sweet Potato,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+152|Pune|Khed(Chakan),152,Pune,Khed(Chakan),Sweet Potato,7,3,0.17647058823529413,0.4117647058823529,True,True,False,False,False,False
+152|Pune|Manchar,152,Pune,Manchar,Sweet Potato,4,5,0.29411764705882354,0.23529411764705882,True,True,False,False,False,False
+152|Pune|Pune,152,Pune,Pune,Sweet Potato,17,17,1.0,1.0,True,True,True,True,False,False
+152|Pune|Pune(Moshi),152,Pune,Pune(Moshi),Sweet Potato,13,9,0.5294117647058824,0.7647058823529411,True,True,False,False,False,False
+153|Kolar|Bangarpet,153,Kolar,Bangarpet,Carrot,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+153|Kolar|Chickkaballapura,153,Kolar,Chickkaballapura,Carrot,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+153|Kolar|Chintamani,153,Kolar,Chintamani,Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Kolar|Gowribidanoor,153,Kolar,Gowribidanoor,Carrot,14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,True,True
+153|Kolar|Kolar,153,Kolar,Kolar,Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Kolar|Malur,153,Kolar,Malur,Carrot,14,14,0.8235294117647058,0.8235294117647058,True,True,True,True,True,True
+153|Kolar|Mulbagal,153,Kolar,Mulbagal,Carrot,1,1,0.058823529411764705,0.058823529411764705,True,True,False,False,False,False
+153|Nashik|Nasik,153,Nashik,Nasik,Carrot,17,15,0.8823529411764706,1.0,True,True,True,True,True,True
+153|Nashik|Premium Krushi Utpanna Bazar,153,Nashik,Premium Krushi Utpanna Bazar,Carrot,0,3,0.17647058823529413,0.0,True,True,False,False,False,False
+153|Pune|Junnar(Narayangaon),153,Pune,Junnar(Narayangaon),Carrot,16,12,0.7058823529411765,0.9411764705882353,True,True,True,True,True,True
+153|Pune|Junnar(Otur),153,Pune,Junnar(Otur),Carrot,16,15,0.8823529411764706,0.9411764705882353,True,True,True,True,True,True
+153|Pune|Khed(Chakan),153,Pune,Khed(Chakan),Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Pune|Manchar,153,Pune,Manchar,Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Pune|Pune,153,Pune,Pune,Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Pune|Pune(Khadiki),153,Pune,Pune(Khadiki),Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Pune|Pune(Manjri),153,Pune,Pune(Manjri),Carrot,3,0,0.0,0.17647058823529413,True,True,False,False,False,False
+153|Pune|Pune(Moshi),153,Pune,Pune(Moshi),Carrot,17,17,1.0,1.0,True,True,True,True,True,True
+153|Pune|Pune(Pimpri),153,Pune,Pune(Pimpri),Carrot,2,0,0.0,0.11764705882352941,True,True,False,False,False,False
+154|Kolar|Bangarpet,154,Kolar,Bangarpet,Cabbage,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+154|Kolar|Chickkaballapura,154,Kolar,Chickkaballapura,Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Kolar|Chintamani,154,Kolar,Chintamani,Cabbage,1,2,0.11764705882352941,0.058823529411764705,True,True,False,False,False,False
+154|Kolar|Gowribidanoor,154,Kolar,Gowribidanoor,Cabbage,13,16,0.9411764705882353,0.7647058823529411,True,True,True,True,True,True
+154|Kolar|Kolar,154,Kolar,Kolar,Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Kolar|Malur,154,Kolar,Malur,Cabbage,10,10,0.5882352941176471,0.5882352941176471,True,True,False,False,False,False
+154|Nashik|Ghoti,154,Nashik,Ghoti,Cabbage,9,8,0.47058823529411764,0.5294117647058824,True,True,False,False,False,False
+154|Nashik|Nasik,154,Nashik,Nasik,Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Nashik|Premium Krushi Utpanna Bazar,154,Nashik,Premium Krushi Utpanna Bazar,Cabbage,0,2,0.11764705882352941,0.0,True,True,False,False,False,False
+154|Pune|Junnar(Narayangaon),154,Pune,Junnar(Narayangaon),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Junnar(Otur),154,Pune,Junnar(Otur),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Khed,154,Pune,Khed,Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Khed(Chakan),154,Pune,Khed(Chakan),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Manchar,154,Pune,Manchar,Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Pune,154,Pune,Pune,Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Pune(Khadiki),154,Pune,Pune(Khadiki),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Pune(Manjri),154,Pune,Pune(Manjri),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Pune(Moshi),154,Pune,Pune(Moshi),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+154|Pune|Pune(Pimpri),154,Pune,Pune(Pimpri),Cabbage,17,17,1.0,1.0,True,True,True,True,True,True
+156|Kolar|Bangarpet,156,Kolar,Bangarpet,Snakeguard,10,13,0.7647058823529411,0.5882352941176471,True,True,False,False,False,False
+156|Kolar|Chickkaballapura,156,Kolar,Chickkaballapura,Snakeguard,12,15,0.8823529411764706,0.7058823529411765,True,True,True,True,False,False
+156|Kolar|Gowribidanoor,156,Kolar,Gowribidanoor,Snakeguard,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+156|Pune|Pune,156,Pune,Pune,Snakeguard,17,17,1.0,1.0,True,True,True,True,False,False
+156|Pune|Pune(Moshi),156,Pune,Pune(Moshi),Snakeguard,9,4,0.23529411764705882,0.5294117647058824,True,True,False,False,False,False
+157|Kolar|Bangarpet,157,Kolar,Bangarpet,Beetroot,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+157|Kolar|Chickkaballapura,157,Kolar,Chickkaballapura,Beetroot,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+157|Kolar|Chintamani,157,Kolar,Chintamani,Beetroot,17,17,1.0,1.0,True,True,True,True,True,True
+157|Kolar|Gowribidanoor,157,Kolar,Gowribidanoor,Beetroot,14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,True,True
+157|Kolar|Kolar,157,Kolar,Kolar,Beetroot,17,17,1.0,1.0,True,True,True,True,True,True
+157|Kolar|Malur,157,Kolar,Malur,Beetroot,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+157|Nashik|Premium Krushi Utpanna Bazar,157,Nashik,Premium Krushi Utpanna Bazar,Beetroot,4,1,0.058823529411764705,0.23529411764705882,True,True,False,False,False,False
+157|Pune|Junnar(Narayangaon),157,Pune,Junnar(Narayangaon),Beetroot,17,17,1.0,1.0,True,True,True,True,True,True
+157|Pune|Junnar(Otur),157,Pune,Junnar(Otur),Beetroot,17,17,1.0,1.0,True,True,True,True,True,True
+157|Pune|Manchar,157,Pune,Manchar,Beetroot,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+157|Pune|Pune,157,Pune,Pune,Beetroot,17,17,1.0,1.0,True,True,True,True,True,True
+157|Pune|Pune(Khadiki),157,Pune,Pune(Khadiki),Beetroot,0,2,0.11764705882352941,0.0,True,True,False,False,False,False
+157|Pune|Pune(Moshi),157,Pune,Pune(Moshi),Beetroot,17,17,1.0,1.0,True,True,True,True,True,True
+157|Pune|Pune(Pimpri),157,Pune,Pune(Pimpri),Beetroot,11,3,0.17647058823529413,0.6470588235294118,True,True,False,False,False,False
+158|Kolar|Malur,158,Kolar,Malur,White Pumpkin,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+159|Kolar|Bangarpet,159,Kolar,Bangarpet,Cucumbar(Kheera),17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+159|Kolar|Chickkaballapura,159,Kolar,Chickkaballapura,Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Kolar|Chintamani,159,Kolar,Chintamani,Cucumbar(Kheera),16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+159|Kolar|Gowribidanoor,159,Kolar,Gowribidanoor,Cucumbar(Kheera),4,13,0.7647058823529411,0.23529411764705882,True,True,False,False,False,False
+159|Kolar|Kolar,159,Kolar,Kolar,Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Nashik|Chandvad,159,Nashik,Chandvad,Cucumbar(Kheera),0,12,0.7058823529411765,0.0,True,True,False,False,False,False
+159|Nashik|Ghoti,159,Nashik,Ghoti,Cucumbar(Kheera),9,8,0.47058823529411764,0.5294117647058824,True,True,False,False,False,False
+159|Nashik|Nasik,159,Nashik,Nasik,Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Junnar(Narayangaon),159,Pune,Junnar(Narayangaon),Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Junnar(Otur),159,Pune,Junnar(Otur),Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Khed,159,Pune,Khed,Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Khed(Chakan),159,Pune,Khed(Chakan),Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Manchar,159,Pune,Manchar,Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Pune,159,Pune,Pune,Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Pune(Khadiki),159,Pune,Pune(Khadiki),Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Pune(Manjri),159,Pune,Pune(Manjri),Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Pune(Moshi),159,Pune,Pune(Moshi),Cucumbar(Kheera),17,17,1.0,1.0,True,True,True,True,True,True
+159|Pune|Pune(Pimpri),159,Pune,Pune(Pimpri),Cucumbar(Kheera),16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+15|Pune|Baramati,15,Pune,Baramati,Cotton,7,0,0.0,0.4117647058823529,False,True,False,False,False,False
+160|Kolar|Bangarpet,160,Kolar,Bangarpet,Ridgeguard(Tori),17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+160|Kolar|Chickkaballapura,160,Kolar,Chickkaballapura,Ridgeguard(Tori),16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+160|Kolar|Chintamani,160,Kolar,Chintamani,Ridgeguard(Tori),17,15,0.8823529411764706,1.0,True,True,True,True,True,True
+160|Kolar|Gowribidanoor,160,Kolar,Gowribidanoor,Ridgeguard(Tori),13,16,0.9411764705882353,0.7647058823529411,True,True,True,True,True,True
+160|Kolar|Kolar,160,Kolar,Kolar,Ridgeguard(Tori),17,17,1.0,1.0,True,True,True,True,True,True
+160|Nashik|Nasik,160,Nashik,Nasik,Ridgeguard(Tori),17,17,1.0,1.0,True,True,True,True,True,True
+160|Pune|Junnar(Narayangaon),160,Pune,Junnar(Narayangaon),Ridgeguard(Tori),16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+160|Pune|Junnar(Otur),160,Pune,Junnar(Otur),Ridgeguard(Tori),8,3,0.17647058823529413,0.47058823529411764,True,True,False,False,False,False
+160|Pune|Khed(Chakan),160,Pune,Khed(Chakan),Ridgeguard(Tori),17,17,1.0,1.0,True,True,True,True,True,True
+160|Pune|Manchar,160,Pune,Manchar,Ridgeguard(Tori),16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+160|Pune|Pune,160,Pune,Pune,Ridgeguard(Tori),17,17,1.0,1.0,True,True,True,True,True,True
+160|Pune|Pune(Khadiki),160,Pune,Pune(Khadiki),Ridgeguard(Tori),16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+160|Pune|Pune(Manjri),160,Pune,Pune(Manjri),Ridgeguard(Tori),17,17,1.0,1.0,True,True,True,True,True,True
+160|Pune|Pune(Moshi),160,Pune,Pune(Moshi),Ridgeguard(Tori),17,17,1.0,1.0,True,True,True,True,True,True
+160|Pune|Pune(Pimpri),160,Pune,Pune(Pimpri),Ridgeguard(Tori),5,5,0.29411764705882354,0.29411764705882354,True,True,False,False,False,False
+162|Kolar|Bangarpet,162,Kolar,Bangarpet,Thondekai,9,14,0.8235294117647058,0.5294117647058824,True,True,False,False,False,False
+162|Kolar|Chickkaballapura,162,Kolar,Chickkaballapura,Thondekai,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+162|Kolar|Chintamani,162,Kolar,Chintamani,Thondekai,0,7,0.4117647058823529,0.0,True,True,False,False,False,False
+162|Kolar|Gowribidanoor,162,Kolar,Gowribidanoor,Thondekai,13,13,0.7647058823529411,0.7647058823529411,True,True,True,True,True,True
+162|Kolar|Kolar,162,Kolar,Kolar,Thondekai,17,17,1.0,1.0,True,True,True,True,True,True
+164|Kolar|Bangarpet,164,Kolar,Bangarpet,Capsicum,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+164|Kolar|Chickkaballapura,164,Kolar,Chickkaballapura,Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+164|Kolar|Chintamani,164,Kolar,Chintamani,Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+164|Kolar|Kolar,164,Kolar,Kolar,Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+164|Kolar|Malur,164,Kolar,Malur,Capsicum,8,10,0.5882352941176471,0.47058823529411764,True,True,False,False,False,False
+165|Kolar|Bangarpet,165,Kolar,Bangarpet,Green Avare(W),4,1,0.058823529411764705,0.23529411764705882,True,True,False,False,False,False
+165|Kolar|Chintamani,165,Kolar,Chintamani,Green Avare(W),0,3,0.17647058823529413,0.0,True,True,False,False,False,False
+165|Kolar|Kolar,165,Kolar,Kolar,Green Avare(W),3,0,0.0,0.17647058823529413,True,True,False,False,False,False
+166|Kolar|Bangarpet,166,Kolar,Bangarpet,Alsandikai,12,5,0.29411764705882354,0.7058823529411765,True,True,False,False,False,False
+166|Kolar|Chintamani,166,Kolar,Chintamani,Alsandikai,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+167|Pune|Manchar,167,Pune,Manchar,Chow Chow,12,5,0.29411764705882354,0.7058823529411765,True,True,False,False,False,False
+168|Kolar|Bangarpet,168,Kolar,Bangarpet,Drumstick,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+168|Kolar|Chickkaballapura,168,Kolar,Chickkaballapura,Drumstick,4,9,0.5294117647058824,0.23529411764705882,True,True,False,False,False,False
+168|Kolar|Chintamani,168,Kolar,Chintamani,Drumstick,9,8,0.47058823529411764,0.5294117647058824,True,True,False,False,False,False
+168|Nashik|Nasik,168,Nashik,Nasik,Drumstick,0,5,0.29411764705882354,0.0,True,True,False,False,False,False
+168|Pune|Junnar(Narayangaon),168,Pune,Junnar(Narayangaon),Drumstick,16,15,0.8823529411764706,0.9411764705882353,True,True,True,True,True,True
+168|Pune|Junnar(Otur),168,Pune,Junnar(Otur),Drumstick,14,15,0.8823529411764706,0.8235294117647058,True,True,True,True,True,True
+168|Pune|Khed(Chakan),168,Pune,Khed(Chakan),Drumstick,17,17,1.0,1.0,True,True,True,True,True,True
+168|Pune|Manchar,168,Pune,Manchar,Drumstick,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+168|Pune|Pune,168,Pune,Pune,Drumstick,17,17,1.0,1.0,True,True,True,True,True,True
+168|Pune|Pune(Khadiki),168,Pune,Pune(Khadiki),Drumstick,0,10,0.5882352941176471,0.0,True,True,False,False,False,False
+168|Pune|Pune(Manjri),168,Pune,Pune(Manjri),Drumstick,6,16,0.9411764705882353,0.35294117647058826,True,True,False,False,False,False
+168|Pune|Pune(Moshi),168,Pune,Pune(Moshi),Drumstick,17,17,1.0,1.0,True,True,True,True,True,True
+168|Pune|Pune(Pimpri),168,Pune,Pune(Pimpri),Drumstick,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+169|Kolar|Bangarpet,169,Kolar,Bangarpet,Chapparad Avare,7,16,0.9411764705882353,0.4117647058823529,True,True,False,False,False,False
+169|Kolar|Chickkaballapura,169,Kolar,Chickkaballapura,Chapparad Avare,0,11,0.6470588235294118,0.0,True,True,False,False,False,False
+169|Kolar|Kolar,169,Kolar,Kolar,Chapparad Avare,17,17,1.0,1.0,True,True,True,True,False,False
+169|Kolar|Malur,169,Kolar,Malur,Chapparad Avare,4,9,0.5294117647058824,0.23529411764705882,True,True,False,False,False,False
+16|Nashik|Devala,16,Nashik,Devala,Jute,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+16|Nashik|Lasalgaon(Niphad),16,Nashik,Lasalgaon(Niphad),Jute,1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+170|Kolar|Bangarpet,170,Kolar,Bangarpet,Thogrikai,3,3,0.17647058823529413,0.17647058823529413,True,True,False,False,False,False
+170|Kolar|Chickkaballapura,170,Kolar,Chickkaballapura,Thogrikai,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+170|Kolar|Gowribidanoor,170,Kolar,Gowribidanoor,Thogrikai,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+170|Kolar|Kolar,170,Kolar,Kolar,Thogrikai,9,2,0.11764705882352941,0.5294117647058824,True,True,False,False,False,False
+172|Kolar|Bangarpet,172,Kolar,Bangarpet,Mango (Raw-Ripe),0,6,0.35294117647058826,0.0,False,True,False,False,False,False
+172|Nashik|Nasik,172,Nashik,Nasik,Mango (Raw-Ripe),0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+172|Pune|Junnar(Otur),172,Pune,Junnar(Otur),Mango (Raw-Ripe),0,11,0.6470588235294118,0.0,False,True,False,False,False,False
+172|Pune|Manchar,172,Pune,Manchar,Mango (Raw-Ripe),1,16,0.9411764705882353,0.058823529411764705,False,True,False,False,False,False
+172|Pune|Pune,172,Pune,Pune,Mango (Raw-Ripe),17,17,1.0,1.0,False,True,True,False,False,False
+172|Pune|Pune(Khadiki),172,Pune,Pune(Khadiki),Mango (Raw-Ripe),0,5,0.29411764705882354,0.0,False,True,False,False,False,False
+172|Pune|Pune(Manjri),172,Pune,Pune(Manjri),Mango (Raw-Ripe),0,7,0.4117647058823529,0.0,False,True,False,False,False,False
+172|Pune|Pune(Moshi),172,Pune,Pune(Moshi),Mango (Raw-Ripe),11,11,0.6470588235294118,0.6470588235294118,False,True,True,False,False,False
+172|Pune|Pune(Pimpri),172,Pune,Pune(Pimpri),Mango (Raw-Ripe),0,7,0.4117647058823529,0.0,False,True,False,False,False,False
+173|Kolar|Bangarpet,173,Kolar,Bangarpet,Sweet Pumpkin,13,9,0.5294117647058824,0.7647058823529411,True,True,False,False,False,False
+173|Nashik|Nasik,173,Nashik,Nasik,Sweet Pumpkin,17,17,1.0,1.0,True,True,True,True,True,True
+173|Pune|Junnar(Otur),173,Pune,Junnar(Otur),Sweet Pumpkin,14,6,0.35294117647058826,0.8235294117647058,True,True,False,False,False,False
+173|Pune|Manchar,173,Pune,Manchar,Sweet Pumpkin,12,10,0.5882352941176471,0.7058823529411765,True,True,False,False,False,False
+173|Pune|Pune,173,Pune,Pune,Sweet Pumpkin,17,17,1.0,1.0,True,True,True,True,True,True
+173|Pune|Pune(Khadiki),173,Pune,Pune(Khadiki),Sweet Pumpkin,12,11,0.6470588235294118,0.7058823529411765,True,True,True,True,True,True
+174|Kolar|Bangarpet,174,Kolar,Bangarpet,Peas Wet,1,6,0.35294117647058826,0.058823529411764705,True,True,False,False,False,False
+174|Nashik|Nasik,174,Nashik,Nasik,Peas Wet,17,6,0.35294117647058826,1.0,True,True,False,False,False,False
+174|Pune|Junnar(Narayangaon),174,Pune,Junnar(Narayangaon),Peas Wet,17,7,0.4117647058823529,1.0,True,True,False,False,False,False
+174|Pune|Khed(Chakan),174,Pune,Khed(Chakan),Peas Wet,17,15,0.8823529411764706,1.0,True,True,True,True,True,True
+174|Pune|Manchar,174,Pune,Manchar,Peas Wet,17,8,0.47058823529411764,1.0,True,True,False,False,False,False
+174|Pune|Pune,174,Pune,Pune,Peas Wet,17,17,1.0,1.0,True,True,True,True,True,True
+174|Pune|Pune(Khadiki),174,Pune,Pune(Khadiki),Peas Wet,6,1,0.058823529411764705,0.35294117647058826,True,True,False,False,False,False
+174|Pune|Pune(Moshi),174,Pune,Pune(Moshi),Peas Wet,17,17,1.0,1.0,True,True,True,True,True,True
+176|Kolar|Bangarpet,176,Kolar,Bangarpet,Seemebadnekai,12,10,0.5882352941176471,0.7058823529411765,True,True,False,False,False,False
+176|Kolar|Chickkaballapura,176,Kolar,Chickkaballapura,Seemebadnekai,16,12,0.7058823529411765,0.9411764705882353,True,True,True,True,False,False
+177|Kolar|Bangarpet,177,Kolar,Bangarpet,Knool Khol,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+177|Kolar|Chickkaballapura,177,Kolar,Chickkaballapura,Knool Khol,17,17,1.0,1.0,True,True,True,True,True,True
+177|Kolar|Chintamani,177,Kolar,Chintamani,Knool Khol,17,15,0.8823529411764706,1.0,True,True,True,True,True,True
+177|Kolar|Gowribidanoor,177,Kolar,Gowribidanoor,Knool Khol,12,0,0.0,0.7058823529411765,True,True,False,False,False,False
+177|Kolar|Kolar,177,Kolar,Kolar,Knool Khol,17,17,1.0,1.0,True,True,True,True,True,True
+177|Kolar|Malur,177,Kolar,Malur,Knool Khol,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+177|Kolar|Mulbagal,177,Kolar,Mulbagal,Knool Khol,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+178|Kolar|Bangarpet,178,Kolar,Bangarpet,Suvarna Gadde,1,1,0.058823529411764705,0.058823529411764705,True,True,False,False,False,False
+17|Nashik|Nasik,17,Nashik,Nasik,Apple,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+17|Pune|Pune,17,Pune,Pune,Apple,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+17|Pune|Pune(Moshi),17,Pune,Pune(Moshi),Apple,17,0,0.0,1.0,False,True,False,False,False,False
+180|Nashik|Nasik,180,Nashik,Nasik,Lime,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+180|Pune|Junnar(Narayangaon),180,Pune,Junnar(Narayangaon),Lime,6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+180|Pune|Junnar(Otur),180,Pune,Junnar(Otur),Lime,12,0,0.0,0.7058823529411765,False,True,False,False,False,False
+180|Pune|Manchar,180,Pune,Manchar,Lime,14,1,0.058823529411764705,0.8235294117647058,False,True,False,False,False,False
+180|Pune|Pune,180,Pune,Pune,Lime,17,0,0.0,1.0,False,True,False,False,False,False
+180|Pune|Pune(Moshi),180,Pune,Pune(Moshi),Lime,17,0,0.0,1.0,False,True,False,False,False,False
+182|Pune|Pune,182,Pune,Pune,Jack Fruit,9,0,0.0,0.5294117647058824,False,True,False,False,False,False
+185|Nashik|Nasik,185,Nashik,Nasik,Guava,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+185|Pune|Indapur,185,Pune,Indapur,Guava,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+185|Pune|Manchar,185,Pune,Manchar,Guava,4,0,0.0,0.23529411764705882,False,True,False,False,False,False
+185|Pune|Pune,185,Pune,Pune,Guava,17,0,0.0,1.0,False,True,False,False,False,False
+185|Pune|Pune(Manjri),185,Pune,Pune(Manjri),Guava,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+187|Nashik|Nasik,187,Nashik,Nasik,Karbuja(Musk Melon),6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+18|Nashik|Nasik,18,Nashik,Nasik,Orange,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+18|Pune|Pune,18,Pune,Pune,Orange,17,0,0.0,1.0,False,True,False,False,False,False
+18|Pune|Pune(Moshi),18,Pune,Pune(Moshi),Orange,17,0,0.0,1.0,False,True,False,False,False,False
+190|Nashik|Nasik,190,Nashik,Nasik,Pomegranate,17,0,0.0,1.0,False,True,False,False,False,False
+190|Nashik|Pimpalgaon Baswant,190,Nashik,Pimpalgaon Baswant,Pomegranate,10,0,0.0,0.5882352941176471,False,True,False,False,False,False
+190|Nashik|Satana,190,Nashik,Satana,Pomegranate,3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+190|Pune|Indapur,190,Pune,Indapur,Pomegranate,16,0,0.0,0.9411764705882353,False,True,False,False,False,False
+190|Pune|Junnar(Alephata),190,Pune,Junnar(Alephata),Pomegranate,6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+190|Pune|Pune,190,Pune,Pune,Pomegranate,17,0,0.0,1.0,False,True,False,False,False,False
+190|Pune|Pune(Manjri),190,Pune,Pune(Manjri),Pomegranate,6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+190|Pune|Pune(Moshi),190,Pune,Pune(Moshi),Pomegranate,17,0,0.0,1.0,False,True,False,False,False,False
+19|Nashik|Nasik,19,Nashik,Nasik,Banana,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+19|Pune|Pune,19,Pune,Pune,Banana,17,0,0.0,1.0,False,True,False,False,False,False
+19|Pune|Pune(Moshi),19,Pune,Pune(Moshi),Banana,17,0,0.0,1.0,False,True,False,False,False,False
+1|Kolar|Bangarpet,1,Kolar,Bangarpet,Wheat,3,1,0.058823529411764705,0.17647058823529413,False,True,False,False,False,False
+1|Kolar|Gowribidanoor,1,Kolar,Gowribidanoor,Wheat,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+1|Nashik|Devala,1,Nashik,Devala,Wheat,17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+1|Nashik|Kalvan,1,Nashik,Kalvan,Wheat,6,9,0.5294117647058824,0.35294117647058826,False,True,False,False,False,False
+1|Nashik|Lasalgaon,1,Nashik,Lasalgaon,Wheat,17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+1|Nashik|Lasalgaon(Niphad),1,Nashik,Lasalgaon(Niphad),Wheat,16,17,1.0,0.9411764705882353,False,True,True,False,False,False
+1|Nashik|Lasalgaon(Vinchur),1,Nashik,Lasalgaon(Vinchur),Wheat,2,17,1.0,0.11764705882352941,False,True,False,False,False,False
+1|Nashik|Malegaon,1,Nashik,Malegaon,Wheat,16,16,0.9411764705882353,0.9411764705882353,False,True,True,False,False,False
+1|Nashik|Manmad,1,Nashik,Manmad,Wheat,16,8,0.47058823529411764,0.9411764705882353,False,True,False,False,False,False
+1|Nashik|Nandgaon,1,Nashik,Nandgaon,Wheat,17,17,1.0,1.0,False,True,True,False,False,False
+1|Nashik|Satana,1,Nashik,Satana,Wheat,16,14,0.8235294117647058,0.9411764705882353,False,True,True,False,False,False
+1|Nashik|Sinner,1,Nashik,Sinner,Wheat,12,3,0.17647058823529413,0.7058823529411765,False,True,False,False,False,False
+1|Nashik|Yeola,1,Nashik,Yeola,Wheat,17,11,0.6470588235294118,1.0,False,True,True,False,False,False
+1|Pune|Baramati,1,Pune,Baramati,Wheat,16,13,0.7647058823529411,0.9411764705882353,False,True,True,False,False,False
+1|Pune|Dound,1,Pune,Dound,Wheat,15,17,1.0,0.8823529411764706,False,True,True,False,False,False
+1|Pune|Indapur,1,Pune,Indapur,Wheat,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+1|Pune|Indapur(Nimgaon Ketki),1,Pune,Indapur(Nimgaon Ketki),Wheat,5,8,0.47058823529411764,0.29411764705882354,False,True,False,False,False,False
+1|Pune|Nira(Saswad),1,Pune,Nira(Saswad),Wheat,2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+1|Pune|Pune,1,Pune,Pune,Wheat,6,2,0.11764705882352941,0.35294117647058826,False,True,False,False,False,False
+1|Pune|Shirur,1,Pune,Shirur,Wheat,10,3,0.17647058823529413,0.5882352941176471,False,True,False,False,False,False
+200|Nashik|Nasik,200,Nashik,Nasik,Tender Coconut,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+200|Pune|Pune,200,Pune,Pune,Tender Coconut,17,0,0.0,1.0,False,True,False,False,False,False
+201|Nashik|Nasik,201,Nashik,Nasik,Seetapal,13,0,0.0,0.7647058823529411,False,True,False,False,False,False
+201|Pune|Indapur,201,Pune,Indapur,Seetapal,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+201|Pune|Junnar(Alephata),201,Pune,Junnar(Alephata),Seetapal,5,0,0.0,0.29411764705882354,False,True,False,False,False,False
+201|Pune|Manchar,201,Pune,Manchar,Seetapal,8,1,0.058823529411764705,0.47058823529411764,False,True,False,False,False,False
+201|Pune|Pune,201,Pune,Pune,Seetapal,17,0,0.0,1.0,False,True,False,False,False,False
+201|Pune|Pune(Manjri),201,Pune,Pune(Manjri),Seetapal,12,1,0.058823529411764705,0.7058823529411765,False,True,False,False,False,False
+201|Pune|Pune(Moshi),201,Pune,Pune(Moshi),Seetapal,15,0,0.0,0.8823529411764706,False,True,False,False,False,False
+208|Kolar|Bangarpet,208,Kolar,Bangarpet,Tamarind Seed,5,1,0.058823529411764705,0.29411764705882354,False,True,False,False,False,False
+208|Kolar|Chintamani,208,Kolar,Chintamani,Tamarind Seed,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+209|Kolar|Chintamani,209,Kolar,Chintamani,Antawala,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+20|Pune|Pune(Moshi),20,Pune,Pune(Moshi),Mango,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+21|Pune|Pune,21,Pune,Pune,Pineapple,17,0,0.0,1.0,False,True,False,False,False,False
+21|Pune|Pune(Moshi),21,Pune,Pune(Moshi),Pineapple,16,0,0.0,0.9411764705882353,False,True,False,False,False,False
+224|Kolar|Bangarpet,224,Kolar,Bangarpet,Bunch Beans,9,15,0.8823529411764706,0.5294117647058824,True,True,False,False,False,False
+224|Kolar|Chintamani,224,Kolar,Chintamani,Bunch Beans,17,17,1.0,1.0,True,True,True,True,False,False
+22|Pune|Pune,22,Pune,Pune,Grapes,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+22|Pune|Pune(Moshi),22,Pune,Pune(Moshi),Grapes,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+23|Kolar|Bangarpet,23,Kolar,Bangarpet,Onion,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+23|Kolar|Chickkaballapura,23,Kolar,Chickkaballapura,Onion,17,14,0.8235294117647058,1.0,True,True,True,True,True,True
+23|Kolar|Chintamani,23,Kolar,Chintamani,Onion,7,6,0.35294117647058826,0.4117647058823529,True,True,False,False,False,False
+23|Kolar|Gowribidanoor,23,Kolar,Gowribidanoor,Onion,13,16,0.9411764705882353,0.7647058823529411,True,True,True,True,True,True
+23|Kolar|Kolar,23,Kolar,Kolar,Onion,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+23|Kolar|Malur,23,Kolar,Malur,Onion,7,9,0.5294117647058824,0.4117647058823529,True,True,False,False,False,False
+23|Nashik|Chandvad,23,Nashik,Chandvad,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Devala,23,Nashik,Devala,Onion,16,16,0.9411764705882353,0.9411764705882353,True,True,True,True,True,True
+23|Nashik|Dindori,23,Nashik,Dindori,Onion,0,9,0.5294117647058824,0.0,True,True,False,False,False,False
+23|Nashik|Dindori(Vani),23,Nashik,Dindori(Vani),Onion,16,9,0.5294117647058824,0.9411764705882353,True,True,False,False,False,False
+23|Nashik|Kalvan,23,Nashik,Kalvan,Onion,17,12,0.7058823529411765,1.0,True,True,True,True,True,True
+23|Nashik|Lasalgaon,23,Nashik,Lasalgaon,Onion,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+23|Nashik|Lasalgaon(Niphad),23,Nashik,Lasalgaon(Niphad),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Lasalgaon(Vinchur),23,Nashik,Lasalgaon(Vinchur),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Malharshree Farmers Producer Co Ltd,23,Nashik,Malharshree Farmers Producer Co Ltd,Onion,12,13,0.7647058823529411,0.7058823529411765,True,True,True,True,True,True
+23|Nashik|Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,23,Nashik,Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,Onion,2,12,0.7058823529411765,0.11764705882352941,True,True,False,False,False,False
+23|Nashik|Manmad,23,Nashik,Manmad,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Nampur,23,Nashik,Nampur,Onion,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+23|Nashik|Nandgaon,23,Nashik,Nandgaon,Onion,16,16,0.9411764705882353,0.9411764705882353,True,True,True,True,True,True
+23|Nashik|Nasik,23,Nashik,Nasik,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Pimpalgaon Baswant,23,Nashik,Pimpalgaon Baswant,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Pimpalgaon Baswant(Saykheda),23,Nashik,Pimpalgaon Baswant(Saykheda),Onion,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+23|Nashik|Premium Krushi Utpanna Bazar,23,Nashik,Premium Krushi Utpanna Bazar,Onion,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+23|Nashik|Satana,23,Nashik,Satana,Onion,15,15,0.8823529411764706,0.8823529411764706,True,True,True,True,True,True
+23|Nashik|Shivsiddha Govind Producer Company Limited Sanchal,23,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,Onion,14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,True,True
+23|Nashik|Shree Rameshwar Krushi Market,23,Nashik,Shree Rameshwar Krushi Market,Onion,14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,True,True
+23|Nashik|Sinner,23,Nashik,Sinner,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Nashik|Umrane,23,Nashik,Umrane,Onion,16,8,0.47058823529411764,0.9411764705882353,True,True,False,False,False,False
+23|Nashik|Yeola,23,Nashik,Yeola,Onion,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+23|Pune|Baramati,23,Pune,Baramati,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Indapur,23,Pune,Indapur,Onion,5,12,0.7058823529411765,0.29411764705882354,True,True,False,False,False,False
+23|Pune|Junnar,23,Pune,Junnar,Onion,12,14,0.8235294117647058,0.7058823529411765,True,True,True,True,True,True
+23|Pune|Junnar(Alephata),23,Pune,Junnar(Alephata),Onion,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+23|Pune|Junnar(Narayangaon),23,Pune,Junnar(Narayangaon),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Junnar(Otur),23,Pune,Junnar(Otur),Onion,15,17,1.0,0.8823529411764706,True,True,True,True,True,True
+23|Pune|Khed(Chakan),23,Pune,Khed(Chakan),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Manchar,23,Pune,Manchar,Onion,14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,True,True
+23|Pune|Pune,23,Pune,Pune,Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Pune(Khadiki),23,Pune,Pune(Khadiki),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Pune(Manjri),23,Pune,Pune(Manjri),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Pune(Moshi),23,Pune,Pune(Moshi),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Pune(Pimpri),23,Pune,Pune(Pimpri),Onion,17,17,1.0,1.0,True,True,True,True,True,True
+23|Pune|Shirur,23,Pune,Shirur,Onion,15,2,0.11764705882352941,0.8823529411764706,True,True,False,False,False,False
+24|Kolar|Bangarpet,24,Kolar,Bangarpet,Potato,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+24|Kolar|Chickkaballapura,24,Kolar,Chickkaballapura,Potato,17,13,0.7647058823529411,1.0,True,True,True,True,True,True
+24|Kolar|Chintamani,24,Kolar,Chintamani,Potato,7,6,0.35294117647058826,0.4117647058823529,True,True,False,False,False,False
+24|Kolar|Kolar,24,Kolar,Kolar,Potato,17,17,1.0,1.0,True,True,True,True,True,True
+24|Kolar|Malur,24,Kolar,Malur,Potato,8,5,0.29411764705882354,0.47058823529411764,True,True,False,False,False,False
+24|Nashik|Nasik,24,Nashik,Nasik,Potato,17,17,1.0,1.0,True,True,True,True,True,True
+24|Pune|Junnar,24,Pune,Junnar,Potato,11,0,0.0,0.6470588235294118,True,True,False,False,False,False
+24|Pune|Junnar(Narayangaon),24,Pune,Junnar(Narayangaon),Potato,14,14,0.8235294117647058,0.8235294117647058,True,True,True,True,True,True
+24|Pune|Junnar(Otur),24,Pune,Junnar(Otur),Potato,17,9,0.5294117647058824,1.0,True,True,False,False,False,False
+24|Pune|Khed(Chakan),24,Pune,Khed(Chakan),Potato,17,17,1.0,1.0,True,True,True,True,True,True
+24|Pune|Manchar,24,Pune,Manchar,Potato,15,13,0.7647058823529411,0.8823529411764706,True,True,True,True,True,True
+24|Pune|Pune,24,Pune,Pune,Potato,17,17,1.0,1.0,True,True,True,True,True,True
+24|Pune|Pune(Khadiki),24,Pune,Pune(Khadiki),Potato,17,17,1.0,1.0,True,True,True,True,True,True
+24|Pune|Pune(Manjri),24,Pune,Pune(Manjri),Potato,17,17,1.0,1.0,True,True,True,True,True,True
+24|Pune|Pune(Moshi),24,Pune,Pune(Moshi),Potato,17,17,1.0,1.0,True,True,True,True,True,True
+25|Kolar|Bangarpet,25,Kolar,Bangarpet,Garlic,16,16,0.9411764705882353,0.9411764705882353,False,True,True,False,False,False
+25|Kolar|Chickkaballapura,25,Kolar,Chickkaballapura,Garlic,14,7,0.4117647058823529,0.8235294117647058,False,True,False,False,False,False
+25|Kolar|Chintamani,25,Kolar,Chintamani,Garlic,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+25|Nashik|Nasik,25,Nashik,Nasik,Garlic,17,17,1.0,1.0,False,True,True,False,False,False
+25|Pune|Junnar(Narayangaon),25,Pune,Junnar(Narayangaon),Garlic,5,6,0.35294117647058826,0.29411764705882354,False,True,False,False,False,False
+25|Pune|Manchar,25,Pune,Manchar,Garlic,11,4,0.23529411764705882,0.6470588235294118,False,True,False,False,False,False
+25|Pune|Pune,25,Pune,Pune,Garlic,17,17,1.0,1.0,False,True,True,False,False,False
+25|Pune|Pune(Moshi),25,Pune,Pune(Moshi),Garlic,17,17,1.0,1.0,False,True,True,False,False,False
+260|Kolar|Bangarpet,260,Kolar,Bangarpet,Red gram split/Arhar dal/Tur dal,13,12,0.7058823529411765,0.7647058823529411,False,True,True,False,False,False
+260|Kolar|Gowribidanoor,260,Kolar,Gowribidanoor,Red gram split/Arhar dal/Tur dal,3,2,0.11764705882352941,0.17647058823529413,False,True,False,False,False,False
+260|Kolar|Kolar,260,Kolar,Kolar,Red gram split/Arhar dal/Tur dal,4,5,0.29411764705882354,0.23529411764705882,False,True,False,False,False,False
+260|Kolar|Malur,260,Kolar,Malur,Red gram split/Arhar dal/Tur dal,1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+261|Kolar|Chintamani,261,Kolar,Chintamani,Tamarind Fruit,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+261|Nashik|Devala,261,Nashik,Devala,Tamarind Fruit,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+261|Nashik|Lasalgaon(Niphad),261,Nashik,Lasalgaon(Niphad),Tamarind Fruit,0,5,0.29411764705882354,0.0,False,True,False,False,False,False
+261|Nashik|Nandgaon,261,Nashik,Nandgaon,Tamarind Fruit,0,2,0.11764705882352941,0.0,False,True,False,False,False,False
+261|Pune|Manchar,261,Pune,Manchar,Tamarind Fruit,0,2,0.11764705882352941,0.0,False,True,False,False,False,False
+261|Pune|Shirur,261,Pune,Shirur,Tamarind Fruit,0,2,0.11764705882352941,0.0,False,True,False,False,False,False
+263|Kolar|Bangarpet,263,Kolar,Bangarpet,Bengal Gram Dal(Chana Dal),11,10,0.5882352941176471,0.6470588235294118,False,True,False,False,False,False
+263|Kolar|Kolar,263,Kolar,Kolar,Bengal Gram Dal(Chana Dal),1,4,0.23529411764705882,0.058823529411764705,False,True,False,False,False,False
+263|Kolar|Malur,263,Kolar,Malur,Bengal Gram Dal(Chana Dal),1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+264|Kolar|Bangarpet,264,Kolar,Bangarpet,Black Gram Dal(Urd Dal),1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+264|Kolar|Gowribidanoor,264,Kolar,Gowribidanoor,Black Gram Dal(Urd Dal),3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+264|Kolar|Kolar,264,Kolar,Kolar,Black Gram Dal(Urd Dal),3,4,0.23529411764705882,0.17647058823529413,False,True,False,False,False,False
+264|Kolar|Malur,264,Kolar,Malur,Black Gram Dal(Urd Dal),0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+265|Kolar|Bangarpet,265,Kolar,Bangarpet,Green Gram Dal(Moong Dal),5,8,0.47058823529411764,0.29411764705882354,False,True,False,False,False,False
+265|Kolar|Gowribidanoor,265,Kolar,Gowribidanoor,Green Gram Dal(Moong Dal),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+265|Kolar|Kolar,265,Kolar,Kolar,Green Gram Dal(Moong Dal),1,3,0.17647058823529413,0.058823529411764705,False,True,False,False,False,False
+265|Kolar|Malur,265,Kolar,Malur,Green Gram Dal(Moong Dal),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+268|Kolar|Bangarpet,268,Kolar,Bangarpet,Ground Nut Seed,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+268|Kolar|Kolar,268,Kolar,Kolar,Ground Nut Seed,10,8,0.47058823529411764,0.5882352941176471,False,True,False,False,False,False
+268|Kolar|Malur,268,Kolar,Malur,Ground Nut Seed,0,3,0.17647058823529413,0.0,False,True,False,False,False,False
+269|Kolar|Bangarpet,269,Kolar,Bangarpet,Avare Dal,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+269|Kolar|Chintamani,269,Kolar,Chintamani,Avare Dal,0,2,0.11764705882352941,0.0,False,True,False,False,False,False
+269|Kolar|Malur,269,Kolar,Malur,Avare Dal,1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+26|Kolar|Malur,26,Kolar,Malur,Chili Red,2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+26|Pune|Indapur(Bhigwan),26,Pune,Indapur(Bhigwan),Chili Red,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+26|Pune|Shirur,26,Pune,Shirur,Chili Red,0,2,0.11764705882352941,0.0,False,True,False,False,False,False
+27|Kolar|Chickkaballapura,27,Kolar,Chickkaballapura,Ginger(Dry),14,0,0.0,0.8235294117647058,False,True,False,False,False,False
+27|Pune|Junnar(Otur),27,Pune,Junnar(Otur),Ginger(Dry),3,2,0.11764705882352941,0.17647058823529413,False,True,False,False,False,False
+281|Kolar|Bangarpet,281,Kolar,Bangarpet,Alasande Gram,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+28|Nashik|Devala,28,Nashik,Devala,Bajra(Pearl Millet/Cumbu),17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+28|Nashik|Kalvan,28,Nashik,Kalvan,Bajra(Pearl Millet/Cumbu),9,8,0.47058823529411764,0.5294117647058824,False,True,False,False,False,False
+28|Nashik|Lasalgaon,28,Nashik,Lasalgaon,Bajra(Pearl Millet/Cumbu),17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+28|Nashik|Lasalgaon(Niphad),28,Nashik,Lasalgaon(Niphad),Bajra(Pearl Millet/Cumbu),15,17,1.0,0.8823529411764706,False,True,True,False,False,False
+28|Nashik|Lasalgaon(Vinchur),28,Nashik,Lasalgaon(Vinchur),Bajra(Pearl Millet/Cumbu),0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+28|Nashik|Malegaon,28,Nashik,Malegaon,Bajra(Pearl Millet/Cumbu),16,16,0.9411764705882353,0.9411764705882353,False,True,True,False,False,False
+28|Nashik|Manmad,28,Nashik,Manmad,Bajra(Pearl Millet/Cumbu),17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+28|Nashik|Nandgaon,28,Nashik,Nandgaon,Bajra(Pearl Millet/Cumbu),17,17,1.0,1.0,False,True,True,False,False,False
+28|Nashik|Satana,28,Nashik,Satana,Bajra(Pearl Millet/Cumbu),16,15,0.8823529411764706,0.9411764705882353,False,True,True,False,False,False
+28|Nashik|Sinner,28,Nashik,Sinner,Bajra(Pearl Millet/Cumbu),12,2,0.11764705882352941,0.7058823529411765,False,True,False,False,False,False
+28|Nashik|Yeola,28,Nashik,Yeola,Bajra(Pearl Millet/Cumbu),17,15,0.8823529411764706,1.0,False,True,True,False,False,False
+28|Pune|Dound,28,Pune,Dound,Bajra(Pearl Millet/Cumbu),15,17,1.0,0.8823529411764706,False,True,True,False,False,False
+28|Pune|Indapur,28,Pune,Indapur,Bajra(Pearl Millet/Cumbu),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+28|Pune|Indapur(Nimgaon Ketki),28,Pune,Indapur(Nimgaon Ketki),Bajra(Pearl Millet/Cumbu),3,8,0.47058823529411764,0.17647058823529413,False,True,False,False,False,False
+28|Pune|Nira(Saswad),28,Pune,Nira(Saswad),Bajra(Pearl Millet/Cumbu),2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+28|Pune|Pune,28,Pune,Pune,Bajra(Pearl Millet/Cumbu),17,17,1.0,1.0,False,True,True,False,False,False
+28|Pune|Shirur,28,Pune,Shirur,Bajra(Pearl Millet/Cumbu),7,4,0.23529411764705882,0.4117647058823529,False,True,False,False,False,False
+295|Kolar|Bangarpet,295,Kolar,Bangarpet,Chennangi Dal,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+296|Pune|Pune,296,Pune,Pune,Elephant Yam (Suran),17,17,1.0,1.0,True,True,True,True,False,False
+296|Pune|Pune(Moshi),296,Pune,Pune(Moshi),Elephant Yam (Suran),14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,False,False
+298|Pune|Junnar(Otur),298,Pune,Junnar(Otur),French Beans (Frasbean),7,2,0.11764705882352941,0.4117647058823529,True,True,False,False,False,False
+298|Pune|Manchar,298,Pune,Manchar,French Beans (Frasbean),17,7,0.4117647058823529,1.0,True,True,False,False,False,False
+2|Kolar|Bangarpet,2,Kolar,Bangarpet,Paddy(Dhan)(Common),17,13,0.7647058823529411,1.0,False,True,True,False,False,False
+2|Kolar|Chintamani,2,Kolar,Chintamani,Paddy(Dhan)(Common),1,6,0.35294117647058826,0.058823529411764705,False,True,False,False,False,False
+2|Kolar|Gowribidanoor,2,Kolar,Gowribidanoor,Paddy(Dhan)(Common),2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+2|Kolar|Kolar,2,Kolar,Kolar,Paddy(Dhan)(Common),5,0,0.0,0.29411764705882354,False,True,False,False,False,False
+302|Pune|Junnar(Narayangaon),302,Pune,Junnar(Narayangaon),Little gourd (Kundru),17,17,1.0,1.0,True,True,True,True,True,True
+302|Pune|Junnar(Otur),302,Pune,Junnar(Otur),Little gourd (Kundru),17,17,1.0,1.0,True,True,True,True,True,True
+302|Pune|Manchar,302,Pune,Manchar,Little gourd (Kundru),15,17,1.0,0.8823529411764706,True,True,True,True,True,True
+302|Pune|Pune,302,Pune,Pune,Little gourd (Kundru),17,17,1.0,1.0,True,True,True,True,True,True
+302|Pune|Pune(Moshi),302,Pune,Pune(Moshi),Little gourd (Kundru),17,17,1.0,1.0,True,True,True,True,True,True
+303|Pune|Pune,303,Pune,Pune,Pointed gourd (Parval),17,17,1.0,1.0,True,True,True,True,False,False
+303|Pune|Pune(Moshi),303,Pune,Pune(Moshi),Pointed gourd (Parval),16,17,1.0,0.9411764705882353,True,True,True,True,False,False
+304|Nashik|Premium Krushi Utpanna Bazar,304,Nashik,Premium Krushi Utpanna Bazar,Long Melon(Kakri),9,3,0.17647058823529413,0.5294117647058824,True,True,False,False,False,False
+30|Kolar|Bangarpet,30,Kolar,Bangarpet,Ragi (Finger Millet),7,4,0.23529411764705882,0.4117647058823529,False,True,False,False,False,False
+30|Kolar|Chintamani,30,Kolar,Chintamani,Ragi (Finger Millet),1,7,0.4117647058823529,0.058823529411764705,False,True,False,False,False,False
+30|Kolar|Gowribidanoor,30,Kolar,Gowribidanoor,Ragi (Finger Millet),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+30|Kolar|Kolar,30,Kolar,Kolar,Ragi (Finger Millet),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+30|Kolar|Mulbagal,30,Kolar,Mulbagal,Ragi (Finger Millet),2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+30|Pune|Pune,30,Pune,Pune,Ragi (Finger Millet),17,17,1.0,1.0,False,True,True,False,False,False
+329|Pune|Pune,329,Pune,Pune,Plum,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+329|Pune|Pune(Moshi),329,Pune,Pune(Moshi),Plum,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+330|Pune|Pune,330,Pune,Pune,Pear(Marasebu),17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+330|Pune|Pune(Moshi),330,Pune,Pune(Moshi),Pear(Marasebu),8,0,0.0,0.47058823529411764,False,True,False,False,False,False
+331|Pune|Pune,331,Pune,Pune,Peach,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+34|Kolar|Bangarpet,34,Kolar,Bangarpet,Cauliflower,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+34|Kolar|Chickkaballapura,34,Kolar,Chickkaballapura,Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Kolar|Chintamani,34,Kolar,Chintamani,Cauliflower,0,2,0.11764705882352941,0.0,True,True,False,False,False,False
+34|Kolar|Gowribidanoor,34,Kolar,Gowribidanoor,Cauliflower,13,15,0.8823529411764706,0.7647058823529411,True,True,True,True,True,True
+34|Kolar|Kolar,34,Kolar,Kolar,Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Kolar|Malur,34,Kolar,Malur,Cauliflower,2,0,0.0,0.11764705882352941,True,True,False,False,False,False
+34|Nashik|Ghoti,34,Nashik,Ghoti,Cauliflower,9,7,0.4117647058823529,0.5294117647058824,True,True,False,False,False,False
+34|Nashik|Nasik,34,Nashik,Nasik,Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Junnar(Narayangaon),34,Pune,Junnar(Narayangaon),Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Junnar(Otur),34,Pune,Junnar(Otur),Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Khed,34,Pune,Khed,Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Khed(Chakan),34,Pune,Khed(Chakan),Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Manchar,34,Pune,Manchar,Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Pune,34,Pune,Pune,Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Pune(Khadiki),34,Pune,Pune(Khadiki),Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Pune(Manjri),34,Pune,Pune(Manjri),Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Pune(Moshi),34,Pune,Pune(Moshi),Cauliflower,17,17,1.0,1.0,True,True,True,True,True,True
+34|Pune|Pune(Pimpri),34,Pune,Pune(Pimpri),Cauliflower,17,15,0.8823529411764706,1.0,True,True,True,True,True,True
+355|Nashik|Nasik,355,Nashik,Nasik,Amla(Nelli Kai),7,0,0.0,0.4117647058823529,False,True,False,False,False,False
+355|Pune|Pune,355,Pune,Pune,Amla(Nelli Kai),17,0,0.0,1.0,False,True,False,False,False,False
+355|Pune|Pune(Moshi),355,Pune,Pune(Moshi),Amla(Nelli Kai),9,0,0.0,0.5294117647058824,False,True,False,False,False,False
+35|Kolar|Bangarpet,35,Kolar,Bangarpet,Brinjal,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+35|Kolar|Chickkaballapura,35,Kolar,Chickkaballapura,Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Kolar|Chintamani,35,Kolar,Chintamani,Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Kolar|Gowribidanoor,35,Kolar,Gowribidanoor,Brinjal,13,16,0.9411764705882353,0.7647058823529411,True,True,True,True,True,True
+35|Kolar|Kolar,35,Kolar,Kolar,Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Kolar|Mulbagal,35,Kolar,Mulbagal,Brinjal,3,2,0.11764705882352941,0.17647058823529413,True,True,False,False,False,False
+35|Nashik|Chandvad,35,Nashik,Chandvad,Brinjal,0,12,0.7058823529411765,0.0,True,True,False,False,False,False
+35|Nashik|Ghoti,35,Nashik,Ghoti,Brinjal,10,8,0.47058823529411764,0.5882352941176471,True,True,False,False,False,False
+35|Nashik|Nasik,35,Nashik,Nasik,Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Nashik|Premium Krushi Utpanna Bazar,35,Nashik,Premium Krushi Utpanna Bazar,Brinjal,8,3,0.17647058823529413,0.47058823529411764,True,True,False,False,False,False
+35|Pune|Junnar(Narayangaon),35,Pune,Junnar(Narayangaon),Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Junnar(Otur),35,Pune,Junnar(Otur),Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Khed,35,Pune,Khed,Brinjal,13,6,0.35294117647058826,0.7647058823529411,True,True,False,False,False,False
+35|Pune|Khed(Chakan),35,Pune,Khed(Chakan),Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Manchar,35,Pune,Manchar,Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Pune,35,Pune,Pune,Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Pune(Khadiki),35,Pune,Pune(Khadiki),Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Pune(Manjri),35,Pune,Pune(Manjri),Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Pune(Moshi),35,Pune,Pune(Moshi),Brinjal,17,17,1.0,1.0,True,True,True,True,True,True
+35|Pune|Pune(Pimpri),35,Pune,Pune(Pimpri),Brinjal,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+36|Kolar|Chintamani,36,Kolar,Chintamani,Cashewnuts,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+39|Kolar|Bangarpet,39,Kolar,Bangarpet,Turmeric,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+3|Kolar|Bangarpet,3,Kolar,Bangarpet,Rice,17,15,0.8823529411764706,1.0,False,True,True,False,False,False
+3|Kolar|Chickkaballapura,3,Kolar,Chickkaballapura,Rice,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+3|Kolar|Chintamani,3,Kolar,Chintamani,Rice,2,14,0.8235294117647058,0.11764705882352941,False,True,False,False,False,False
+3|Kolar|Gowribidanoor,3,Kolar,Gowribidanoor,Rice,6,5,0.29411764705882354,0.35294117647058826,False,True,False,False,False,False
+3|Kolar|Kolar,3,Kolar,Kolar,Rice,9,6,0.35294117647058826,0.5294117647058824,False,True,False,False,False,False
+3|Kolar|Malur,3,Kolar,Malur,Rice,7,8,0.47058823529411764,0.4117647058823529,False,True,False,False,False,False
+3|Kolar|Mulbagal,3,Kolar,Mulbagal,Rice,2,1,0.058823529411764705,0.11764705882352941,False,True,False,False,False,False
+3|Nashik|Sinner,3,Nashik,Sinner,Rice,8,2,0.11764705882352941,0.47058823529411764,False,True,False,False,False,False
+3|Pune|Baramati,3,Pune,Baramati,Rice,11,8,0.47058823529411764,0.6470588235294118,False,True,False,False,False,False
+3|Pune|Nira(Saswad),3,Pune,Nira(Saswad),Rice,0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+42|Kolar|Bangarpet,42,Kolar,Bangarpet,Cummin Seed(Jeera),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+47|Kolar|Bangarpet,47,Kolar,Bangarpet,Methi Seeds,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+47|Nashik|Devala,47,Nashik,Devala,Methi Seeds,1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+47|Nashik|Lasalgaon(Niphad),47,Nashik,Lasalgaon(Niphad),Methi Seeds,4,2,0.11764705882352941,0.23529411764705882,False,True,False,False,False,False
+49|Kolar|Bangarpet,49,Kolar,Bangarpet,Arhar (Tur/Red Gram)(Whole),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+49|Kolar|Chintamani,49,Kolar,Chintamani,Arhar (Tur/Red Gram)(Whole),0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+49|Kolar|Gowribidanoor,49,Kolar,Gowribidanoor,Arhar (Tur/Red Gram)(Whole),1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+49|Kolar|Malur,49,Kolar,Malur,Arhar (Tur/Red Gram)(Whole),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+49|Nashik|Devala,49,Nashik,Devala,Arhar (Tur/Red Gram)(Whole),15,11,0.6470588235294118,0.8823529411764706,False,True,True,False,False,False
+49|Nashik|Lasalgaon,49,Nashik,Lasalgaon,Arhar (Tur/Red Gram)(Whole),6,15,0.8823529411764706,0.35294117647058826,False,True,False,False,False,False
+49|Nashik|Lasalgaon(Niphad),49,Nashik,Lasalgaon(Niphad),Arhar (Tur/Red Gram)(Whole),3,12,0.7058823529411765,0.17647058823529413,False,True,False,False,False,False
+49|Nashik|Lasalgaon(Vinchur),49,Nashik,Lasalgaon(Vinchur),Arhar (Tur/Red Gram)(Whole),0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+49|Nashik|Malegaon,49,Nashik,Malegaon,Arhar (Tur/Red Gram)(Whole),5,16,0.9411764705882353,0.29411764705882354,False,True,False,False,False,False
+49|Nashik|Manmad,49,Nashik,Manmad,Arhar (Tur/Red Gram)(Whole),3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+49|Nashik|Nandgaon,49,Nashik,Nandgaon,Arhar (Tur/Red Gram)(Whole),6,6,0.35294117647058826,0.35294117647058826,False,True,False,False,False,False
+49|Nashik|Sinner,49,Nashik,Sinner,Arhar (Tur/Red Gram)(Whole),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+49|Nashik|Yeola,49,Nashik,Yeola,Arhar (Tur/Red Gram)(Whole),4,8,0.47058823529411764,0.23529411764705882,False,True,False,False,False,False
+49|Pune|Baramati,49,Pune,Baramati,Arhar (Tur/Red Gram)(Whole),4,10,0.5882352941176471,0.23529411764705882,False,True,False,False,False,False
+49|Pune|Dound,49,Pune,Dound,Arhar (Tur/Red Gram)(Whole),1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+49|Pune|Shirur,49,Pune,Shirur,Arhar (Tur/Red Gram)(Whole),5,1,0.058823529411764705,0.29411764705882354,False,True,False,False,False,False
+4|Kolar|Bangarpet,4,Kolar,Bangarpet,Maize,13,11,0.6470588235294118,0.7647058823529411,False,True,True,False,False,False
+4|Kolar|Chickkaballapura,4,Kolar,Chickkaballapura,Maize,2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+4|Kolar|Chintamani,4,Kolar,Chintamani,Maize,0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+4|Kolar|Gowribidanoor,4,Kolar,Gowribidanoor,Maize,8,4,0.23529411764705882,0.47058823529411764,False,True,False,False,False,False
+4|Kolar|Kolar,4,Kolar,Kolar,Maize,1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+4|Kolar|Malur,4,Kolar,Malur,Maize,2,1,0.058823529411764705,0.11764705882352941,False,True,False,False,False,False
+4|Nashik|Chandvad,4,Nashik,Chandvad,Maize,15,0,0.0,0.8823529411764706,False,True,False,False,False,False
+4|Nashik|Devala,4,Nashik,Devala,Maize,17,14,0.8235294117647058,1.0,False,True,True,False,False,False
+4|Nashik|Kalvan,4,Nashik,Kalvan,Maize,17,5,0.29411764705882354,1.0,False,True,False,False,False,False
+4|Nashik|Lasalgaon,4,Nashik,Lasalgaon,Maize,17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+4|Nashik|Lasalgaon(Niphad),4,Nashik,Lasalgaon(Niphad),Maize,16,17,1.0,0.9411764705882353,False,True,True,False,False,False
+4|Nashik|Lasalgaon(Vinchur),4,Nashik,Lasalgaon(Vinchur),Maize,17,13,0.7647058823529411,1.0,False,True,True,False,False,False
+4|Nashik|Malegaon,4,Nashik,Malegaon,Maize,16,16,0.9411764705882353,0.9411764705882353,False,True,True,False,False,False
+4|Nashik|Manmad,4,Nashik,Manmad,Maize,17,15,0.8823529411764706,1.0,False,True,True,False,False,False
+4|Nashik|Nampur,4,Nashik,Nampur,Maize,9,0,0.0,0.5294117647058824,False,True,False,False,False,False
+4|Nashik|Nandgaon,4,Nashik,Nandgaon,Maize,17,15,0.8823529411764706,1.0,False,True,True,False,False,False
+4|Nashik|Satana,4,Nashik,Satana,Maize,16,11,0.6470588235294118,0.9411764705882353,False,True,True,False,False,False
+4|Nashik|Shivsiddha Govind Producer Company Limited Sanchal,4,Nashik,Shivsiddha Govind Producer Company Limited Sanchal,Maize,7,0,0.0,0.4117647058823529,False,True,False,False,False,False
+4|Nashik|Sinner,4,Nashik,Sinner,Maize,11,1,0.058823529411764705,0.6470588235294118,False,True,False,False,False,False
+4|Nashik|Yeola,4,Nashik,Yeola,Maize,17,13,0.7647058823529411,1.0,False,True,True,False,False,False
+4|Pune|Baramati,4,Pune,Baramati,Maize,14,12,0.7058823529411765,0.8235294117647058,False,True,True,False,False,False
+4|Pune|Dound,4,Pune,Dound,Maize,11,12,0.7058823529411765,0.6470588235294118,False,True,True,False,False,False
+4|Pune|Indapur,4,Pune,Indapur,Maize,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+4|Pune|Indapur(Bhigwan),4,Pune,Indapur(Bhigwan),Maize,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+4|Pune|Indapur(Nimgaon Ketki),4,Pune,Indapur(Nimgaon Ketki),Maize,7,8,0.47058823529411764,0.4117647058823529,False,True,False,False,False,False
+4|Pune|Pune,4,Pune,Pune,Maize,17,17,1.0,1.0,False,True,True,False,False,False
+4|Pune|Shirur,4,Pune,Shirur,Maize,9,4,0.23529411764705882,0.5294117647058824,False,True,False,False,False,False
+50|Kolar|Bangarpet,50,Kolar,Bangarpet,Green Peas,1,10,0.5882352941176471,0.058823529411764705,True,True,False,False,False,False
+50|Kolar|Kolar,50,Kolar,Kolar,Green Peas,1,4,0.23529411764705882,0.058823529411764705,True,True,False,False,False,False
+50|Kolar|Malur,50,Kolar,Malur,Green Peas,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+50|Nashik|Sinner,50,Nashik,Sinner,Green Peas,9,3,0.17647058823529413,0.5294117647058824,True,True,False,False,False,False
+50|Pune|Junnar(Otur),50,Pune,Junnar(Otur),Green Peas,17,9,0.5294117647058824,1.0,True,True,False,False,False,False
+50|Pune|Pune,50,Pune,Pune,Green Peas,17,17,1.0,1.0,True,True,True,True,False,False
+50|Pune|Pune(Manjri),50,Pune,Pune(Manjri),Green Peas,3,7,0.4117647058823529,0.17647058823529413,True,True,False,False,False,False
+59|Nashik|Lasalgaon(Niphad),59,Nashik,Lasalgaon(Niphad),Safflower,1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+59|Pune|Baramati,59,Pune,Baramati,Safflower,1,2,0.11764705882352941,0.058823529411764705,False,True,False,False,False,False
+5|Kolar|Malur,5,Kolar,Malur,Jowar(Sorghum),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+5|Nashik|Devala,5,Nashik,Devala,Jowar(Sorghum),8,13,0.7647058823529411,0.47058823529411764,False,True,False,False,False,False
+5|Nashik|Lasalgaon,5,Nashik,Lasalgaon,Jowar(Sorghum),17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+5|Nashik|Lasalgaon(Niphad),5,Nashik,Lasalgaon(Niphad),Jowar(Sorghum),9,14,0.8235294117647058,0.5294117647058824,False,True,False,False,False,False
+5|Nashik|Malegaon,5,Nashik,Malegaon,Jowar(Sorghum),15,16,0.9411764705882353,0.8823529411764706,False,True,True,False,False,False
+5|Nashik|Manmad,5,Nashik,Manmad,Jowar(Sorghum),15,16,0.9411764705882353,0.8823529411764706,False,True,True,False,False,False
+5|Nashik|Nandgaon,5,Nashik,Nandgaon,Jowar(Sorghum),15,17,1.0,0.8823529411764706,False,True,True,False,False,False
+5|Nashik|Sinner,5,Nashik,Sinner,Jowar(Sorghum),10,3,0.17647058823529413,0.5882352941176471,False,True,False,False,False,False
+5|Nashik|Yeola,5,Nashik,Yeola,Jowar(Sorghum),7,10,0.5882352941176471,0.4117647058823529,False,True,False,False,False,False
+5|Pune|Dound,5,Pune,Dound,Jowar(Sorghum),9,10,0.5882352941176471,0.5294117647058824,False,True,False,False,False,False
+5|Pune|Indapur(Nimgaon Ketki),5,Pune,Indapur(Nimgaon Ketki),Jowar(Sorghum),5,8,0.47058823529411764,0.29411764705882354,False,True,False,False,False,False
+5|Pune|Nira(Saswad),5,Pune,Nira(Saswad),Jowar(Sorghum),2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+5|Pune|Pune,5,Pune,Pune,Jowar(Sorghum),17,17,1.0,1.0,False,True,True,False,False,False
+5|Pune|Shirur,5,Pune,Shirur,Jowar(Sorghum),8,4,0.23529411764705882,0.47058823529411764,False,True,False,False,False,False
+63|Pune|Pune,63,Pune,Pune,Lentil (Masur)(Whole),17,17,1.0,1.0,False,True,True,False,False,False
+6|Kolar|Bangarpet,6,Kolar,Bangarpet,Bengal Gram(Gram)(Whole),9,9,0.5294117647058824,0.5294117647058824,False,True,False,False,False,False
+6|Kolar|Malur,6,Kolar,Malur,Bengal Gram(Gram)(Whole),0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+6|Nashik|Devala,6,Nashik,Devala,Bengal Gram(Gram)(Whole),16,16,0.9411764705882353,0.9411764705882353,False,True,True,False,False,False
+6|Nashik|Lasalgaon,6,Nashik,Lasalgaon,Bengal Gram(Gram)(Whole),17,16,0.9411764705882353,1.0,False,True,True,False,False,False
+6|Nashik|Lasalgaon(Niphad),6,Nashik,Lasalgaon(Niphad),Bengal Gram(Gram)(Whole),16,17,1.0,0.9411764705882353,False,True,True,False,False,False
+6|Nashik|Lasalgaon(Vinchur),6,Nashik,Lasalgaon(Vinchur),Bengal Gram(Gram)(Whole),0,9,0.5294117647058824,0.0,False,True,False,False,False,False
+6|Nashik|Malegaon,6,Nashik,Malegaon,Bengal Gram(Gram)(Whole),10,16,0.9411764705882353,0.5882352941176471,False,True,False,False,False,False
+6|Nashik|Manmad,6,Nashik,Manmad,Bengal Gram(Gram)(Whole),15,15,0.8823529411764706,0.8823529411764706,False,True,True,False,False,False
+6|Nashik|Nandgaon,6,Nashik,Nandgaon,Bengal Gram(Gram)(Whole),14,17,1.0,0.8235294117647058,False,True,True,False,False,False
+6|Nashik|Satana,6,Nashik,Satana,Bengal Gram(Gram)(Whole),0,4,0.23529411764705882,0.0,False,True,False,False,False,False
+6|Nashik|Sinner,6,Nashik,Sinner,Bengal Gram(Gram)(Whole),12,3,0.17647058823529413,0.7058823529411765,False,True,False,False,False,False
+6|Nashik|Yeola,6,Nashik,Yeola,Bengal Gram(Gram)(Whole),17,15,0.8823529411764706,1.0,False,True,True,False,False,False
+6|Pune|Baramati,6,Pune,Baramati,Bengal Gram(Gram)(Whole),0,1,0.058823529411764705,0.0,False,True,False,False,False,False
+6|Pune|Dound,6,Pune,Dound,Bengal Gram(Gram)(Whole),8,15,0.8823529411764706,0.47058823529411764,False,True,False,False,False,False
+6|Pune|Indapur,6,Pune,Indapur,Bengal Gram(Gram)(Whole),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+6|Pune|Indapur(Nimgaon Ketki),6,Pune,Indapur(Nimgaon Ketki),Bengal Gram(Gram)(Whole),4,8,0.47058823529411764,0.23529411764705882,False,True,False,False,False,False
+6|Pune|Nira(Saswad),6,Pune,Nira(Saswad),Bengal Gram(Gram)(Whole),2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+6|Pune|Pune,6,Pune,Pune,Bengal Gram(Gram)(Whole),17,17,1.0,1.0,False,True,True,False,False,False
+6|Pune|Shirur,6,Pune,Shirur,Bengal Gram(Gram)(Whole),6,4,0.23529411764705882,0.35294117647058826,False,True,False,False,False,False
+71|Nashik|Nasik,71,Nashik,Nasik,Chikoos(Sapota),10,1,0.058823529411764705,0.5882352941176471,False,True,False,False,False,False
+71|Pune|Pune,71,Pune,Pune,Chikoos(Sapota),17,0,0.0,1.0,False,True,False,False,False,False
+71|Pune|Pune(Manjri),71,Pune,Pune(Manjri),Chikoos(Sapota),8,0,0.0,0.47058823529411764,False,True,False,False,False,False
+71|Pune|Pune(Moshi),71,Pune,Pune(Moshi),Chikoos(Sapota),17,0,0.0,1.0,False,True,False,False,False,False
+72|Nashik|Nasik,72,Nashik,Nasik,Papaya,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+72|Pune|Junnar(Narayangaon),72,Pune,Junnar(Narayangaon),Papaya,10,0,0.0,0.5882352941176471,False,True,False,False,False,False
+72|Pune|Manchar,72,Pune,Manchar,Papaya,6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+72|Pune|Pune,72,Pune,Pune,Papaya,17,0,0.0,1.0,False,True,False,False,False,False
+72|Pune|Pune(Manjri),72,Pune,Pune(Manjri),Papaya,17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+72|Pune|Pune(Moshi),72,Pune,Pune(Moshi),Papaya,17,0,0.0,1.0,False,True,False,False,False,False
+73|Pune|Manchar,73,Pune,Manchar,Water Melon,9,0,0.0,0.5294117647058824,False,True,False,False,False,False
+73|Pune|Pune,73,Pune,Pune,Water Melon,17,0,0.0,1.0,False,True,False,False,False,False
+73|Pune|Pune(Manjri),73,Pune,Pune(Manjri),Water Melon,4,0,0.0,0.23529411764705882,False,True,False,False,False,False
+73|Pune|Pune(Moshi),73,Pune,Pune(Moshi),Water Melon,17,0,0.0,1.0,False,True,False,False,False,False
+74|Kolar|Bangarpet,74,Kolar,Bangarpet,Gur(Jaggery),16,15,0.8823529411764706,0.9411764705882353,False,True,True,False,False,False
+74|Kolar|Kolar,74,Kolar,Kolar,Gur(Jaggery),2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+74|Kolar|Malur,74,Kolar,Malur,Gur(Jaggery),5,4,0.23529411764705882,0.29411764705882354,False,True,False,False,False,False
+74|Pune|Baramati,74,Pune,Baramati,Gur(Jaggery),8,9,0.5294117647058824,0.47058823529411764,False,True,False,False,False,False
+74|Pune|Nira,74,Pune,Nira,Gur(Jaggery),2,2,0.11764705882352941,0.11764705882352941,False,True,False,False,False,False
+75|Nashik|Chandvad,75,Nashik,Chandvad,Guar,0,12,0.7058823529411765,0.0,True,True,False,False,False,False
+75|Nashik|Nasik,75,Nashik,Nasik,Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Junnar(Narayangaon),75,Pune,Junnar(Narayangaon),Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Junnar(Otur),75,Pune,Junnar(Otur),Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Khed,75,Pune,Khed,Guar,15,13,0.7647058823529411,0.8823529411764706,True,True,True,True,True,True
+75|Pune|Khed(Chakan),75,Pune,Khed(Chakan),Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Manchar,75,Pune,Manchar,Guar,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+75|Pune|Pune,75,Pune,Pune,Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Pune(Khadiki),75,Pune,Pune(Khadiki),Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Pune(Manjri),75,Pune,Pune(Manjri),Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Pune(Moshi),75,Pune,Pune(Moshi),Guar,17,17,1.0,1.0,True,True,True,True,True,True
+75|Pune|Pune(Pimpri),75,Pune,Pune(Pimpri),Guar,11,12,0.7058823529411765,0.6470588235294118,True,True,True,True,True,True
+78|Kolar|Bangarpet,78,Kolar,Bangarpet,Tomato,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+78|Kolar|Chickkaballapura,78,Kolar,Chickkaballapura,Tomato,16,11,0.6470588235294118,0.9411764705882353,True,True,True,True,True,True
+78|Kolar|Chintamani,78,Kolar,Chintamani,Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Kolar|Gowribidanoor,78,Kolar,Gowribidanoor,Tomato,13,16,0.9411764705882353,0.7647058823529411,True,True,True,True,True,True
+78|Kolar|Kolar,78,Kolar,Kolar,Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Kolar|Malur,78,Kolar,Malur,Tomato,3,1,0.058823529411764705,0.17647058823529413,True,True,False,False,False,False
+78|Kolar|Mulbagal,78,Kolar,Mulbagal,Tomato,15,17,1.0,0.8823529411764706,True,True,True,True,True,True
+78|Kolar|Srinivasapur,78,Kolar,Srinivasapur,Tomato,15,15,0.8823529411764706,0.8823529411764706,True,True,True,True,True,True
+78|Nashik|Chandvad,78,Nashik,Chandvad,Tomato,0,12,0.7058823529411765,0.0,True,True,False,False,False,False
+78|Nashik|Dindori,78,Nashik,Dindori,Tomato,9,0,0.0,0.5294117647058824,True,True,False,False,False,False
+78|Nashik|Ghoti,78,Nashik,Ghoti,Tomato,6,8,0.47058823529411764,0.35294117647058826,True,True,False,False,False,False
+78|Nashik|Nasik,78,Nashik,Nasik,Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Nashik|Pimpalgaon Baswant,78,Nashik,Pimpalgaon Baswant,Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Nashik|Shree Rameshwar Krushi Market,78,Nashik,Shree Rameshwar Krushi Market,Tomato,4,0,0.0,0.23529411764705882,True,True,False,False,False,False
+78|Pune|Junnar(Narayangaon),78,Pune,Junnar(Narayangaon),Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Pune|Junnar(Otur),78,Pune,Junnar(Otur),Tomato,6,2,0.11764705882352941,0.35294117647058826,True,True,False,False,False,False
+78|Pune|Khed(Chakan),78,Pune,Khed(Chakan),Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Pune|Manchar,78,Pune,Manchar,Tomato,14,13,0.7647058823529411,0.8235294117647058,True,True,True,True,True,True
+78|Pune|Pune,78,Pune,Pune,Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Pune|Pune(Khadiki),78,Pune,Pune(Khadiki),Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Pune|Pune(Manjri),78,Pune,Pune(Manjri),Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Pune|Pune(Moshi),78,Pune,Pune(Moshi),Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+78|Pune|Pune(Pimpri),78,Pune,Pune(Pimpri),Tomato,17,17,1.0,1.0,True,True,True,True,True,True
+81|Kolar|Bangarpet,81,Kolar,Bangarpet,Bitter gourd,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+81|Kolar|Chickkaballapura,81,Kolar,Chickkaballapura,Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Kolar|Chintamani,81,Kolar,Chintamani,Bitter gourd,3,5,0.29411764705882354,0.17647058823529413,True,True,False,False,False,False
+81|Kolar|Gowribidanoor,81,Kolar,Gowribidanoor,Bitter gourd,13,16,0.9411764705882353,0.7647058823529411,True,True,True,True,True,True
+81|Kolar|Kolar,81,Kolar,Kolar,Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Nashik|Chandvad,81,Nashik,Chandvad,Bitter gourd,0,12,0.7058823529411765,0.0,True,True,False,False,False,False
+81|Nashik|Ghoti,81,Nashik,Ghoti,Bitter gourd,2,0,0.0,0.11764705882352941,True,True,False,False,False,False
+81|Nashik|Nasik,81,Nashik,Nasik,Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Nashik|Premium Krushi Utpanna Bazar,81,Nashik,Premium Krushi Utpanna Bazar,Bitter gourd,0,3,0.17647058823529413,0.0,True,True,False,False,False,False
+81|Pune|Junnar(Narayangaon),81,Pune,Junnar(Narayangaon),Bitter gourd,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+81|Pune|Junnar(Otur),81,Pune,Junnar(Otur),Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Khed,81,Pune,Khed,Bitter gourd,16,14,0.8235294117647058,0.9411764705882353,True,True,True,True,True,True
+81|Pune|Khed(Chakan),81,Pune,Khed(Chakan),Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Manchar,81,Pune,Manchar,Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Pune,81,Pune,Pune,Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Pune(Khadiki),81,Pune,Pune(Khadiki),Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Pune(Manjri),81,Pune,Pune(Manjri),Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Pune(Moshi),81,Pune,Pune(Moshi),Bitter gourd,17,17,1.0,1.0,True,True,True,True,True,True
+81|Pune|Pune(Pimpri),81,Pune,Pune(Pimpri),Bitter gourd,12,13,0.7647058823529411,0.7058823529411765,True,True,True,True,True,True
+82|Kolar|Bangarpet,82,Kolar,Bangarpet,Bottle gourd,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+82|Kolar|Chickkaballapura,82,Kolar,Chickkaballapura,Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Kolar|Gowribidanoor,82,Kolar,Gowribidanoor,Bottle gourd,14,15,0.8823529411764706,0.8235294117647058,True,True,True,True,True,True
+82|Kolar|Kolar,82,Kolar,Kolar,Bottle gourd,8,12,0.7058823529411765,0.47058823529411764,True,True,False,False,False,False
+82|Nashik|Nasik,82,Nashik,Nasik,Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Nashik|Premium Krushi Utpanna Bazar,82,Nashik,Premium Krushi Utpanna Bazar,Bottle gourd,8,3,0.17647058823529413,0.47058823529411764,True,True,False,False,False,False
+82|Pune|Junnar(Narayangaon),82,Pune,Junnar(Narayangaon),Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Junnar(Otur),82,Pune,Junnar(Otur),Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Khed(Chakan),82,Pune,Khed(Chakan),Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Manchar,82,Pune,Manchar,Bottle gourd,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+82|Pune|Pune,82,Pune,Pune,Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Pune(Khadiki),82,Pune,Pune(Khadiki),Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Pune(Manjri),82,Pune,Pune(Manjri),Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Pune(Moshi),82,Pune,Pune(Moshi),Bottle gourd,17,17,1.0,1.0,True,True,True,True,True,True
+82|Pune|Pune(Pimpri),82,Pune,Pune(Pimpri),Bottle gourd,16,16,0.9411764705882353,0.9411764705882353,True,True,True,True,True,True
+83|Kolar|Chickkaballapura,83,Kolar,Chickkaballapura,Ashgourd,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+84|Pune|Pune,84,Pune,Pune,Pumpkin,17,17,1.0,1.0,True,True,True,True,False,False
+84|Pune|Pune(Moshi),84,Pune,Pune(Moshi),Pumpkin,1,3,0.17647058823529413,0.058823529411764705,True,True,False,False,False,False
+85|Kolar|Bangarpet,85,Kolar,Bangarpet,Bhindi(Ladies Finger),17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+85|Kolar|Chickkaballapura,85,Kolar,Chickkaballapura,Bhindi(Ladies Finger),10,11,0.6470588235294118,0.5882352941176471,True,True,False,False,False,False
+85|Kolar|Chintamani,85,Kolar,Chintamani,Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Kolar|Gowribidanoor,85,Kolar,Gowribidanoor,Bhindi(Ladies Finger),13,15,0.8823529411764706,0.7647058823529411,True,True,True,True,True,True
+85|Kolar|Kolar,85,Kolar,Kolar,Bhindi(Ladies Finger),1,6,0.35294117647058826,0.058823529411764705,True,True,False,False,False,False
+85|Kolar|Mulbagal,85,Kolar,Mulbagal,Bhindi(Ladies Finger),3,3,0.17647058823529413,0.17647058823529413,True,True,False,False,False,False
+85|Nashik|Chandvad,85,Nashik,Chandvad,Bhindi(Ladies Finger),0,12,0.7058823529411765,0.0,True,True,False,False,False,False
+85|Nashik|Nasik,85,Nashik,Nasik,Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Junnar(Narayangaon),85,Pune,Junnar(Narayangaon),Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Junnar(Otur),85,Pune,Junnar(Otur),Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Khed,85,Pune,Khed,Bhindi(Ladies Finger),16,11,0.6470588235294118,0.9411764705882353,True,True,True,True,True,True
+85|Pune|Khed(Chakan),85,Pune,Khed(Chakan),Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Manchar,85,Pune,Manchar,Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Pune,85,Pune,Pune,Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Pune(Khadiki),85,Pune,Pune(Khadiki),Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Pune(Manjri),85,Pune,Pune(Manjri),Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Pune(Moshi),85,Pune,Pune(Moshi),Bhindi(Ladies Finger),17,17,1.0,1.0,True,True,True,True,True,True
+85|Pune|Pune(Pimpri),85,Pune,Pune(Pimpri),Bhindi(Ladies Finger),15,17,1.0,0.8823529411764706,True,True,True,True,True,True
+87|Kolar|Bangarpet,87,Kolar,Bangarpet,Green Chilli,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+87|Kolar|Chickkaballapura,87,Kolar,Chickkaballapura,Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Kolar|Chintamani,87,Kolar,Chintamani,Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Kolar|Gowribidanoor,87,Kolar,Gowribidanoor,Green Chilli,14,16,0.9411764705882353,0.8235294117647058,True,True,True,True,True,True
+87|Kolar|Kolar,87,Kolar,Kolar,Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Kolar|Malur,87,Kolar,Malur,Green Chilli,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+87|Nashik|Nasik,87,Nashik,Nasik,Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Nashik|Premium Krushi Utpanna Bazar,87,Nashik,Premium Krushi Utpanna Bazar,Green Chilli,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+87|Pune|Junnar(Narayangaon),87,Pune,Junnar(Narayangaon),Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Junnar(Otur),87,Pune,Junnar(Otur),Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Khed,87,Pune,Khed,Green Chilli,14,6,0.35294117647058826,0.8235294117647058,True,True,False,False,False,False
+87|Pune|Khed(Chakan),87,Pune,Khed(Chakan),Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Manchar,87,Pune,Manchar,Green Chilli,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+87|Pune|Pune,87,Pune,Pune,Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Pune(Khadiki),87,Pune,Pune(Khadiki),Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Pune(Manjri),87,Pune,Pune(Manjri),Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Pune(Moshi),87,Pune,Pune(Moshi),Green Chilli,17,17,1.0,1.0,True,True,True,True,True,True
+87|Pune|Pune(Pimpri),87,Pune,Pune(Pimpri),Green Chilli,16,15,0.8823529411764706,0.9411764705882353,True,True,True,True,True,True
+88|Kolar|Bangarpet,88,Kolar,Bangarpet,Chilly Capsicum,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+88|Kolar|Chickkaballapura,88,Kolar,Chickkaballapura,Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Kolar|Chintamani,88,Kolar,Chintamani,Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Kolar|Kolar,88,Kolar,Kolar,Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Nashik|Ghoti,88,Nashik,Ghoti,Chilly Capsicum,9,8,0.47058823529411764,0.5294117647058824,True,True,False,False,False,False
+88|Nashik|Nasik,88,Nashik,Nasik,Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Junnar(Narayangaon),88,Pune,Junnar(Narayangaon),Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Junnar(Otur),88,Pune,Junnar(Otur),Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Khed,88,Pune,Khed,Chilly Capsicum,14,8,0.47058823529411764,0.8235294117647058,True,True,False,False,False,False
+88|Pune|Khed(Chakan),88,Pune,Khed(Chakan),Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Manchar,88,Pune,Manchar,Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Pune,88,Pune,Pune,Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Pune(Khadiki),88,Pune,Pune(Khadiki),Chilly Capsicum,2,4,0.23529411764705882,0.11764705882352941,True,True,False,False,False,False
+88|Pune|Pune(Manjri),88,Pune,Pune(Manjri),Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Pune(Moshi),88,Pune,Pune(Moshi),Chilly Capsicum,17,17,1.0,1.0,True,True,True,True,True,True
+88|Pune|Pune(Pimpri),88,Pune,Pune(Pimpri),Chilly Capsicum,2,0,0.0,0.11764705882352941,True,True,False,False,False,False
+8|Nashik|Devala,8,Nashik,Devala,Black Gram (Urd Beans)(Whole),9,3,0.17647058823529413,0.5294117647058824,False,True,False,False,False,False
+8|Nashik|Lasalgaon,8,Nashik,Lasalgaon,Black Gram (Urd Beans)(Whole),17,1,0.058823529411764705,1.0,False,True,False,False,False,False
+8|Nashik|Lasalgaon(Niphad),8,Nashik,Lasalgaon(Niphad),Black Gram (Urd Beans)(Whole),16,10,0.5882352941176471,0.9411764705882353,False,True,False,False,False,False
+8|Nashik|Malegaon,8,Nashik,Malegaon,Black Gram (Urd Beans)(Whole),3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+8|Nashik|Sinner,8,Nashik,Sinner,Black Gram (Urd Beans)(Whole),5,0,0.0,0.29411764705882354,False,True,False,False,False,False
+8|Nashik|Yeola,8,Nashik,Yeola,Black Gram (Urd Beans)(Whole),6,0,0.0,0.35294117647058826,False,True,False,False,False,False
+8|Pune|Baramati,8,Pune,Baramati,Black Gram (Urd Beans)(Whole),16,14,0.8235294117647058,0.9411764705882353,False,True,True,False,False,False
+8|Pune|Dound,8,Pune,Dound,Black Gram (Urd Beans)(Whole),4,4,0.23529411764705882,0.23529411764705882,False,True,False,False,False,False
+8|Pune|Indapur,8,Pune,Indapur,Black Gram (Urd Beans)(Whole),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+8|Pune|Indapur(Nimgaon Ketki),8,Pune,Indapur(Nimgaon Ketki),Black Gram (Urd Beans)(Whole),2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+8|Pune|Pune,8,Pune,Pune,Black Gram (Urd Beans)(Whole),17,17,1.0,1.0,False,True,True,False,False,False
+8|Pune|Shirur,8,Pune,Shirur,Black Gram (Urd Beans)(Whole),3,0,0.0,0.17647058823529413,False,True,False,False,False,False
+90|Kolar|Bangarpet,90,Kolar,Bangarpet,Banana - Green,13,15,0.8823529411764706,0.7647058823529411,True,True,True,True,False,False
+90|Kolar|Chickkaballapura,90,Kolar,Chickkaballapura,Banana - Green,1,0,0.0,0.058823529411764705,True,True,False,False,False,False
+90|Kolar|Malur,90,Kolar,Malur,Banana - Green,0,1,0.058823529411764705,0.0,True,True,False,False,False,False
+92|Kolar|Bangarpet,92,Kolar,Bangarpet,Cowpea (Lobia/Karamani),1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+92|Nashik|Devala,92,Nashik,Devala,Cowpea (Lobia/Karamani),6,6,0.35294117647058826,0.35294117647058826,False,True,False,False,False,False
+92|Nashik|Lasalgaon(Niphad),92,Nashik,Lasalgaon(Niphad),Cowpea (Lobia/Karamani),2,0,0.0,0.11764705882352941,False,True,False,False,False,False
+92|Nashik|Malegaon,92,Nashik,Malegaon,Cowpea (Lobia/Karamani),1,5,0.29411764705882354,0.058823529411764705,False,True,False,False,False,False
+92|Pune|Indapur(Bhigwan),92,Pune,Indapur(Bhigwan),Cowpea (Lobia/Karamani),0,3,0.17647058823529413,0.0,False,True,False,False,False,False
+92|Pune|Shirur,92,Pune,Shirur,Cowpea (Lobia/Karamani),1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+93|Nashik|Devala,93,Nashik,Devala,Mataki,4,1,0.058823529411764705,0.23529411764705882,False,True,False,False,False,False
+93|Nashik|Lasalgaon(Niphad),93,Nashik,Lasalgaon(Niphad),Mataki,1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+93|Nashik|Malegaon,93,Nashik,Malegaon,Mataki,1,6,0.35294117647058826,0.058823529411764705,False,True,False,False,False,False
+93|Nashik|Yeola,93,Nashik,Yeola,Mataki,1,0,0.0,0.058823529411764705,False,True,False,False,False,False
+94|Kolar|Bangarpet,94,Kolar,Bangarpet,Beans,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+94|Kolar|Chickkaballapura,94,Kolar,Chickkaballapura,Beans,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+94|Kolar|Chintamani,94,Kolar,Chintamani,Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Kolar|Gowribidanoor,94,Kolar,Gowribidanoor,Beans,13,7,0.4117647058823529,0.7647058823529411,True,True,False,False,False,False
+94|Kolar|Kolar,94,Kolar,Kolar,Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Kolar|Malur,94,Kolar,Malur,Beans,16,17,1.0,0.9411764705882353,True,True,True,True,True,True
+94|Kolar|Mulbagal,94,Kolar,Mulbagal,Beans,3,2,0.11764705882352941,0.17647058823529413,True,True,False,False,False,False
+94|Nashik|Nasik,94,Nashik,Nasik,Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Nashik|Sinner,94,Nashik,Sinner,Beans,8,3,0.17647058823529413,0.47058823529411764,True,True,False,False,False,False
+94|Pune|Junnar(Narayangaon),94,Pune,Junnar(Narayangaon),Beans,17,16,0.9411764705882353,1.0,True,True,True,True,True,True
+94|Pune|Junnar(Otur),94,Pune,Junnar(Otur),Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Pune|Manchar,94,Pune,Manchar,Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Pune|Pune,94,Pune,Pune,Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Pune|Pune(Khadiki),94,Pune,Pune(Khadiki),Beans,6,4,0.23529411764705882,0.35294117647058826,True,True,False,False,False,False
+94|Pune|Pune(Manjri),94,Pune,Pune(Manjri),Beans,17,10,0.5882352941176471,1.0,True,True,False,False,False,False
+94|Pune|Pune(Moshi),94,Pune,Pune(Moshi),Beans,17,17,1.0,1.0,True,True,True,True,True,True
+94|Pune|Pune(Pimpri),94,Pune,Pune(Pimpri),Beans,5,6,0.35294117647058826,0.29411764705882354,True,True,False,False,False,False
+9|Kolar|Bangarpet,9,Kolar,Bangarpet,Green Gram (Moong)(Whole),2,4,0.23529411764705882,0.11764705882352941,False,True,False,False,False,False
+9|Kolar|Malur,9,Kolar,Malur,Green Gram (Moong)(Whole),1,1,0.058823529411764705,0.058823529411764705,False,True,False,False,False,False
+9|Nashik|Devala,9,Nashik,Devala,Green Gram (Moong)(Whole),11,6,0.35294117647058826,0.6470588235294118,False,True,False,False,False,False
+9|Nashik|Lasalgaon,9,Nashik,Lasalgaon,Green Gram (Moong)(Whole),17,14,0.8235294117647058,1.0,False,True,True,False,False,False
+9|Nashik|Lasalgaon(Niphad),9,Nashik,Lasalgaon(Niphad),Green Gram (Moong)(Whole),14,6,0.35294117647058826,0.8235294117647058,False,True,False,False,False,False
+9|Nashik|Lasalgaon(Vinchur),9,Nashik,Lasalgaon(Vinchur),Green Gram (Moong)(Whole),2,3,0.17647058823529413,0.11764705882352941,False,True,False,False,False,False
+9|Nashik|Malegaon,9,Nashik,Malegaon,Green Gram (Moong)(Whole),11,7,0.4117647058823529,0.6470588235294118,False,True,False,False,False,False
+9|Nashik|Manmad,9,Nashik,Manmad,Green Gram (Moong)(Whole),15,5,0.29411764705882354,0.8823529411764706,False,True,False,False,False,False
+9|Nashik|Nandgaon,9,Nashik,Nandgaon,Green Gram (Moong)(Whole),17,4,0.23529411764705882,1.0,False,True,False,False,False,False
+9|Nashik|Sinner,9,Nashik,Sinner,Green Gram (Moong)(Whole),6,2,0.11764705882352941,0.35294117647058826,False,True,False,False,False,False
+9|Nashik|Yeola,9,Nashik,Yeola,Green Gram (Moong)(Whole),17,5,0.29411764705882354,1.0,False,True,False,False,False,False
+9|Pune|Baramati,9,Pune,Baramati,Green Gram (Moong)(Whole),16,10,0.5882352941176471,0.9411764705882353,False,True,False,False,False,False
+9|Pune|Indapur(Bhigwan),9,Pune,Indapur(Bhigwan),Green Gram (Moong)(Whole),3,1,0.058823529411764705,0.17647058823529413,False,True,False,False,False,False
+9|Pune|Pune,9,Pune,Pune,Green Gram (Moong)(Whole),17,17,1.0,1.0,False,True,True,False,False,False
+9|Pune|Shirur,9,Pune,Shirur,Green Gram (Moong)(Whole),4,3,0.17647058823529413,0.23529411764705882,False,True,False,False,False,False

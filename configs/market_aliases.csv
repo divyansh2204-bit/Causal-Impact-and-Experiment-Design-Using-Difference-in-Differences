@@ -1,0 +1,172 @@
+district,raw_market,canonical_market,merge_status,market_type,first_date,last_date,n_rows,evidence
+Bengaluru,Bengaluru APMC,Bengaluru,identity,APMC,2026-04-01,2026-10-31,3630,
+Bengaluru,"Binny Mill (F&V), Bengaluru APMC",Binny Mill Bengaluru,merged_evidence,APMC,2026-04-01,2026-07-21,2375,identical to Binny Mill (FF&V) on 718/718 overlaps (Bengaluru excluded from analysis: no pre-period data)
+Bengaluru,Binny Mill (FF&V) Bengaluru APMC,Binny Mill Bengaluru,merged_evidence,APMC,2026-06-01,2026-10-31,3215,see Binny Mill (F&V)
+Kolar,Bangarpet,Bangarpet,identity,APMC,2024-01-01,2025-11-04,7844,
+Kolar,Bangarpet APMC,Bangarpet,merged_certain,APMC,2025-11-01,2026-10-31,3824,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Bhagepalli APMC,Bhagepalli,merged_certain,APMC,2025-11-06,2026-05-27,552,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Chickkaballapura,Chickkaballapura,identity,APMC,2024-01-01,2025-11-03,7133,
+Kolar,Chickkaballapura APMC,Chickkaballapura,merged_certain,APMC,2025-11-01,2026-05-27,1557,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Chintamani,Chintamani,identity,APMC,2024-01-01,2025-11-02,6233,
+Kolar,Chintamani APMC,Chintamani,merged_certain,APMC,2025-11-01,2026-05-27,1315,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Gowribidanoor,Gowribidanoor,identity,APMC,2024-01-11,2025-10-31,3914,
+Kolar,Gowribidanoor APMC,Gowribidanoor,merged_certain,APMC,2025-11-05,2026-05-27,1454,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Kolar,Kolar,identity,APMC,2024-01-02,2025-11-03,7426,
+Kolar,Kolar APMC,Kolar,merged_certain,APMC,2025-11-03,2026-10-30,2391,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Malur,Malur,identity,APMC,2024-01-01,2025-11-04,875,
+Kolar,Malur APMC,Malur,merged_certain,APMC,2025-11-03,2026-10-31,415,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Kolar,Mulabagilu,Mulbagal,merged_evidence,APMC,2024-01-02,2025-10-20,353,see Mulbagal APMC
+Kolar,Mulabagilu APMC,Mulbagal,merged_evidence,APMC,2025-12-09,2026-05-27,114,see Mulbagal APMC
+Kolar,Mulbagal APMC,Mulbagal,merged_evidence,APMC,2026-04-03,2026-10-30,377,Mulabagilu and Mulbagal are spellings of the same town; identical modal prices on 23/23 overlaps
+Kolar,Srinivasapur,Srinivasapur,identity,APMC,2024-01-01,2025-11-04,244,
+Kolar,Srinivasapur APMC,Srinivasapur,merged_certain,APMC,2025-11-04,2026-10-31,218,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Chandvad,Chandvad,identity,APMC,2024-01-01,2025-11-03,1482,
+Nashik,Chandvad APMC,Chandvad,merged_certain,APMC,2025-11-01,2026-06-24,369,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,AGRICULTURE PRODUCE MARKET COMITEE CHANDWAD,"Chandwad [2026 name, unmerged]",uncertain_not_merged,APMC,2026-05-02,2026-09-02,256,Only 94% (67/71) identical to Chandvad APMC on overlaps; conflicting records -> kept separate. 98% identical to APMC Chandwad (merged with it).
+Nashik,APMC Chandwad ,"Chandwad [2026 name, unmerged]",uncertain_not_merged,APMC,2026-08-03,2026-10-31,125,"grouped with AGRICULTURE PRODUCE MARKET COMITEE CHANDWAD (41 overlaps, 98% identical); not merged into Chandvad"
+Nashik,Devala,Devala,identity,APMC,2024-01-01,2025-11-04,1573,
+Nashik,Devala APMC,Devala,merged_certain,APMC,2025-11-03,2026-09-02,605,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Devala ,Devala,merged_certain,APMC,2026-08-03,2026-10-30,230,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Dindori,Dindori,identity,APMC,2024-06-27,2025-11-03,137,
+Nashik,Dindori APMC,Dindori,merged_certain,APMC,2026-03-24,2026-09-02,58,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Dindori ,Dindori,merged_certain,APMC,2026-08-01,2026-09-28,30,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Dindori(Vani),Dindori(Vani),identity,APMC,2024-01-01,2025-10-28,242,
+Nashik,Dindori(Vani) APMC,Dindori(Vani),merged_certain,APMC,2025-11-03,2026-09-02,78,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Dindori(Vani) ,Dindori(Vani),merged_certain,APMC,2026-08-01,2026-10-29,36,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Ghoti,Ghoti,identity,APMC,2024-01-04,2025-10-28,564,
+Nashik,Ghoti APMC,Ghoti,merged_certain,APMC,2026-01-05,2026-09-01,118,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Ghoti ,Ghoti,merged_certain,APMC,2026-08-03,2026-10-31,161,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Kalvan,Kalvan,identity,APMC,2024-01-01,2025-11-04,560,
+Nashik,Kalvan APMC,Kalvan,merged_certain,APMC,2025-11-01,2026-09-01,178,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Kalvan ,Kalvan,merged_certain,APMC,2026-08-07,2026-10-30,51,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Lasalgaon,Lasalgaon,identity,APMC,2024-01-01,2025-11-03,3081,
+Nashik,Lasalgaon APMC,Lasalgaon,merged_certain,APMC,2025-11-01,2026-09-02,700,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Lasalgaon ,Lasalgaon,merged_certain,APMC,2026-08-03,2026-10-31,221,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Lasalgaon(Niphad),Lasalgaon(Niphad),identity,APMC,2024-01-01,2025-11-03,2782,
+Nashik,Lasalgaon(Niphad) APMC,Lasalgaon(Niphad),merged_certain,APMC,2025-11-01,2026-09-02,911,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Lasalgaon(Niphad) ,Lasalgaon(Niphad),merged_certain,APMC,2026-08-01,2026-10-31,243,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Lasalgaon(Vinchur),Lasalgaon(Vinchur),identity,APMC,2024-01-01,2025-11-03,1480,
+Nashik,Lasalgaon(Vinchur) APMC,Lasalgaon(Vinchur),merged_certain,APMC,2025-11-05,2026-09-02,406,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Lasalgaon(Vinchur) ,Lasalgaon(Vinchur),merged_certain,APMC,2026-08-03,2026-10-30,91,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Malegaon,Malegaon,identity,APMC,2024-01-01,2025-11-04,1893,
+Nashik,Malegaon APMC,Malegaon,merged_certain,APMC,2025-11-01,2026-09-02,910,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Malegaon ,Malegaon,merged_certain,APMC,2026-08-01,2026-10-31,276,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Malharshree Farmers Producer Co Ltd,Malharshree Farmers Producer Co Ltd,identity,private,2024-05-24,2025-10-30,82,
+Nashik,Malharshree Farmers Producer Co Ltd APMC,Malharshree Farmers Producer Co Ltd,merged_certain,private,2026-01-28,2026-05-07,17,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,"Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik","Malharshree Khajgi Krushi Utpann Bajar, Chandanpuri Tal Malegaon, Nashik [2026 name, unmerged]",uncertain_not_merged,private,2026-04-06,2026-10-30,87,"Long-form 2026 name of a private market; overlaps with the earlier name are too few (2-16 records) to confirm identity, and one operator has two distinct new yards -> kept separate"
+Nashik,Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,Mankamneshwar Farmar Producer CoLtd Sanchalit Mank,identity,private,2024-04-19,2025-06-20,91,
+Nashik,Manmad,Manmad,identity,APMC,2024-01-01,2025-11-03,1800,
+Nashik,Manmad APMC,Manmad,merged_certain,APMC,2025-11-01,2026-09-01,573,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Manmad ,Manmad,merged_certain,APMC,2026-08-01,2026-10-31,185,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Nampur,Nampur,identity,APMC,2024-01-01,2025-11-04,391,
+Nashik,Nampur APMC,Nampur,merged_certain,APMC,2025-11-03,2026-09-02,142,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Nampur,Nampur,merged_certain,APMC,2026-08-06,2026-10-31,40,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Nandgaon,Nandgaon,identity,APMC,2024-01-01,2025-11-04,2113,
+Nashik,Nandgaon APMC,Nandgaon,merged_certain,APMC,2025-11-01,2026-09-02,658,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Nandgaon ,Nandgaon,merged_certain,APMC,2026-08-03,2026-10-31,229,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Nashik(Devlali),Nashik(Devlali),identity,APMC,2024-01-02,2025-11-03,1986,
+Nashik,Nashik(Devlali) APMC,Nashik(Devlali),merged_certain,APMC,2025-11-01,2026-09-01,573,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Nashik(Devlali) ,Nashik(Devlali),merged_certain,APMC,2026-08-02,2026-10-31,193,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Nasik,Nasik,identity,APMC,2024-01-01,2025-11-04,13168,
+Nashik,Nasik APMC,Nasik,merged_certain,APMC,2025-11-01,2026-09-02,4803,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Nasik ,Nasik,merged_certain,APMC,2026-08-01,2026-10-31,1508,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Perfect Krishi Market Yard,Perfect Krishi Market Yard,identity,private,2025-09-24,2025-10-31,9,
+Nashik,Perfect Krishi Market Yard APMC,Perfect Krishi Market Yard,merged_certain,private,2025-11-01,2026-05-13,9,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,"Perfect Krishi Market Yard Pvt Ltd, Dist Nashik","Perfect Krishi Market Yard Pvt Ltd, Dist Nashik [2026 name, unmerged]",uncertain_not_merged,private,2026-04-30,2026-10-30,91,"Long-form 2026 name of a private market; overlaps with the earlier name are too few (2-16 records) to confirm identity, and one operator has two distinct new yards -> kept separate"
+Nashik,Pimpalgaon,Pimpalgaon Baswant,merged_evidence,APMC,2024-01-01,2025-11-03,1017,Same-key modal prices identical on 33/33 overlapping records (Pimpalgaon APMC vs Pimpalgaon Baswant APMC); Pimpalgaon Baswant(Saykheda) is a separate sub-yard (0/16 identical)
+Nashik,Pimpalgaon APMC,Pimpalgaon Baswant,merged_evidence,APMC,2025-11-01,2026-06-17,253,see Pimpalgaon
+Nashik,Pimpalgaon Baswant APMC,Pimpalgaon Baswant,merged_evidence,APMC,2026-05-01,2026-09-02,163,identical to APMC Pimpalgaon Baswant on 37/37 overlaps
+Nashik,APMC Pimpalgaon Baswant ,Pimpalgaon Baswant,merged_evidence,APMC,2026-08-02,2026-10-31,166,identical to Pimpalgaon Baswant APMC on 37/37 overlaps
+Nashik,Pimpalgaon Baswant(Saykheda),Pimpalgaon Baswant(Saykheda),identity,APMC,2024-01-01,2025-11-01,559,
+Nashik,Pimpalgaon Baswant(Saykheda) APMC,Pimpalgaon Baswant(Saykheda),merged_certain,APMC,2025-11-01,2026-09-02,202,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Pimpalgaon Baswant(Saykheda) ,Pimpalgaon Baswant(Saykheda),merged_certain,APMC,2026-08-01,2026-10-30,45,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Premium Krushi Utpanna Bazar ,Premium Krushi Utpanna Bazar,merged_certain,private,2024-05-07,2025-10-31,214,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Premium Krushi Utpanna Bazar  APMC,Premium Krushi Utpanna Bazar,merged_certain,private,2025-11-05,2026-05-12,12,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,"Premium Krushi Utpanna Bazar, Nashik","Premium Krushi Utpanna Bazar, Nashik [2026 name, unmerged]",uncertain_not_merged,private,2026-04-15,2026-10-31,50,"Long-form 2026 name of a private market; overlaps with the earlier name are too few (2-16 records) to confirm identity, and one operator has two distinct new yards -> kept separate"
+Nashik,Satana,Satana,identity,APMC,2024-01-01,2025-11-04,1144,
+Nashik,Satana APMC,Satana,merged_certain,APMC,2025-11-03,2026-09-01,537,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Satana ,Satana,merged_certain,APMC,2026-08-03,2026-10-29,180,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Shivsiddha Govind Producer Company Limited Sanchal,Shivsiddha Govind Producer Company Limited Sanchal,identity,private,2024-03-21,2025-11-03,279,
+Nashik,Shivsiddha Govind Producer Company Limited Sanchal APMC,Shivsiddha Govind Producer Company Limited Sanchal,merged_certain,private,2025-11-01,2026-05-13,74,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,"Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krush Utpann Bajar, Samati-Nashik","Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krush Utpann Bajar, Samati-Nashik [2026 name, unmerged]",uncertain_not_merged,private,2026-04-02,2026-08-04,62,"Long-form 2026 name of a private market; overlaps with the earlier name are too few (2-16 records) to confirm identity, and one operator has two distinct new yards -> kept separate"
+Nashik,Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan,"Shivsiddha Govind Producer Company Ltd Sanchalit Khajgi Krushi Utpann Bajar Samati-Abhona-Kalwan [2026 name, unmerged]",uncertain_not_merged,private,2026-07-02,2026-10-31,56,"Long-form 2026 name of a private market; overlaps with the earlier name are too few (2-16 records) to confirm identity, and one operator has two distinct new yards -> kept separate"
+Nashik,Shree Rameshwar Krushi Market ,Shree Rameshwar Krushi Market,merged_certain,private,2024-04-05,2025-10-03,149,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Shree Rameshwar Krushi Market  APMC,Shree Rameshwar Krushi Market,merged_certain,private,2025-12-24,2026-05-07,10,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,"Shri Rameshwar Krushi Market, M.Nagar, Tal Deola, Dist Nashik","Shri Rameshwar Krushi Market, M.Nagar, Tal Deola, Dist Nashik [2026 name, unmerged]",uncertain_not_merged,private,2026-04-16,2026-10-30,42,"Long-form 2026 name of a private market; overlaps with the earlier name are too few (2-16 records) to confirm identity, and one operator has two distinct new yards -> kept separate"
+Nashik,Sinner,Sinner,identity,APMC,2024-01-01,2025-11-03,987,
+Nashik,Sinner APMC,Sinner,merged_certain,APMC,2025-11-02,2026-09-02,354,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Sinner ,Sinner,merged_certain,APMC,2026-08-03,2026-10-30,212,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Suragana,Suragana,identity,APMC,2025-02-12,2025-03-27,5,
+Nashik,Umrane,Umrane,identity,APMC,2024-01-01,2025-11-03,221,
+Nashik,Umrane APMC,Umrane,merged_certain,APMC,2025-11-07,2026-08-25,74,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Umrane,Umrane,merged_certain,APMC,2026-08-03,2026-10-30,34,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,Yeola,Yeola,identity,APMC,2024-01-01,2025-11-03,1940,
+Nashik,Yeola APMC,Yeola,merged_certain,APMC,2025-11-01,2026-08-31,558,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Nashik,APMC Yeola ,Yeola,merged_certain,APMC,2026-08-01,2026-10-31,203,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Baramati,Baramati,identity,APMC,2024-01-01,2025-11-04,1146,
+Pune,Baramati APMC,Baramati,merged_certain,APMC,2025-11-05,2026-09-01,652,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Baramati ,Baramati,merged_certain,APMC,2026-08-03,2026-10-20,258,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Baramati,Baramati,merged_certain,APMC,2026-09-01,2026-10-31,170,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Bhor,Bhor,identity,APMC,2024-01-13,2025-11-01,118,
+Pune,Bhor APMC,Bhor,merged_certain,APMC,2025-11-01,2026-08-23,20,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Bhor ,Bhor,merged_certain,APMC,2026-08-08,2026-10-31,16,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Dound,Dound,identity,APMC,2024-01-04,2025-11-02,471,
+Pune,Dound APMC,Dound,merged_certain,APMC,2025-11-02,2026-08-09,65,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Dound ,Dound,merged_certain,APMC,2026-08-02,2026-10-29,22,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Indapur,Indapur,identity,APMC,2024-02-05,2025-11-03,171,
+Pune,Indapur APMC,Indapur,merged_certain,APMC,2025-11-07,2026-09-02,106,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Indapur ,Indapur,merged_certain,APMC,2026-08-03,2026-10-30,119,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Indapur(Bhigwan),Indapur(Bhigwan),identity,APMC,2024-03-24,2025-09-21,73,
+Pune,Indapur(Bhigwan) APMC,Indapur(Bhigwan),merged_certain,APMC,2026-05-03,2026-06-21,20,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Indapur(Bhigwan) ,Indapur(Bhigwan),merged_certain,APMC,2026-09-20,2026-10-25,11,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Indapur(Nimgaon Ketki),Indapur(Nimgaon Ketki),identity,APMC,2024-06-08,2025-11-01,100,
+Pune,Indapur(Nimgaon Ketki) APMC,Indapur(Nimgaon Ketki),merged_certain,APMC,2025-11-01,2026-07-11,24,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar,Junnar,identity,APMC,2024-01-07,2025-10-30,152,
+Pune,Junnar APMC,Junnar,merged_certain,APMC,2025-11-27,2026-08-30,62,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Junnar ,Junnar,merged_certain,APMC,2026-08-02,2026-10-29,17,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Alephata),Junnar(Alephata),identity,APMC,2024-01-02,2025-11-04,299,
+Pune,Junnar(Alephata) APMC,Junnar(Alephata),merged_certain,APMC,2025-11-04,2026-09-01,114,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Alephata) ,Junnar(Alephata),merged_certain,APMC,2026-08-01,2026-10-30,63,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Bhlhe),Junnar(Bhlhe),identity,APMC,2024-01-01,2025-09-15,91,
+Pune,Junnar(Bhlhe) APMC,Junnar(Bhlhe),merged_certain,APMC,2025-12-15,2026-08-31,22,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Bhlhe) ,Junnar(Bhlhe),merged_certain,APMC,2026-08-03,2026-10-26,12,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Narayangaon),Junnar(Narayangaon),identity,APMC,2024-01-01,2025-11-03,7615,
+Pune,Junnar(Narayangaon) APMC,Junnar(Narayangaon),merged_certain,APMC,2025-11-01,2026-08-31,2638,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Narayangaon) ,Junnar(Narayangaon),merged_certain,APMC,2026-08-01,2026-10-31,735,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Otur),Junnar(Otur),identity,APMC,2024-01-01,2025-11-03,6802,
+Pune,Junnar(Otur) APMC,Junnar(Otur),merged_certain,APMC,2025-11-01,2026-09-02,2177,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Junnar(Otur) ,Junnar(Otur),merged_certain,APMC,2026-08-01,2026-10-31,572,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Khed,Khed,identity,APMC,2024-01-01,2025-11-03,2368,
+Pune,Khed APMC,Khed,merged_certain,APMC,2025-11-02,2026-09-01,925,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Khed ,Khed,merged_certain,APMC,2026-08-02,2026-10-30,605,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Khed(Chakan),Khed(Chakan),identity,APMC,2024-01-02,2025-11-04,8487,
+Pune,Khed(Chakan) APMC,Khed(Chakan),merged_certain,APMC,2025-11-01,2026-09-02,2700,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Khed(Chakan) ,Khed(Chakan),merged_certain,APMC,2026-08-02,2026-10-31,864,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Khed(Shel Pimpalgaon) APMC,Khed(Shel Pimpalgaon),merged_certain,APMC,2026-04-21,2026-06-14,6,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Manchar,Manchar,identity,APMC,2024-01-02,2025-11-03,7712,
+Pune,Manchar APMC,Manchar,merged_certain,APMC,2025-11-02,2026-09-01,2086,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Manchar ,Manchar,merged_certain,APMC,2026-08-01,2026-10-31,878,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Nira,Nira,identity,APMC,2024-02-16,2025-10-14,12,
+Pune,Nira APMC,Nira,merged_certain,APMC,2026-02-04,2026-08-23,8,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Nira ,Nira,merged_certain,APMC,2026-08-02,2026-10-29,16,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Nira(Saswad),Nira(Saswad),identity,APMC,2024-06-19,2025-10-15,28,
+Pune,Nira(Saswad) APMC,Nira(Saswad),merged_certain,APMC,2026-03-11,2026-08-26,23,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Nira(Saswad) ,Nira(Saswad),merged_certain,APMC,2026-08-05,2026-10-28,30,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune,Pune,identity,APMC,2024-01-01,2025-11-04,25289,
+Pune,Pune APMC,Pune,merged_certain,APMC,2025-11-01,2026-09-02,9311,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Pune ,Pune,merged_certain,APMC,2026-08-01,2026-10-31,2562,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Khadiki),Pune(Khadiki),identity,APMC,2024-01-01,2025-11-02,7775,
+Pune,Pune(Khadiki) APMC,Pune(Khadiki),merged_certain,APMC,2025-11-01,2026-09-02,2401,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Khadiki) ,Pune(Khadiki),merged_certain,APMC,2026-08-01,2026-10-31,989,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Manjri),Pune(Manjri),identity,APMC,2024-01-01,2025-11-03,11840,
+Pune,Pune(Manjri) APMC,Pune(Manjri),merged_certain,APMC,2025-11-01,2026-09-02,4632,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Manjri) ,Pune(Manjri),merged_certain,APMC,2026-08-01,2026-10-31,1407,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Moshi),Pune(Moshi),identity,APMC,2024-01-01,2025-11-04,15207,
+Pune,Pune(Moshi) APMC,Pune(Moshi),merged_certain,APMC,2025-11-01,2026-09-01,6013,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Moshi) ,Pune(Moshi),merged_certain,APMC,2026-08-01,2026-10-31,1772,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Pimpri),Pune(Pimpri),identity,APMC,2024-01-01,2025-11-04,6021,
+Pune,Pune(Pimpri) APMC,Pune(Pimpri),merged_certain,APMC,2025-11-01,2026-09-02,1942,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Pune(Pimpri) ,Pune(Pimpri),merged_certain,APMC,2026-08-01,2026-10-31,604,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,Shirur,Shirur,identity,APMC,2024-05-31,2025-10-31,580,
+Pune,Shirur APMC,Shirur,merged_certain,APMC,2025-11-10,2026-09-02,269,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)
+Pune,APMC Shirur ,Shirur,merged_certain,APMC,2026-08-02,2026-10-29,152,Whitespace / APMC prefix-suffix variant; contiguous or identical reporting (see results/profiling/alias_overlap_checks.csv)

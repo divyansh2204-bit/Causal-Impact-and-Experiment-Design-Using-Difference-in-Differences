@@ -1,0 +1,78 @@
+# Central configuration for the Agmarknet onion export-policy DiD project.
+# Every analysis choice that matters is set here (and pre-registered in docs/RESEARCH_DESIGN.md).
+
+paths:
+  raw_dir: data/raw
+  interim_dir: data/interim
+  processed_dir: data/processed
+  simulated_dir: data/simulated
+  results_dir: results
+  market_aliases: configs/market_aliases.csv
+  commodities: configs/commodities.csv
+
+raw_files:            # file -> district; coverage verified by profiling (see results/profiling)
+  nashik_2024.csv: Nashik
+  nashik_2025_2026.csv: Nashik
+  pune_2024.csv: Pune
+  pune_2025_2026.csv: Pune
+  kolar_2024.csv: Kolar
+  kolar_2025_2026.csv: Kolar
+  bengaluru_2025_2026.csv: Bengaluru
+
+analysis_districts: [Nashik, Pune, Kolar]
+excluded_districts:
+  Bengaluru: "No observations before 2026-04-01 (the 2024 request returned nothing and the 2025-26 file starts 2026-04-01), so no pre-period exists for any candidate event."
+
+cleaning:
+  date_format: "%d/%m/%Y"
+  min_plausible_price_rs_per_quintal: 100     # Rs 1/kg; below this a Rs/quintal quote is treated as a unit/entry error
+  outlier_log_ratio: 1.6094379124341003       # ln(5): |log(modal / commodity-district-month median)| above this is flagged
+  conflicting_duplicate_rule: median           # median of modal prices across conflicting duplicate reports
+
+panel:
+  frequency: W-MON          # weeks start on Monday
+  treated_commodity_code: 23   # Onion
+  min_unit_week_coverage: 0.60  # a commodity-market unit must be observed in >= 60% of pre weeks AND >= 60% of post weeks
+  min_units_per_commodity: 3     # a commodity enters the design only with >= 3 eligible market units
+
+events:
+  primary:
+    name: duty_withdrawal_2025
+    description: "20% onion export duty withdrawn (Notification No. 19/2025-Customs, 22 Mar 2025), effective 1 Apr 2025"
+    announcement_date: 2025-03-22
+    effective_date: 2025-04-01
+    event_week: 2025-03-31        # Monday of the week containing 1 Apr 2025 -> event time 0
+    pre_start: 2024-09-16         # first full week after the 13 Sep 2024 duty cut (new 20% regime)
+    pre_end: 2025-03-16           # last week ending before the 22 Mar 2025 announcement
+    anticipation_weeks: [2025-03-17, 2025-03-24]   # announcement week and following week: excluded from the main 2x2 / TWFE
+    post_end: 2025-09-28          # 26 post weeks; ends before the Nov 2025 market renaming
+  secondary:
+    name: duty_cut_2024
+    description: "Onion export duty cut 40% -> 20% and USD 550/t MEP removed, 13 Sep 2024"
+    announcement_date: 2024-09-13
+    effective_date: 2024-09-13
+    event_week: 2024-09-16
+    pre_start: 2024-05-06         # first full week after the 4 May 2024 ban lift (40% duty + MEP regime)
+    pre_end: 2024-09-01
+    anticipation_weeks: [2024-09-02, 2024-09-09]   # buffer-stock retail sale began 5 Sep; event on Fri 13 Sep
+    post_end: 2025-01-12          # 17 post weeks (symmetric with 17 pre weeks)
+  placebo_year:
+    name: placebo_year_2026
+    description: "Same calendar dates one year later (no onion export-duty change identified): seasonality placebo for the primary event"
+    announcement_date: 2026-03-21
+    effective_date: 2026-04-01
+    event_week: 2026-03-30
+    pre_start: 2025-09-15
+    pre_end: 2026-03-15
+    anticipation_weeks: [2026-03-16, 2026-03-23]
+    post_end: 2026-09-27
+
+event_study:
+  bin_width_weeks: 4
+  reference_bin: [-6, -3]        # last four weeks wholly before the announcement (primary event)
+
+inference:
+  n_bootstrap: 999
+  bootstrap_weights: webb
+  seed: 20250401
+  n_placebo_dates: 0             # 0 = use every admissible placebo week (see docs)

@@ -1,0 +1,153 @@
+commodity_code,canonical_name,spellings,n_rows,group,unit_basis,comparison_eligible,exclusion_reason
+1,Wheat,Wheat,4899,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+10,Groundnut,Groundnut,913,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+103,Ginger(Green),Ginger(Green),3991,vegetable,rs_per_quintal,True,
+108,Corriander seed,Corriander seed,849,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+11,"Sesamum(Sesame,Gingelly,Til)","Sesamum(Sesame,Gingelly,Til)",130,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+114,Kulthi(Horse Gram),Kulthi(Horse Gram),223,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+12,Mustard,Mustard,110,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+121,Foxtail Millet(Navane),Foxtail Millet(Navane),56,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+122,Same/Savi,Same/Savi,12,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+123,Castor Seed,Castor Seed,48,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+124,Honge seed,Honge seed,3,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+125,Hippe Seed,Hippe Seed,2,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+126,Neem Seed,Neem Seed,1,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+129,Copra,Copra,17,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+13,Soyabean,Soyabean,2982,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+132,Dry Chillies,Dry Chillies,127,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+138,Coconut,Coconut,380,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+14,Sunflower,Sunflower | Sunflower/Sunflower Seed,164,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+140,Arecanut(Betelnut/Supari),Arecanut(Betelnut/Supari),12,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+15,Cotton,Cotton,29,fibre,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+151,Jaggery,Jaggery,23,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+152,Sweet Potato,Sweet Potato,1123,vegetable,rs_per_quintal,True,
+153,Carrot,Carrot,6875,vegetable,rs_per_quintal,True,
+154,Cabbage,Cabbage,8879,vegetable,rs_per_quintal,True,
+155,Ladies Finger,Ladies Finger,381,vegetable,rs_per_quintal,True,
+156,Snakeguard,Snakeguard,969,vegetable,rs_per_quintal,True,
+157,Beetroot,Beetroot,5337,vegetable,rs_per_quintal,True,
+158,White Pumpkin,White Pumpkin,157,vegetable,rs_per_quintal,True,
+159,Cucumbar(Kheera),Cucumbar(Kheera),9052,vegetable,rs_per_quintal,True,
+16,Jute,Jute,5,fibre,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+160,Ridgeguard(Tori),Ridgeguard(Tori),6978,vegetable,rs_per_quintal,True,
+161,Raddish,Raddish,4939,vegetable,non_quintal_or_mixed,False,mixed price units (modal down to Rs 4)
+162,Thondekai,Thondekai,1208,vegetable,rs_per_quintal,True,
+163,Duster Beans,Duster Beans,3,vegetable,rs_per_quintal,True,
+164,Capsicum,Capsicum,1972,vegetable,rs_per_quintal,True,
+165,Green Avare(W),Green Avare (W) | Green Avare(W),202,vegetable,rs_per_quintal,True,
+166,Alsandikai,Alsandikai,238,vegetable,rs_per_quintal,True,
+167,Chow Chow,Chow Chow,107,vegetable,rs_per_quintal,True,
+168,Drumstick,Drumstick,4087,vegetable,rs_per_quintal,True,
+169,Chapparad Avare,Chapparad Avare,1112,vegetable,rs_per_quintal,True,
+17,Apple,Apple,1392,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+170,Thogrikai,Thogrikai,69,vegetable,rs_per_quintal,True,
+172,Mango (Raw-Ripe),Mango (Raw-Ripe) | Mango(Raw-Ripe),1618,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+173,Sweet Pumpkin,Sweet Pumpkin,1799,vegetable,rs_per_quintal,True,
+174,Peas Wet,Peas Wet,3082,vegetable,rs_per_quintal,True,
+176,Seemebadnekai,Seemebadnekai,522,vegetable,rs_per_quintal,True,
+177,Knool Khol,Knool Khol,2046,vegetable,rs_per_quintal,True,
+178,Suvarna Gadde,Suvarna Gadde,83,vegetable,rs_per_quintal,True,
+18,Orange,Orange,1232,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+180,Lime,Lime,1901,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+182,Jack Fruit,Jack Fruit | Jack Fruit(Ripe),225,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+184,Jamun(Narale Hannu),Jamun(Narale Hannu),143,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+185,Guava,Guava,1357,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+187,Karbuja(Musk Melon),Karbuja(Musk Melon),434,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+19,Banana,Banana,1795,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+190,Pomegranate,Pomegranate,2149,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+2,Paddy(Dhan)(Common),Paddy(Common) | Paddy(Dhan)(Common),224,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+20,Mango,Mango,839,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+200,Tender Coconut,Tender Coconut,919,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+201,Seetapal,Seetapal,957,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+207,Soapnut(Antawala/Retha),Soapnut(Antawala/Retha),1,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+208,Tamarind Seed,Tamarind Seed,15,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+209,Antawala,Antawala,1,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+21,Pineapple,Pineapple,749,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+212,Cow,Cow,256,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+213,Ox,Ox,121,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+214,Bull,Bull,22,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+215,Calf,Calf,34,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+216,He Buffalo,He Buffalo,1,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+217,She Buffalo,She Buffalo,97,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+218,Sheep,Sheep,85,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+219,Goat,Goat,115,livestock,per_head,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+22,Grapes,Grapes,860,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+224,Bunch Beans,Bunch Beans,426,vegetable,rs_per_quintal,True,
+228,Rose(Loose)),Rose(Loose)),370,flower,mixed_unknown,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+229,Jasmine,Jasmine,199,flower,mixed_unknown,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+23,Onion,Onion,18222,vegetable,rs_per_quintal,False,treated commodity
+230,Kakada,Kakada,374,flower,mixed_unknown,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+231,Chrysanthemum(Loose),Chrysanthemum(Loose),460,flower,mixed_unknown,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+232,Astera,Astera,200,flower,mixed_unknown,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+235,Marigold(Calcutta),Marigold(Calcutta),731,flower,mixed_unknown,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+237,Millets,Millets,2,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+24,Potato,Potato,6546,vegetable,rs_per_quintal,True,
+248,Rajgir,Rajgir,1375,leafy_vegetable,non_quintal_or_mixed,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+25,Garlic,Garlic,2598,spice_condiment,rs_per_quintal,False,garlic: allium substitute with own large price shocks; spillover risk
+26,Chili Red,Chili Red,15,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+260,Red gram split/Arhar dal/Tur dal,Arhar Dal(Tur Dal) | Red gram split/Arhar dal/Tur dal,215,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+261,Tamarind Fruit,Tamarind Fruit,275,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+263,Bengal Gram Dal(Chana Dal),Bengal Gram Dal (Chana Dal) | Bengal Gram Dal(Chana Dal),175,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+264,Black Gram Dal(Urd Dal),Black Gram Dal (Urd Dal) | Black Gram Dal(Urd Dal),133,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+265,Green Gram Dal(Moong Dal),Green Gram Dal (Moong Dal) | Green Gram Dal(Moong Dal),152,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+268,Ground Nut Seed,Ground Nut Seed,298,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+269,Avare Dal,Avare Dal,81,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+27,Ginger(Dry),Ginger(Dry),149,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+278,Dry Grapes,Dry Grapes,40,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+28,Bajra(Pearl Millet/Cumbu),Bajra(Pearl Millet/Cumbu),4302,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+281,Alasande Gram,Alasande Gram,86,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+284,Bullar,Bullar,22,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+29,Barley(Jau),Barley(Jau),1,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+295,Chennangi Dal,Chennangi Dal,91,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+296,Elephant Yam (Suran),Elephant Yam (Suran) | Elephant Yam(Suran)/Amorphophallus,844,vegetable,rs_per_quintal,True,
+298,French Beans (Frasbean),French Beans (Frasbean) | French Beans(Frasbean),301,vegetable,rs_per_quintal,True,
+3,Rice,Rice,1266,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+30,Ragi (Finger Millet),Ragi (Finger Millet) | Ragi(Finger Millet),898,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+302,Little gourd (Kundru),Little gourd (Kundru) | Little gourd(Kundru),2393,vegetable,rs_per_quintal,True,
+303,Pointed gourd (Parval),Pointed gourd (Parval) | Pointed gourd(Parval),870,vegetable,rs_per_quintal,True,
+304,Long Melon(Kakri),Long Melon(Kakri),53,vegetable,rs_per_quintal,True,
+329,Plum,Plum,329,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+330,Pear(Marasebu),Pear(Marasebu),575,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+331,Peach,Peach,34,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+34,Cauliflower,Cauliflower,8584,vegetable,rs_per_quintal,True,
+342,Spinach,Spinach,4263,leafy_vegetable,non_quintal_or_mixed,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+35,Brinjal,Brinjal,8910,vegetable,rs_per_quintal,True,
+351,Litchi,Litchi,16,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+355,Amla(Nelli Kai),Amla(Nelli Kai),602,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+358,Onion Green,Onion Green,3442,leafy_vegetable,non_quintal_or_mixed,False,onion green: close substitute / same crop -> spillover risk
+36,Cashewnuts,Cashewnuts,13,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+360,Mint(Pudina),Mint(Pudina),1549,leafy_vegetable,non_quintal_or_mixed,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+38,Black pepper,Black pepper,8,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+39,Turmeric,Turmeric,43,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+4,Maize,Maize,5823,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+42,Cummin Seed(Jeera),Cummin Seed(Jeera),1,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+43,Coriander(Leaves),Coriander(Leaves),6241,leafy_vegetable,non_quintal_or_mixed,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+46,Methi(Leaves),Methi(Leaves),5503,leafy_vegetable,non_quintal_or_mixed,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+47,Methi Seeds,Methi Seeds,61,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+49,Arhar (Tur/Red Gram)(Whole),Arhar (Tur/Red Gram)(Whole) | Arhar(Tur/Red Gram)(Whole) | Red gram/Arhar/Tur(whole),1702,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+5,Jowar(Sorghum),Jowar(Sorghum),2253,cereal,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+50,Green Peas,Green Peas,1628,vegetable,rs_per_quintal,True,
+59,Safflower,Safflower,23,oilseed,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+6,Bengal Gram(Gram)(Whole),Bengal Gram(Gram)(Whole),3820,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+63,Lentil (Masur)(Whole),Lentil (Masur)(Whole) | Lentil(Masur)(Whole),632,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+71,Chikoos(Sapota),Chikoos(Sapota),1386,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+72,Papaya,Papaya,2007,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+73,Water Melon,Water Melon,1148,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+74,Gur(Jaggery),Gur(Jaggery),729,spice_condiment,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+75,Guar,Guar,5675,vegetable,rs_per_quintal,True,
+77,Mousambi(Sweet Lime),Mousambi(Sweet Lime),489,fruit,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+78,Tomato,Tomato,9851,vegetable,rs_per_quintal,True,
+8,Black Gram (Urd Beans)(Whole),Black Gram (Urd Beans)(Whole) | Black Gram(Urd Beans)(Whole),1456,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+81,Bitter gourd,Bitter gourd,7469,vegetable,rs_per_quintal,True,
+82,Bottle gourd,Bottle gourd,7324,vegetable,rs_per_quintal,True,
+83,Ashgourd,Ashgourd,4,vegetable,rs_per_quintal,True,
+84,Pumpkin,Pumpkin,668,vegetable,rs_per_quintal,True,
+85,Bhindi(Ladies Finger),Bhindi(Ladies Finger),7217,vegetable,rs_per_quintal,True,
+87,Green Chilli,Green Chilli,7944,vegetable,rs_per_quintal,True,
+88,Chilly Capsicum,Chilly Capsicum,6944,vegetable,rs_per_quintal,True,
+89,Cowpea(Veg),Cowpea(Veg),1,vegetable,rs_per_quintal,True,
+9,Green Gram (Moong)(Whole),Green Gram (Moong)(Whole) | Green Gram(Moong)(Whole),2198,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+90,Banana - Green,Banana - Green,203,vegetable,rs_per_quintal,True,
+92,Cowpea (Lobia/Karamani),Cowpea (Lobia/Karamani) | Cowpea(Lobia/Karamani),74,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+93,Mataki,Mataki,119,pulse,rs_per_quintal,False,not a vegetable: different market/policy regime (e.g. rice/pulses/edible-oil trade policy) or non-quintal unit
+94,Beans,Beans,7441,vegetable,rs_per_quintal,True,
