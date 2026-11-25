@@ -96,7 +96,7 @@ python3.12 -m venv .venv
 .venv/bin/python scripts/run_analysis.py --B 999
 
 # 7. rebuild and execute the notebooks
-.venv/bin/python -m ipykernel install --user --name python3   # registers a kernel for this venv
+.venv/bin/python -m ipykernel install --user --name agmarknet-did --display-name "Python 3.12 (agmarknet-did)"   # once: kernel for this venv
 .venv/bin/python scripts/build_notebooks.py
 ```
 

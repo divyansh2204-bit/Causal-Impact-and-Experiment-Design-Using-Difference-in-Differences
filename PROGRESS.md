@@ -53,9 +53,13 @@ around the existing workspace.
 - 4 executed notebooks (`scripts/build_notebooks.py`); notebook 03 re-estimates live and matches `results/`.
 - Docs: ARCHITECTURE, PROJECT_EXPLANATION, STATISTICAL_ASSUMPTIONS, RESULTS_INTERPRETATION, INTERVIEW_PREPARATION (30 Qs), IMPLEMENTATION_REPORT (incl. pre-registration audit); dated deviations (all additions) appended to RESEARCH_DESIGN §12; README with reproduction commands.
 - Full rerun (pipeline → EDA → analysis) is deterministic: panels byte-identical after decompression; summary.json differs only in runtime.
-- Side effect outside repo: `ipykernel install --user` registered kernelspec `python3` → this `.venv` (~/Library/Jupyter/kernels/python3).
+- Side effect outside repo: `ipykernel install --user` registered kernelspec `python3` → this `.venv` (~/Library/Jupyter/kernels/python3). Renamed later; see below.
 
 ### 2026-11-25 — Phase 9
 - Safety grep `git ls-files | grep -Ei 'data/raw|(^|/)\.env$|\.venv'` printed nothing.
 - Repo name was free; created PRIVATE repo https://github.com/divyansh2204-bit/agmarknet-policy-impact-did and pushed `main` (normal push, no force).
 - All phases complete.
+
+### 2026-11-25 — Kernelspec rename (user request)
+- Removed user-level kernelspec `python3` (~/Library/Jupyter/kernels/python3, which pointed to this `.venv`); registered `agmarknet-did` ("Python 3.12 (agmarknet-did)") instead.
+- Notebook metadata, `scripts/build_notebooks.py`, README and IMPLEMENTATION_REPORT updated; notebook 03 re-executed with the new kernel.

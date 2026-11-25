@@ -98,9 +98,11 @@ the main specification.
   this data size.
 - The Monte Carlo is stylised. Its commodity shocks are smaller than the real vegetables',
   so real-data power is lower than the simulated 71% against τ = 0.10.
-- One side effect outside the repository: `ipykernel install --user` registered a Jupyter
-  kernelspec named `python3` pointing to this project's `.venv`, so that notebooks execute
-  with the project's packages.
+- One side effect outside the repository: `ipykernel install --user` registers a Jupyter
+  kernelspec named `agmarknet-did` (`~/Library/Jupyter/kernels/agmarknet-did`) pointing to this
+  project's `.venv`, so that notebooks execute with the project's packages. The notebooks'
+  metadata name this kernel. (An earlier registration under the generic name `python3` was
+  removed on 2026-11-25.)
 
 ## 7. Reproduction
 

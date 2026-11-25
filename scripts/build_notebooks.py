@@ -8,6 +8,8 @@ import nbformat as nbf
 from nbconvert.preprocessors import ExecutePreprocessor
 
 ROOT = Path(__file__).resolve().parents[1]
+# Register once with:  .venv/bin/python -m ipykernel install --user --name agmarknet-did --display-name "Python 3.12 (agmarknet-did)"
+KERNEL = {"name": "agmarknet-did", "display_name": "Python 3.12 (agmarknet-did)", "language": "python"}
 NB = ROOT / "notebooks"
 SETUP = """import sys, json
 from pathlib import Path
@@ -90,9 +92,9 @@ notebooks = {
     ],
 }
 
-ep = ExecutePreprocessor(timeout=600, kernel_name="python3")
+ep = ExecutePreprocessor(timeout=600, kernel_name=KERNEL["name"])
 for name, cells in notebooks.items():
-    nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": {"name": "python3", "display_name": "Python 3", "language": "python"}})
+    nb = nbf.v4.new_notebook(cells=cells, metadata={"kernelspec": KERNEL})
     ep.preprocess(nb, {"metadata": {"path": str(NB)}})
     nbf.write(nb, NB / name)
     print("executed", name)
