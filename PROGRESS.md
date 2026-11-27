@@ -4,7 +4,7 @@ Project: Causal Impact and Experiment Design Using Difference-in-Differences
 (Agmarknet onion export-policy evaluation). Spec: `docs/spec.md` (section 15 overrides 1–14).
 
 The project is built in the workspace root (it already holds `docs/spec.md` and `data/raw/`),
-rather than a nested `causal-impact-did-analysis/` folder, because section 15 says to build
+rather than a nested `Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences/` folder, because section 15 says to build
 around the existing workspace.
 
 ## Phase plan
@@ -20,7 +20,7 @@ around the existing workspace.
 | 6 | Robustness: alternative controls, windows, placebo dates, transformations, exclusions, clustering sensitivity, pre-trend tests | done |
 | 7 | Tests (pytest): panel, treatment, time indicators, validation, missing values, simulated known-effect recovery | done |
 | 8 | Notebooks, docs (7 files), README with exact reproduction commands | done |
-| 9 | Final checks, `git ls-files` safety grep, create PRIVATE GitHub repo `agmarknet-policy-impact-did`, push | done |
+| 9 | Final checks, `git ls-files` safety grep, create PRIVATE GitHub repo `Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences`, push | done |
 
 ## Log
 
@@ -57,7 +57,7 @@ around the existing workspace.
 
 ### 2026-11-25 — Phase 9
 - Safety grep `git ls-files | grep -Ei 'data/raw|(^|/)\.env$|\.venv'` printed nothing.
-- Repo name was free; created PRIVATE repo https://github.com/divyansh2204-bit/agmarknet-policy-impact-did and pushed `main` (normal push, no force).
+- Repo name was free; created PRIVATE repo https://github.com/divyansh2204-bit/Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences and pushed `main` (normal push, no force).
 - All phases complete.
 
 ### 2026-11-25 — Kernelspec rename (user request)

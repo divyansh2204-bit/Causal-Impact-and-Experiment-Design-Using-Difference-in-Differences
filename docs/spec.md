@@ -6,7 +6,7 @@ Build a complete, statistically defensible, reproducible causal inference projec
 
 **Project name:** Causal Impact and Experiment Design Using Difference-in-Differences
 
-**Repository folder:** `causal-impact-did-analysis`
+**Repository folder:** `Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences`
 
 Work inside the current VS Code workspace. Build the entire project autonomously, including data preparation, statistical analysis, visualisations, robustness checks, tests, and documentation.
 
@@ -312,7 +312,7 @@ This section overrides any conflicting instruction in sections 1–14.
 ### Workflow rules
 - Initialise git at the start. Commit after each completed phase with a clear
   message. At the end, create a NEW PRIVATE GitHub repo named
-  `agmarknet-policy-impact-did` with `gh` and push to it.
+  `Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences` with `gh` and push to it.
 - NEVER push to, modify, or delete any existing GitHub repository. NEVER use
   `git push --force` or `--force-with-lease`. If the repo name is already taken
   or any push fails, stop, record it in PROGRESS.md, and leave the push to me.
