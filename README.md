@@ -10,9 +10,9 @@ After the 20% onion export duty was withdrawn on 1 April 2025, onion wholesale p
 **about 57% relative to 22 comparison vegetables in the same markets and weeks**: −0.852 log
 points.
 
-- Randomisation-inference p = 0.043, the minimum attainable. The 95% RI set runs from −72% to
+- Randomisation-inference p = 0.043, the minimum attainable. The 95% randomisation-inference confidence set runs from −72% to
   −36%.
-- Flat pre-trends by RI (p = 0.78), and the pattern was not repeated in the 2026 placebo year.
+- The pre-trend test using randomisation inference (RI) did not detect a difference (p = 0.78). This does not establish parallel trends. The pattern was not repeated in the 2026 placebo year.
 
 Removing an export duty should *raise* domestic prices, and the fall coincides with
 Bangladesh stopping imports of Indian onion (2 Mar–about 17 Aug 2025) and with heavy rabi
@@ -36,11 +36,11 @@ Full write-up: [docs/RESULTS_INTERPRETATION.md](docs/RESULTS_INTERPRETATION.md).
   - exact and conflicting duplicates;
   - coverage reports. The April 2024 gap is documented, and Bengaluru turns out to start only
     in April 2026.
-- **Designs:** basic 2×2 DiD, TWFE, and the main specification with unit + market×week FE;
+- **Designs:** basic 2×2 difference-in-differences (DiD), two-way fixed effects (TWFE), and the main specification with unit and market-by-week fixed effects;
   binned and weekly event studies; a differential-exposure triple difference; a secondary
   event.
 - **Inference that matches the assignment mechanism.** With one treated commodity, clustered
-  SEs over-reject 37–73% of the time in simulation. The project uses placebo-commodity
+  standard errors over-reject 37–73% of the time in simulation. The project uses placebo-commodity
   randomisation inference with confidence sets by test inversion, placebo dates, a placebo
   year, and the wild cluster restricted bootstrap with its limits shown.
 - **Robustness:** alternative control groups, windows, outcome transformations, exclusions,
@@ -62,7 +62,7 @@ notebooks/    01 pipeline & profiling · 02 EDA · 03 estimation & inference · 
 tests/        pytest suite
 results/      profiling/, tables/ (.csv + .md), figures/, simulation/, summary.json
 docs/         RESEARCH_DESIGN, ARCHITECTURE, PROJECT_EXPLANATION, STATISTICAL_ASSUMPTIONS,
-              RESULTS_INTERPRETATION, INTERVIEW_PREPARATION, IMPLEMENTATION_REPORT
+              RESULTS_INTERPRETATION, IMPLEMENTATION_REPORT
 ```
 
 ## Reproduce
@@ -76,26 +76,35 @@ Daily Market Prices" downloads from data.gov.in, saved as:
 - `bengaluru_2025_2026.csv`
 
 ```bash
+git clone https://github.com/divyansh2204-bit/Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences.git
+cd Causal-Impact-and-Experiment-Design-Using-Difference-in-Differences
 # 1. environment
+
 python3.12 -m venv .venv
 .venv/bin/pip install -r requirements.txt          # exact versions: requirements-lock.txt
 
 # 2. tests (simulation tests run without raw data)
+
 .venv/bin/python -m pytest -q
 
 # 3. data pipeline: profiling, cleaning, panels (about 10 s)
+
 .venv/bin/python scripts/run_pipeline.py
 
 # 4. exploratory figures and descriptive tables
+
 .venv/bin/python scripts/run_eda.py
 
 # 5. Monte Carlo on SIMULATED data (a few minutes; optional, feeds res_08 figure)
+
 .venv/bin/python scripts/run_simulation.py --reps 200
 
 # 6. pre-registered estimation, inference, event studies, robustness (about 10 s)
+
 .venv/bin/python scripts/run_analysis.py --B 999
 
 # 7. rebuild and execute the notebooks
+
 .venv/bin/python -m ipykernel install --user --name agmarknet-did --display-name "Python 3.12 (agmarknet-did)"   # once: kernel for this venv
 .venv/bin/python scripts/build_notebooks.py
 ```
@@ -106,14 +115,14 @@ All results are deterministic given the seeds in `configs/config.yaml` and the s
 
 | Question | File |
 |---|---|
-| Why this event, design and inference? | `docs/RESEARCH_DESIGN.md` |
-| Headline estimates | `results/summary.json`, `results/tables/primary_regressions.md` |
-| Inference comparison | `results/tables/primary_inference_comparison.md` |
-| Event study | `results/tables/primary_event_study.md`, `results/figures/res_03_event_study_primary.png` |
-| Placebo year | `results/figures/res_05_event_study_2025_vs_placebo_2026.png` |
-| Robustness | `results/tables/robustness_summary.md`, `results/figures/res_07_robustness_forest_primary.png` |
-| Data quality | `results/profiling/*.csv`, `configs/market_aliases.csv` |
-| Monte Carlo (simulated) | `results/simulation/monte_carlo_inference.csv`, `results/figures/res_08_monte_carlo_size_power.png` |
+| Why this event, design and inference? | [docs/RESEARCH_DESIGN.md](docs/RESEARCH_DESIGN.md) |
+| Headline estimates | [results/summary.json](results/summary.json), [results/tables/primary_regressions.md](results/tables/primary_regressions.md) |
+| Inference comparison | [results/tables/primary_inference_comparison.md](results/tables/primary_inference_comparison.md) |
+| Event study | [results/tables/primary_event_study.md](results/tables/primary_event_study.md), [results/figures/res_03_event_study_primary.png](results/figures/res_03_event_study_primary.png) |
+| Placebo year | [results/figures/res_05_event_study_2025_vs_placebo_2026.png](results/figures/res_05_event_study_2025_vs_placebo_2026.png) |
+| Robustness | [results/tables/robustness_summary.md](results/tables/robustness_summary.md), [results/figures/res_07_robustness_forest_primary.png](results/figures/res_07_robustness_forest_primary.png) |
+| Data quality | `results/profiling/*.csv`, [configs/market_aliases.csv](configs/market_aliases.csv) |
+| Monte Carlo (simulated) | [results/simulation/monte_carlo_inference.csv](results/simulation/monte_carlo_inference.csv), [results/figures/res_08_monte_carlo_size_power.png](results/figures/res_08_monte_carlo_size_power.png) |
 
 ## Data source and caveats
 
