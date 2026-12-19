@@ -4,6 +4,12 @@
 pre-registered difference-in-differences evaluation on Agmarknet daily mandi prices for
 Nashik, Pune and Kolar, 2024–2026.
 
+## Live dashboard
+
+**[Open the interactive dashboard](https://causal-impact-and-experiment-design-using-did.streamlit.app/)** (Streamlit Community Cloud, free tier; it may take up to a minute to wake if idle).
+
+The dashboard recomputes the main difference-in-differences estimate, placebo-commodity randomisation inference, event studies, placebo dates and the placebo year live from the committed processed panels, using the project's own code. The wild cluster bootstrap, Monte Carlo simulation and robustness checks are shown from saved results. A sensitivity explorer lets visitors vary the comparison group, districts and post-period; those variations are exploratory and not part of the pre-registered analysis. Details: `dashboard/README.md` on the `streamlit-cloud-demo` branch.
+
 ## Result in one paragraph
 
 After the 20% onion export duty was withdrawn on 1 April 2025, onion wholesale prices fell
